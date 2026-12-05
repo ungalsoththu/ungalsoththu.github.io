@@ -64,3 +64,36 @@ threads](https://x.com/DrmChennai/status/2118353572555624460) · [CMRL blackout 
 coverage](https://x.com/Raghuvp99/status/2117859528406630498) · [own-account thread
 sample](https://x.com/UngalSoththu/status/2117824232637772119) · [Karnataka KSRTC noise
 sample](https://x.com/akkitrends/status/2118026830167077191) · [@srdmekur1 candidate reply](https://x.com/srdmekur1/status/2117771360013521216).
+
+## v1.4 — 2026-12-05 · CUMTA caught via Chennai One; KSRTC candidate rejected
+
+**Lesson.** The CUMTA watch had read zero for two consecutive audits, and this week proved why: no
+passenger complaint receives a @CumtaOfficial reply, while the ticketing-layer complaints that
+CUMTA owns (Chennai One QR stickers missing on most MTC buses, five new MTC routes absent from the
+Chennai One app) are replied to by the @Chennai_One service account. A pure @CumtaOfficial search
+will keep reporting zero while riders' problems go unanswered. KSRTC Kerala searches again
+returned no Kerala-tagged grievances: complaints name no agency handle at all (a bus held until
+full for two hours tagged only @KeralaTourism), or tag @KSRTC_Journeys, which profile evidence now
+confirms is Karnataka KSRTC's official account — the @srdmekur1 candidate from v1.3 is not KSRTC
+either (no bio, unrelated Railways role). Several KSRTC posts are also generalised denunciations
+("K stands for killers") with no incident.
+
+**Change.** cumta: added @Chennai_One to handle_history as the service-layer search under the
+CUMTA watch, plus search terms "Chennai One app bus ticket" / "Chennai One QR". tnstc: added
+Transport Minister tag @TamilanParthib1 as a candidate search (attribute only when TNSTC is named).
+ksrtc-kl: added "Kerala KSRTC bus"/"KSRTC bus Kerala delay" terms and recorded @KSRTC_Journeys as a
+rejected candidate (Karnataka — excluded from Kerala). Exclude list gains generalised denunciations
+with no specific service failure. No new watch agency; count stays at 10.
+
+**Eval.** All 13 original labeled complaint cases still classify with the same agency and category.
+Three new complaint labels (MTC K5436 skip-and-app-mismatch attributed to MTC not CUMTA; CUMTA
+QR-sticker gap caught via the Chennai_One sweep; KSRTC-KL held-until-full delay recovered by
+broad search) and four new drills (CumtaOfficial-only returns zero; @KSRTC_Journeys excluded;
+"K stands for killers" excluded; CumtaOfficial+MtcChennai incident counted once) — 16 cases, 7
+drills.
+
+**Evidence.** [QR-sticker complaint](https://x.com/yraj89/status/2128438893485990348) · [Chennai
+One reply](https://x.com/Chennai_One/status/2128443861340967012) · [KSRTC held-until-full
+wait](https://x.com/harishv1993/status/2128989926503117213) · [@KSRTC_Journeys = Karnataka
+KSRTC](https://x.com/KSRTC_Journeys) · [TNSTC AC-failure complaint that tags
+@TamilanParthib1 but not @tnstc_setc](https://x.com/Arnav_Cbe/status/2127959809387589831).
