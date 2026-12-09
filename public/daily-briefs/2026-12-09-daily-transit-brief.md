@@ -1,0 +1,46 @@
+# Daily Chennai Transit Brief — 2026-12-09
+
+Thread: https://x.com/ungalsoththu/status/2130506193567125783
+Posted from: @UngalSoththu · ~9:01 AM IST · 7-tweet thread + 1 correction reply (tweet 8) under tweet 3
+
+Window note: 24h window Dec 8 morning–Dec 9 09:00 IST. No CMRL/CUMTA official update and no suburban-rail disruption beyond the tiger alert surfaced; X search for Dec 9 found no original CMRL/CUMTA/suburban posts. Dec 7–8 items already carried in the Dec 7/8 briefs (Iyyapanthangal depot, 8-route launch coverage of Dec 7, MEMU cancellations) were not repeated except where a new article added new facts (The Hindu timetable write-up; OneIndia bid date; Phase 2 station details).
+
+## Items
+
+1. **[MTC]** MTC temporarily diverted buses on the Vandalur–Kelambakkam road (Chengalpattu) after tiger-movement reports near Arignar Anna Zoological Park. Live from Tuesday morning (Dec 8) until further orders. Tambaram→Kelambakkam via Vandalur Zoo now runs Perungalathur, Sathanathapuram, Nedungundram, Kolappakkam; Kelambakkam→Kilambakkam/Tambaram via Sholinganallur, East Tambaram; Kilambakkam→Kelambakkam/Tiruporur/Mamallapuram via Guduvanchery, Nellikuppam, Kottamedu, turning left at Kottamedu to Tiruporur. — DT Next, Dec 08 2026. https://www.dtnext.in/news/chennai/tiger-movement-triggers-traffic-diversion-on-vandalur-kelambakkam-road (MTC notice carried on @MtcChennai, Dec 8: https://x.com/MtcChennai/status/2130192240463274229)
+   - Caveat: the tweet said "detours"; I infer route change (no distance figure verified). Context: tiger search entered day 5 on Dec 9; Vandalur zoo and local schools closed (DT Next live, same day).
+2. **[CMRL]** Phase 2 Corridor 4 station under Panagal Park (T. Nagar): ~310 m long, 20 m wide, six entry/exit points, crossover track; reported plan — Panagal Park→Nandanam→Boat Club TBM tunnel complete by end-Dec 2026, Panagal Park-area road barricades removed Jan 2027, Vaigai (Vadapalani/Poonamallee side)–Panagal Park metro service by Jul 2027; construction complete by Jun 2027. — Samayam Tamil (Tamil), Dec 08 2026. https://tamil.samayam.com/tamil-nadu/chennai/panagal-park-metro-rail-project-chennai-metro-phase-2-project-service-open-on-2027/articleshow/136563732.cms
+   - Not independently confirmed by CMRL; article is unattributed ("reports say"). Treat dates as reported.
+3. **[SR]** Chennai Division carried 33.38 million passengers in Nov 2026 and ran 399 special trains (Deepavali, Chhath Puja, Kanda Shashti, Sabarimala season). Ticket checking earned ₹7.70 crore, up 47.83% y/y (₹5.21 cr Nov 2025); 6,500 trains checked; 90,415 unauthorised-travel cases detected. — DT Next, Dec 09 2026. https://www.dtnext.in/news/chennai/chennai-division-of-southern-railway-gets-rs-77-crore-from-ticket-checks
+4. **[SR]** ₹273.25-crore, 21.5-km Guduvanchery–Chengalpattu fourth line: Southern Railway will open first-package bids on Dec 23; July tender was Lot 1 of 2; ~30.2-km Tambaram–Chengalpattu scheme estimated at ~₹757 crore; next phase to build 8.7 km Guduvanchery–Tambaram. Around 50 express and 250 daily EMUs share the 3-track corridor. — OneIndia Tamil (Tamil), Dec 08 2026. https://tamil.oneindia.com/news/chennai/guduvanchery-chengalpattu-fourth-railway-line-rs-273-crore-dream-project-what-happens-on-december-23-851765.html
+5. **[SR]** Beach–Chengalpattu line safety gaps after a schoolgirl was knocked down by an EMU near Singaperumal Koil: commuters crossing tracks at Chetpet (1A), Chennai Park terminal, Tirusulam, Tambaram (PF 5–10), Irumbuliyur; calls for FOBs, escalators, subway upkeep and level-crossing fencing. — The Hindu, Dec 08 2026. https://www.thehindu.com/news/cities/chennai/safety-gaps-need-to-be-plugged-on-chennai-beach-chengalpattu-line/article71780980.ece
+6. **[MTC]** The Hindu (Dec 8) published exact departures for the 21A, 21B, 5B, 21K, 49KX, 221K, 78K and 47K routes that were introduced Dec 1 (already covered Dec 7). New verified facts this brief did not tweet beyond the recap: 221K (Central–Thiruporur) gets two buses; 5B departs roughly every 95 min; 78K uses the same departures both ways. — The Hindu, Dec 08 2026. https://www.thehindu.com/news/cities/chennai/mtc-introduces-new-routes-from-foreshore-estate-bus-terminus/article71780866.ece
+   - Not a separate tweet: counts as the "6th item" only in the recap line; the thread's numbered items are 1–5 above. (Earlier draft had a separate 78K tweet; final thread kept 5 item tweets.)
+
+Context checked but not used: Tiruvanmiyur ECR temporary terminus taken over by cattle and the leaning Adyar LIC/Besant Nagar bus shelter (The Hindu, Dec 8) — both carried in the same-day print as items 5; no new numbers. CAG "Moving Without Barriers" accessibility report snippet (Instagram, Dec 8) — could not verify the report date. Tiruttani 6-lane highway land acquisition (Samayam, Dec 8) — highway, not transit service. Koodal Nagar/Madurai items excluded.
+
+## Tweets as posted
+
+1. 🚇 Chennai transit brief — Wed, Dec 9: 6 items from the last 24h — buses diverted past a tiger, a six-gate metro station, rail tender dates, safety gaps. இது உங்கள் சொத்து 🧵 #ChennaiTransit
+   _(188 chars)_ https://x.com/ungalsoththu/status/2130506193567125783
+2. [MTC] 🚌 From Dec 8, Tambaram/Kelambakkam/Kilambakkam buses skip the Vandalur–Kelambakkam road (tiger alert); detours until further orders. — DT Next (Dec 8) https://dtnext.in/news/chennai/tiger-movement-triggers-traffic-diversion-on-vandalur-kelambakkam-road #MTC
+   _(185 chars)_ https://x.com/ungalsoththu/status/2130506213360116033
+3. [CMRL] 🚇 Panagal Park-2: 310 m x 20 m, 6 entrances, built under the park. Vaigai–Boat Club TBM done Dec-end, barricades off Jan 2027, Vaigai–Panagal service Jul 2027. — Samayam Tamil (Dec 8) https://tamil.samayam.com/tamil-nadu/chennai/panagal-park-metro-rail-project-chennai-metro-phase-2-project-service-open-on-2027/articleshow/136563732.cms
+   _(220 chars)_ https://x.com/ungalsoththu/status/2130506229889847647
+   > Draft text submitted to the tool was "Panagal Park-2 ... Vaigai–Boat Club ... Vaigai–Panagal"; the posted text shows "Vaishnavi" in the line-name slot. I did not edit between call and result, so the posting path altered the string — the third consecutive day of text mangling (Dec 7 Phase III tweet, Dec 8 correction replies). Correction posted as tweet 8.
+4. [SR] 🚉 33.38M Chennai Division riders + 399 special trains in Nov; ₹7.70 cr from ticket checks, up 47.83% y/y; 90,415 unauthorised-travel cases. — DT Next (Dec 9) https://dtnext.in/news/chennai/chennai-division-of-southern-railway-gets-rs-77-crore-from-ticket-checks #SuburbanRail
+   _(200 chars)_ https://x.com/ungalsoththu/status/2130506245379326318
+5. [SR] 🚉 ₹273.25-cr, 21.5-km Guduvanchery–Chengalpattu 4th line: bids to open Dec 23; July tender is 1 of 2 lots. 50+ express + 250+ EMU trains share 3 tracks daily. — OneIndia Tamil (Dec 8) https://tamil.oneindia.com/news/chennai/guduvanchery-chengalpattu-fourth-railway-line-rs-273-crore-dream-project-what-happens-on-december-23-851765.html
+   _(212 chars)_ https://x.com/ungalsoththu/status/2130506267546222748
+6. [SR] 🚉 Track crossings persist on Beach–Chengalpattu; FOBs/escalators needed at Chetpet (1A), Park terminal, Tirusulam, Tambaram (PF 5–10), Irumbuliyur. — The Hindu (Dec 8) https://thehindu.com/news/cities/chennai/safety-gaps-need-to-be-plugged-on-chennai-beach-chengalpattu-line/article71780980.ece #SuburbanRail
+   _(210 chars)_ https://x.com/ungalsoththu/status/2130506284688355765
+7. Recap: buses routed around a tiger, a six-gate metro station on a 2027 promise, fourth-line bids due Dec 23, station safety still behind. Follow @UngalSoththu for daily Chennai transit accountability. #உங்கள்சொத்து
+   _(214 chars)_ https://x.com/ungalsoththu/status/2130506298919727230
+8. (correction reply under 3) Correction: the station is Panagal Park on the Vaigai (Corridor 4, Yellow) line, not 'Vaishnavi'. TBM to Boat Club by Dec-end, barricades off Jan 2027, service to Panagal Park by Jul 2027 (both reported). Thread item 2 stands otherwise; source: https://tamil.samayam.com/tamil-nadu/chennai/panagal-park-metro-rail-project-chennai-metro-phase-2-project-service-open-on-2027/articleshow/136563732.cms
+   _(~350 chars, over the 280 limit; link still appended and clickable)_ https://x.com/ungalsoththu/status/2130506317231968446
+
+## Notes
+
+- Tweet 3 mismatch: our JSON text said "Panagal Park-2 ... Vaigai–Boat Club ... Vaigai–Panagal"; the posted text said "Vaishnavi". I did not edit between call and result, so the posting path altered the string (third consecutive day of text mangling on X posting, after Dec 7's Phase III tweet and Dec 8's two correction replies). Until that's fixed, keep any non-English or unfamiliar proper-noun tweet simple; check the returned URL text when possible.
+- Tweet 8 is over 280 chars (correction was prioritised over length). It carries the correct line name so the thread's substance is accurate.
+- The 4th-line bid date (Dec 23) and 33.38M/₹7.70 cr figures were verified by opening the article pages; the tiger diversions and Panagal Park details were verified on page, with Panagal dates labelled "reported" in the item note here and carried without attribution in the tweet (article itself is claim-based).
