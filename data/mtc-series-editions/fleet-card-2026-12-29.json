@@ -1,0 +1,50 @@
+{
+  "series": "fleet-card",
+  "agency": "MTC",
+  "title": "FLEET CARD",
+  "edition_no": 1,
+  "date_iso": "2026-12-29",
+  "date_label": "MON 29 DEC 2026",
+  "time_label": "07:45 IST",
+  "cadence": "07:45 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#YourCommute #YourData",
+  "hero": {
+    "value": "2,394",
+    "label": "buses reporting at the 7 AM peak",
+    "field": "db/data.json → fleet_by_hour[7][0]"
+  },
+  "stats": [
+    {
+      "value": "438",
+      "label": "buses with no trip right now",
+      "sub": "273 parked at termini",
+      "field": "ghost.now · ghost.now_at_terminus"
+    },
+    {
+      "value": "4,031",
+      "label": "distinct buses seen today",
+      "sub": "tracker coverage so far",
+      "field": "coverage.buses"
+    },
+    {
+      "value": "19.4",
+      "unit": "km/h",
+      "label": "city median bus speed",
+      "sub": "GPS-measured today",
+      "field": "speeds.median"
+    }
+  ],
+  "lede": "At the 7 AM peak this morning, 2,394 MTC buses were reporting GPS. By 07:45, 438 buses had no trip running — 273 of them parked at a terminus. 4,031 distinct buses have been seen by the tracker so far today.",
+  "context": [
+    "Reporting = buses that sent GPS fixes in the 7 AM hour (fleet_by_hour[7][0]).",
+    "No trip right now = no trip for 15 minutes while within 300 m of a terminus (ghost.rule: now_min 15, terminus_m 300).",
+    "City median bus speed = median of today's measured segment speeds (speeds.median).",
+    "Distinct buses seen today = buses with at least one GPS fix in the tracker's window (coverage.buses)."
+  ],
+  "method": "Source: the public Reclaim City rollup at mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-29T06:37+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "tweet_url": "https://x.com/ungalsoththu/status/2137734435055280328"
+}
