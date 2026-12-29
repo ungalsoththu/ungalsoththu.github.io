@@ -723,6 +723,10 @@ SERIES_META = {
                          blurb="New tenders from the four Chennai transport agencies.",
                          ta_title="ஒப்பந்தக் கண்காணிப்பு",
                          ta_blurb="சென்னையின் நான்கு போக்குவரத்து நிறுவனங்களின் புதிய ஒப்பந்தங்கள்."),
+    "service-changes": dict(agency="MTC", title="SERVICE CHANGES", cadence="16:00 DAILY",
+                            blurb="MTC's service-change board: new routes, stop changes, depot swaps, routes gone dark.",
+                            ta_title="சேவை மாற்றங்கள்",
+                            ta_blurb="புதிய வழித்தடங்கள், நிறுத்த மாற்றங்கள், கேஜ் மாற்றங்கள் — MTC-யின் தினசரி சேவை மாற்றப் பலகை."),
 }
 
 

@@ -10,7 +10,7 @@ if git diff --cached --quiet; then
   echo "publish: no changes"
   exit 0
 fi
-git commit -q -m "daily briefs: $(date +%F)"
+git commit -q -m "${1:-daily briefs: $(date +%F)}"
 if [ -n "${UNGALSOTHTHU_GH_TOKEN:-}" ]; then
   # Reset ambient credential helpers (gh/srikanthlogic) and auth as ungalsoththu.
   PUSH_OK=$(git -c credential.helper= \
