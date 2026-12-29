@@ -4,15 +4,25 @@
 One edition JSON -> one archived page + one X poster + one QR.
 
   build-edition  <edition.json> <outdir> [--render]
-      writes <outdir>/index.html   (poster canvas + full receipt, links, archive)
-             <outdir>/poster.html  (exact 1080x1350 canvas, for screenshotting)
-             <outdir>/qrcode.png   (QR -> the archived edition URL)
-             <outdir>/mascot.png   (desk mascot, copied next to the page)
-             <outdir>/poster.png   (only with --render; agent-browser screenshot)
+      writes <outdir>/index.html    (poster canvas + full receipt, links, archive)
+             <outdir>/ta/index.html (the same edition in Tamil; ta block in the JSON)
+             <outdir>/poster.html   (exact 1080x1350 canvas, English)
+             <outdir>/poster-ta.html (exact 1080x1350 canvas, Tamil)
+             <outdir>/qrcode.png    (QR -> the archived edition URL)
+             <outdir>/qrcode-ta.png (QR -> the Tamil page .../ta/)
+             <outdir>/mascot.png    (desk mascot, copied next to the page)
+             <outdir>/poster.png    (only with --render; English poster)
+             <outdir>/poster-ta.png (only with --render; Tamil poster)
+
+      Bilingual: X posts attach poster.png + poster-ta.png. Edition JSON carries an
+      optional `ta` block (title, date_label, cadence, series_name, hero.label,
+      stats[].label/sub, lede, context[], method); missing keys fall back to English.
 
   build-indexes  <editions-dir> <series-public-dir>
-      reads every *.json edition -> writes  series/index.html  (hub)
-                                       series/<slug>/index.html (series archive)
+      reads every *.json edition -> writes  series/index.html       (EN hub)
+                                       series/ta/index.html         (TA hub)
+                                       series/<slug>/index.html     (EN series archive)
+                                       series/<slug>/ta/index.html  (TA series archive)
 
 URLs (fixed): https://ungalsoththu.github.io/series/<slug>/<YYYY-MM-DD>/
 
@@ -35,7 +45,7 @@ MASCOT = Path(__file__).resolve().parent / "mascot.png"
 FONT_LINK = (
     '<link href="https://fonts.googleapis.com/css2?family=Anton'
     "&family=Oswald:wght@500;600;700&family=Share+Tech+Mono"
-    '&family=Noto+Sans+Tamil:wght@600;700&display=swap" rel="stylesheet">'
+    '&family=Noto+Sans+Tamil:wght@600;700;900&display=swap" rel="stylesheet">'
 )
 
 # --------------------------------------------------------------------------- CSS
@@ -116,6 +126,20 @@ html,body{background:#e9eef5}
 @keyframes p-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 html.still .p-anim{animation:none !important}
 @media (prefers-reduced-motion:reduce){.p-anim{animation:none !important}}
+/* --- Tamil edition (poster-ta / ta pages): Anton has no Tamil glyphs -> Noto Sans Tamil --- */
+.p-title.ta-t{font-family:'Noto Sans Tamil','Lohit Tamil','DejaVu Sans',sans-serif;
+  font-weight:900;line-height:1.3;letter-spacing:0;text-shadow:4px 5px 0 var(--skypale);
+  max-height:348px}
+.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil','DejaVu Sans',sans-serif}
+.p-top .ta-ser{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:20px;
+  letter-spacing:0;font-weight:700}
+.p-ed.ta-f{letter-spacing:0}
+.p-date.ta-f{letter-spacing:0}
+.p-hero-label.ta-f{letter-spacing:0;font-weight:600;line-height:1.35}
+.p-stat .l.ta-f{letter-spacing:0;line-height:1.32}
+.p-k.ta-f{letter-spacing:0;font-weight:600;font-size:21px;line-height:1.3}
+.p-tag.ta-f{letter-spacing:0}
+.p-band .src.ta-f{letter-spacing:0}
 """
 
 PAGE_CSS = """
@@ -212,11 +236,12 @@ FIT_JS = """
   function fitAll(){
     var t = document.querySelector('.p-title');
     if (t) {
+      var cap = parseInt(getComputedStyle(t).maxHeight, 10) || 330;
       var lo = 56, hi = 210, best = lo;
       while (lo <= hi) {
         var mid = (lo + hi) >> 1;
         t.style.fontSize = mid + 'px';
-        if (t.scrollWidth <= t.clientWidth + 1 && t.scrollHeight <= 330) {
+        if (t.scrollWidth <= t.clientWidth + 1 && t.scrollHeight <= cap) {
           best = mid; lo = mid + 1;
         } else { hi = mid - 1; }
       }
@@ -241,37 +266,73 @@ def esc(s) -> str:
     return html.escape(str(s), quote=True)
 
 
-def poster_markup(e: dict, qr_src: str = "qrcode.png", mascot_src: str = "mascot.png") -> str:
-    hero = e["hero"]
+POSTER_STRINGS = {
+    "en": dict(scan="SCAN FOR THE FULL RECEIPT →",
+               measured='DATA: <b>MEASURED, NOT CLAIMED</b> — GPS-TRACKED, NOT OFFICIAL CLAIMS',
+               band='DATA: reclaim.city · mtc.reclaimchennai.city <b>(CC BY 4.0)</b>'
+                    '<span class="ta">இது உங்கள் சொத்து</span>',
+               ed="EDITION", series="MTC ACCOUNTABILITY SERIES"),
+    "ta": dict(scan="முழு ரசீதுக்கு ஸ்கேன் செய்யுங்கள் →",
+               measured='தரவு: <b>அளந்த எண்கள், கூற்றுகளல்ல</b> — GPS அளவீடு, அதிகாரப்பூர்வ கூற்றல்ல',
+               band='தரவு: reclaim.city · mtc.reclaimchennai.city <b>(CC BY 4.0)</b>'
+                    '<span class="ta">இது உங்கள் சொத்து</span>',
+               ed="பதிப்பு", series="MTC கணக்குத் தொடர்"),
+}
+
+
+def localized(e: dict, lang: str) -> dict:
+    """Edition dict merged with its `ta` block for Tamil display (missing keys fall back to English)."""
+    if lang != "ta" or not e.get("ta"):
+        return e
+    ta = e["ta"]
+    d = {**e, **{k: v for k, v in ta.items() if k not in ("hero", "stats")}}
+    d["hero"] = {**e["hero"], **ta.get("hero", {})}
+    ta_stats = ta.get("stats", [])
+    d["stats"] = [{**s, **(ta_stats[i] if i < len(ta_stats) else {})}
+                  for i, s in enumerate(e["stats"])]
+    return d
+
+
+def poster_markup(e: dict, lang: str = "en", qr_src: str = "qrcode.png",
+                  mascot_src: str = "mascot.png") -> str:
+    d = localized(e, lang)
+    s = POSTER_STRINGS[lang]
+    taf = " ta-f" if lang == "ta" else ""
+    hero = d["hero"]
     unit = f'<span class="u"> {esc(hero["unit"])}</span>' if hero.get("unit") else ""
     stats = []
-    for s in e["stats"]:
-        su = f'<span class="u"> {esc(s["unit"])}</span>' if s.get("unit") else ""
-        sub = f'<div class="s">{esc(s["sub"])}</div>' if s.get("sub") else ""
+    for st in d["stats"]:
+        su = f'<span class="u"> {esc(st["unit"])}</span>' if st.get("unit") else ""
+        sub = f'<div class="s">{esc(st["sub"])}</div>' if st.get("sub") else ""
         stats.append(
-            f'<div class="p-stat"><div class="v">{esc(s["value"])}{su}</div>'
-            f'<div class="l">{esc(s["label"])}</div>{sub}</div>'
+            f'<div class="p-stat"><div class="v">{esc(st["value"])}{su}</div>'
+            f'<div class="l{taf}">{esc(st["label"])}</div>{sub}</div>'
         )
-    ed = f'EDITION {e["edition_no"]:02d}' if e.get("edition_no") else ""
+    ed = f'{s["ed"]} {d["edition_no"]:02d}' if d.get("edition_no") else ""
+    series_name = d.get("series_name") or s["series"]
+    ser = esc(series_name)
+    if lang == "ta":
+        ser = f'<span class="ta-ser">{ser}</span>'
+    title_cls = "p-title p-anim p-d2" + (" ta-t" if lang == "ta" else "")
     return f"""<div class="p-grain"></div>
 <div class="p-inner">
   <div class="p-top p-anim p-d1">
-    <div class="p-brand">UNGAL<b>·</b>SOTHTHU <b>//</b> {esc(e.get("series_name", "MTC ACCOUNTABILITY SERIES"))}</div>
-    <div class="p-sched"><span class="dot">●</span> {esc(e["cadence"])}</div>
+    <div class="p-brand">UNGAL<b>·</b>SOTHTHU <b>//</b> {ser}</div>
+    <div class="p-sched"><span class="dot">●</span> {esc(d["cadence"])}</div>
   </div>
   <div class="p-rule p-anim p-d1"></div>
   <div class="p-head">
     <div class="p-head-main">
-      <div class="p-chips p-anim p-d2"><span class="p-chip">[{esc(e["agency"])}]</span><span class="p-ed">{ed}</span></div>
-      <h1 class="p-title p-anim p-d2">{esc(e["title"])}</h1>
-      <div class="p-date p-anim p-d3">{esc(e["date_label"])} · {esc(e["time_label"])}</div>
+      <div class="p-chips p-anim p-d2"><span class="p-chip">[{esc(d["agency"])}]</span><span class="p-ed{taf}">{ed}</span></div>
+      <h1 class="{title_cls}">{esc(d["title"])}</h1>
+      <div class="p-date p-anim p-d3{taf}">{esc(d["date_label"])} · {esc(d["time_label"])}</div>
     </div>
     <div class="p-mascot p-anim p-d3"><div class="plate"><img src="{esc(mascot_src)}" alt="UngalSoththu bus mascot"></div></div>
   </div>
   <div class="p-board">
     <div class="p-hero p-anim p-d4">
       <div class="p-hero-num">{esc(hero["value"])}{unit}</div>
-      <div class="p-hero-label">{esc(hero["label"])}</div>
+      <div class="p-hero-label{taf}">{esc(hero["label"])}</div>
     </div>
     <div class="p-stats p-anim p-d5">
       {''.join(stats)}
@@ -280,25 +341,30 @@ def poster_markup(e: dict, qr_src: str = "qrcode.png", mascot_src: str = "mascot
   <div class="p-foot p-anim p-d5">
     <div class="p-qr"><img src="{esc(qr_src)}" alt="QR code to the archived edition page"></div>
     <div class="p-links">
-      <div class="p-k">SCAN FOR THE FULL RECEIPT →</div>
-      <div class="p-hash">{esc(e.get("hashtags", "#YourCommute #YourData"))}</div>
-      <div class="p-tag">DATA: <b>MEASURED, NOT CLAIMED</b> — GPS-TRACKED, NOT OFFICIAL CLAIMS</div>
+      <div class="p-k{taf}">{s["scan"]}</div>
+      <div class="p-hash">{esc(d.get("hashtags", "#YourCommute #YourData"))}</div>
+      <div class="p-tag{taf}">{s["measured"]}</div>
     </div>
   </div>
 </div>
 <div class="p-band">
-  <div class="url">{esc(e["edition_url"].replace("https://", ""))}</div>
-  <div class="src">DATA: reclaim.city · mtc.reclaimchennai.city <b>(CC BY 4.0)</b><span class="ta">இது உங்கள் சொத்து</span></div>
+  <div class="url">{esc(d["edition_url"].replace("https://", ""))}</div>
+  <div class="src{taf}">{s["band"]}</div>
 </div>"""
 
 
 def build_edition(e: dict, outdir: Path) -> None:
     outdir.mkdir(parents=True, exist_ok=True)
 
-    # QR -> the permanent edition URL.
+    # QR -> the permanent edition URL (Tamil QR -> the Tamil page).
     subprocess.run(
         ["qrencode", "-o", str(outdir / "qrcode.png"), "-s", "10", "-m", "2", "-l", "M",
          "--foreground=1F2C4E", "--background=FFFFFF", e["edition_url"]],
+        check=True,
+    )
+    subprocess.run(
+        ["qrencode", "-o", str(outdir / "qrcode-ta.png"), "-s", "10", "-m", "2", "-l", "M",
+         "--foreground=1F2C4E", "--background=FFFFFF", e["edition_url"] + "ta/"],
         check=True,
     )
     if MASCOT.exists():
@@ -322,6 +388,22 @@ def build_edition(e: dict, outdir: Path) -> None:
 </body></html>
 """
     (outdir / "poster.html").write_text(poster_html, encoding="utf-8")
+
+    # ----- Tamil poster -----
+    dta = localized(e, "ta")
+    poster_ta_html = f"""<!doctype html>
+<html lang="ta"><head><meta charset="utf-8">
+<title>{esc(dta.get("title", e["title"]))} — {esc(e["date_iso"])} · உங்கள் சொத்து</title>
+{FONT_LINK}
+<style>html,body{{margin:0}}{POSTER_CSS}</style></head>
+<body style="margin:0;width:1080px;height:1350px;overflow:hidden">
+{canvas_open}
+{poster_markup(e, lang="ta", qr_src="qrcode-ta.png")}
+</div>
+<script>{FIT_JS}</script>
+</body></html>
+"""
+    (outdir / "poster-ta.html").write_text(poster_ta_html, encoding="utf-8")
 
     # ----- full archived page -----
     rows = []
@@ -356,13 +438,16 @@ def build_edition(e: dict, outdir: Path) -> None:
     meta_desc = e["lede"][:300]
     canonical = e["edition_url"]
     og_img = e["edition_url"] + "poster.png"
+    hreflang = (f'\n<link rel="alternate" hreflang="en" href="{esc(canonical)}">'
+                f'\n<link rel="alternate" hreflang="ta" href="{esc(canonical)}ta/">'
+                f'\n<link rel="alternate" hreflang="x-default" href="{esc(canonical)}">')
 
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(e["title"])} · {esc(e["date_label"])} · UngalSoththu — உங்கள் சொத்து</title>
 <meta name="description" content="{esc(meta_desc)}">
-<link rel="canonical" href="{esc(canonical)}">
+<link rel="canonical" href="{esc(canonical)}">{hreflang}
 <meta property="og:title" content="{esc(e["title"])} — {esc(e["date_label"])} · UngalSoththu">
 <meta property="og:description" content="{esc(meta_desc)}">
 <meta property="og:image" content="{esc(og_img)}">
@@ -377,6 +462,7 @@ def build_edition(e: dict, outdir: Path) -> None:
 <nav class="top">
   <a class="brand" href="/"><img src="mascot.png" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
   <div class="links">
+    <a href="ta/"><b>தமிழ் →</b></a>
     <a href="{esc(e["series_url"])}">Series archive</a>
     <a href="{SITE}/series/">All series</a>
     <a href="{SITE}/daily-briefs/">Daily briefs</a>
@@ -415,7 +501,7 @@ def build_edition(e: dict, outdir: Path) -> None:
   <ul class="editions">
     <li><span class="d">{esc(e["date_iso"])}</span><span class="cur">{esc(e["title"])} — this edition</span></li>
   </ul>
-  <p class="method">Editions are archived here permanently, newest first, at <a href="{esc(e["series_url"])}">{esc(e["series_url"].replace("https://", ""))}</a>. Posters are attached to each @UngalSoththu post and kept beside the page as <code>poster.png</code>.</p>
+  <p class="method">Editions are archived here permanently, newest first, at <a href="{esc(e["series_url"])}">{esc(e["series_url"].replace("https://", ""))}</a>. Both posters (English <code>poster.png</code> · Tamil <code>poster-ta.png</code>) are attached to each @UngalSoththu post and kept beside the page. Tamil readers: this page is also in Tamil at <a href="ta/" lang="ta">ta/</a>.</p>
 </article>
 
 <footer class="site">
@@ -441,65 +527,240 @@ def build_edition(e: dict, outdir: Path) -> None:
 """
     (outdir / "index.html").write_text(page, encoding="utf-8")
 
+    # ----- Tamil archived page (ta/index.html) -----
+    ta_dir = outdir / "ta"
+    ta_dir.mkdir(parents=True, exist_ok=True)
+    (ta_dir / "index.html").write_text(ta_edition_page(e, dta), encoding="utf-8")
+
     if "--render" in sys.argv:
         render_poster(outdir)
 
 
+TA_PAGE_CSS = ("body,h1.head,h2.sec,.lede,article.receipt,nav.top,footer.site,ul.ctx,"
+               "ul.links,ul.editions,p.method,table.fig td,.stage-note"
+               "{font-family:'Noto Sans Tamil','Oswald','DejaVu Sans',sans-serif}\n"
+               "h1.head{font-weight:900}\n"
+               "table.fig td.v{font-family:'Anton','DejaVu Sans',sans-serif}\n"
+               "nav.top .brand{font-family:'Share Tech Mono',monospace}")
+
+TA_LINK_TAGS = [("தரவு", "data"), ("நேரலை வரைபடம்", "live map"), ("X பதிவு", "post"),
+                ("தொடர் காப்பகம்", "series"), ("எல்லாத் தொடர்கள்", "hub")]
+
+
+def ta_edition_page(e: dict, dta: dict) -> str:
+    """Full Tamil edition page at <edition>/ta/index.html (asset prefix ../)."""
+    rows = []
+    h = dta["hero"]
+    hu = f'<span class="u"> {esc(h["unit"])}</span>' if h.get("unit") else ""
+    rows.append(
+        f'<tr><td class="v">{esc(h["value"])}{hu}</td>'
+        f'<td>{esc(h["label"])}</td><td class="f">{esc(h.get("field", ""))}</td></tr>'
+    )
+    for s in dta["stats"]:
+        su = f'<span class="u"> {esc(s["unit"])}</span>' if s.get("unit") else ""
+        lab = esc(s["label"]) + (f'<br><span style="color:var(--steel);font-size:14px">{esc(s["sub"])}</span>' if s.get("sub") else "")
+        rows.append(
+            f'<tr><td class="v">{esc(s["value"])}{su}</td>'
+            f'<td>{lab}</td><td class="f">{esc(s.get("field", ""))}</td></tr>'
+        )
+    ctx = "".join(f"<li>{esc(c)}</li>" for c in dta.get("context", e.get("context", [])))
+    ta_tag = {en: ta for ta, en in TA_LINK_TAGS}
+    links = [(ta_tag["data"], e.get("data_label", "reclaim.city"), e["data_url"])]
+    if e.get("map_url"):
+        links.append((ta_tag["live map"], "mtc.reclaimchennai.city — live bus map", e["map_url"]))
+    if e.get("tweet_url"):
+        links.append((ta_tag["post"], "This edition on X (@UngalSoththu)", e["tweet_url"]))
+    links.append((ta_tag["series"], "இத் தொடரின் எல்லாப் பதிப்புகள்", e["series_url"] + "ta/"))
+    links.append((ta_tag["hub"], "UngalSoththu எல்லாத் தொடர்கள்", f"{SITE}/series/ta/"))
+    link_html = "\n".join(
+        f'<li><span class="tag">{esc(t)}</span><a href="{esc(u)}">{esc(l)}</a>'
+        f'<br><code>{esc(u)}</code></li>'
+        for t, l, u in links
+    )
+    ta_title_full = f'{dta.get("title", e["title"])} — {dta.get("date_label", e["date_label"])}, {e["time_label"]}'
+    ta_lede = dta.get("lede", e["lede"])
+    ta_method = dta.get("method", e["method"])
+    ta_canonical = e["edition_url"] + "ta/"
+    ta_desc = ta_lede[:300]
+    ta_og = ta_canonical + "poster-ta.png"
+    return f"""<!doctype html>
+<html lang="ta"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(dta.get("title", e["title"]))} · {esc(dta.get("date_label", e["date_label"]))} · உங்கள் சொத்து</title>
+<meta name="description" content="{esc(ta_desc)}">
+<link rel="canonical" href="{esc(ta_canonical)}">
+<link rel="alternate" hreflang="en" href="{esc(e["edition_url"])}">
+<link rel="alternate" hreflang="ta" href="{esc(ta_canonical)}">
+<link rel="alternate" hreflang="x-default" href="{esc(e["edition_url"])}">
+<meta property="og:title" content="{esc(dta.get("title", e["title"]))} — {esc(dta.get("date_label", e["date_label"]))} · உங்கள் சொத்து">
+<meta property="og:description" content="{esc(ta_desc)}">
+<meta property="og:image" content="{esc(ta_og)}">
+<meta property="og:url" content="{esc(ta_canonical)}">
+<meta name="twitter:card" content="summary_large_image">
+{FONT_LINK}
+<style>{POSTER_CSS}</style>
+<style>{PAGE_CSS}</style>
+<style>{TA_PAGE_CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top">
+  <a class="brand" href="{SITE}/"><img src="../mascot.png" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
+  <div class="links">
+    <a href="../"><b>English →</b></a>
+    <a href="../../ta/">தொடர் காப்பகம்</a>
+    <a href="{SITE}/series/ta/">எல்லாத் தொடர்கள்</a>
+    <a href="{SITE}/daily-briefs/">தினசரி சுருக்கம்</a>
+    <a href="https://x.com/UngalSoththu">@UngalSoththu ↗</a>
+  </div>
+</nav>
+
+<div class="stage" id="stage">
+  <div class="canvas" id="poster-canvas" data-composition-id="{esc(e["series"])}-{esc(e["date_iso"])}-ta" data-width="1080" data-height="1350">
+  {poster_markup(e, lang="ta", qr_src="../qrcode-ta.png", mascot_src="../mascot.png")}
+  </div>
+</div>
+<div class="stage-note">&gt;&gt; ரசீது — எண்கள், களங்கள், மூலங்கள், இணைப்புகள்</div>
+
+<article class="receipt">
+  <div class="kicker">[{esc(e["agency"])}] · {esc(dta.get("title", e["title"]))} · {esc(dta.get("date_label", e["date_label"]))} · {esc(e["time_label"])}</div>
+  <h1 class="head">{esc(ta_title_full)}</h1>
+  <p class="lede">{esc(ta_lede)}</p>
+
+  <h2 class="sec">ரசீது — ஒவ்வொரு எண்ணும் எங்கிருந்து வருகிறது</h2>
+  <table class="fig">
+    <tr><th>எண்</th><th>எதை அளக்கிறது</th><th>மூலத்தில் உள்ள களம்</th></tr>
+    {''.join(rows)}
+  </table>
+
+  <h2 class="sec">இதைப் படிக்கும் வழி</h2>
+  <ul class="ctx">{ctx}</ul>
+
+  <h2 class="sec">முறை &amp; மூலம்</h2>
+  <p class="method">{esc(ta_method)}</p>
+
+  <h2 class="sec">இணைப்புகள்</h2>
+  <ul class="links">{link_html}</ul>
+
+  <h2 class="sec">காப்பகம்</h2>
+  <ul class="editions">
+    <li><span class="d">{esc(e["date_iso"])}</span><span class="cur">{esc(dta.get("title", e["title"]))} — இந்தப் பதிப்பு</span></li>
+  </ul>
+  <p class="method">பதிப்புகள் இங்கே நிரந்தரமாகக் காப்பகப்படுத்தப்படுகின்றன, புதியது முதலில்: <a href="{esc(e["series_url"])}ta/">{esc(e["series_url"].replace("https://", ""))}ta/</a>. இரு சுவரொட்டிகளும் (ஆங்கிலம் <code>poster.png</code> · தமிழ் <code>poster-ta.png</code>) ஒவ்வொரு @UngalSoththu பதிவிலும் இணைக்கப்படுகின்றன. ஆங்கிலத்தில்: <a href="../">../</a>.</p>
+</article>
+
+<footer class="site">
+  <div><a href="{SITE}/">உங்கள் சொத்து</a> திட்டத்தின் ஒரு பகுதி · கண்காணிப்பு, ஆதரவல்ல. ஒவ்வொரு எண்ணும் மூலத்துடன். பயணிகளின் தனிப்பட்ட தரவு இல்லை.</div>
+  <div>தரவு: <a href="{esc(e["data_url"])}">{esc(e.get("data_label", "reclaim.city"))}</a></div>
+  <div class="ta-line">பொதுப் போக்குவரத்து ஒரு பொதுச் சொத்து. இது உங்கள் சொத்து.</div>
+</footer>
+</div>
+<script>
+(function(){{
+  var stage = document.getElementById('stage');
+  function fit(){{
+    var s = stage.clientWidth / 1080;
+    var c = stage.querySelector('.canvas');
+    c.style.transform = 'scale(' + s + ')';
+    stage.style.height = (1350 * s) + 'px';
+  }}
+  addEventListener('resize', fit); fit();
+}})();
+{FIT_JS}
+</script>
+</body></html>
+"""
+
+
 def render_poster(outdir: Path) -> None:
-    poster_html = (outdir / "poster.html").resolve()
-    png = (outdir / "poster.png").resolve()
-    url = f"file://{poster_html}?still=1"
-    subprocess.run(["agent-browser", "set", "viewport", "1080", "1350"], check=False)
-    subprocess.run(["agent-browser", "open", url], check=True)
-    subprocess.run(["agent-browser", "wait", "700"], check=True)
-    subprocess.run(["agent-browser", "screenshot", "#poster-canvas", str(png)], check=True)
-    print(f"poster: {png}")
+    for src, png_name in (("poster.html", "poster.png"), ("poster-ta.html", "poster-ta.png")):
+        poster_html = (outdir / src).resolve()
+        png = (outdir / png_name).resolve()
+        url = f"file://{poster_html}?still=1"
+        subprocess.run(["agent-browser", "set", "viewport", "1080", "1350"], check=False)
+        subprocess.run(["agent-browser", "open", url], check=True)
+        subprocess.run(["agent-browser", "wait", "700"], check=True)
+        subprocess.run(["agent-browser", "screenshot", "#poster-canvas", str(png)], check=True)
+        print(f"poster: {png}")
 
 
 # ---------------------------------------------------------------------- indexes
 
 SERIES_META = {
     "fleet-card": dict(agency="MTC", title="FLEET CARD", cadence="07:45 DAILY",
-                       blurb="Buses on the road vs buses claimed — GPS-measured every morning."),
+                       blurb="Buses on the road vs buses claimed — GPS-measured every morning.",
+                       ta_title="பேருந்து கணக்குச் சீட்டு",
+                       ta_blurb="சாலையில் ஓடும் பேருந்துகள் vs கூறப்படும் பேருந்துகள் — தினமும் காலை GPS அளவீடு."),
     "route-watch": dict(agency="MTC", title="ROUTE WATCH", cadence="19:00 DAILY",
-                        blurb="Route changes MTC didn't announce, caught from GPS."),
+                        blurb="Route changes MTC didn't announce, caught from GPS.",
+                        ta_title="வழித்தடக் கண்காணிப்பு",
+                        ta_blurb="MTC அறிவிக்காத வழித்தட மாற்றங்கள் — GPS-இல் பிடிபட்டவை."),
     "slowest-corridor": dict(agency="MTC", title="SLOWEST CORRIDOR", cadence="MON 09:30",
-                             blurb="Worst stretch and bunching of the week."),
+                             blurb="Worst stretch and bunching of the week.",
+                             ta_title="மிக மெதுவான பாதை",
+                             ta_blurb="இந்த வாரத்தின் மோசமான பிரிவும், பேருந்துகள் ஒன்றுசேரும் நிலையும்."),
     "ac-promise": dict(agency="MTC", title="AC PROMISE vs DELIVERY", cadence="FRI 18:30",
-                       blurb="Scheduled AC departures vs buses that showed."),
+                       blurb="Scheduled AC departures vs buses that showed.",
+                       ta_title="AC உறுதி vs நிறைவேற்றம்",
+                       ta_blurb="அட்டவணையில் இருந்த AC பேருந்துகள் vs உண்மையில் வந்தவை."),
     "ghost-fleet": dict(agency="MTC", title="GHOST FLEET", cadence="20:30 DAILY",
-                        blurb="Idle buses at termini — posts when they spike."),
+                        blurb="Idle buses at termini — posts when they spike.",
+                        ta_title="ஆவி கூட்டம்",
+                        ta_blurb="முனையங்களில் ஓய்வாக நிற்கும் பேருந்துகள் — அதிகரிக்கும்போது மட்டும் பதிவு."),
     "diversions": dict(agency="MTC", title="DIVERSIONS", cadence="AS IT HAPPENS",
-                       blurb="Police route changes and their MTC service impact."),
+                       blurb="Police route changes and their MTC service impact.",
+                       ta_title="திருப்புதல்கள்",
+                       ta_blurb="காவல்துறை வழி மாற்றங்களும், அதன் MTC சேவைத் தாக்கமும்."),
     "since-1972": dict(agency="MTC", title="SINCE 1972", cadence="1st, MONTHLY",
-                       blurb="One number from MTC's own 54-year record."),
+                       blurb="One number from MTC's own 54-year record.",
+                       ta_title="1972 முதல்",
+                       ta_blurb="MTC-யின் சொந்த 54 ஆண்டு பதிவேட்டிலிருந்து ஒரு எண்."),
     "rail-reach": dict(agency="CMRL · SR", title="RAIL REACH", cadence="WED 08:30",
-                       blurb="How much of Chennai reaches a metro / MRTS / suburban departure in 15 min."),
+                       blurb="How much of Chennai reaches a metro / MRTS / suburban departure in 15 min.",
+                       ta_title="ரயில் எட்டம்",
+                       ta_blurb="15 நிமிடத்தில் மெட்ரோ / MRTS / புறநகர் ரயில் எவ்வளவு சென்னையை எட்டுகிறது."),
     "tender-watch": dict(agency="CUMTA · MTC · CMRL · CMDA", title="TENDER WATCH", cadence="18:45 DAILY",
-                         blurb="New tenders from the four Chennai transport agencies."),
+                         blurb="New tenders from the four Chennai transport agencies.",
+                         ta_title="ஒப்பந்தக் கண்காணிப்பு",
+                         ta_blurb="சென்னையின் நான்கு போக்குவரத்து நிறுவனங்களின் புதிய ஒப்பந்தங்கள்."),
 }
 
 
-def _hub_template(title: str, body: str, desc: str) -> str:
+def _hub_template(title: str, body: str, desc: str, lang: str = "en", pfx: str = "") -> str:
+    alt = (f'<a href="{pfx}ta/"><b>தமிழ் →</b></a>' if lang == "en"
+           else f'<a href="{pfx}../"><b>English →</b></a>')
+    if lang == "ta":
+        extra_css = TA_PAGE_CSS
+        links = (f'<a href="{SITE}/series/ta/">எல்லாத் தொடர்கள்</a>'
+                 f'<a href="{SITE}/daily-briefs/">தினசரி சுருக்கம்</a>')
+        foot = ('<div><a href="{SITE}/">உங்கள் சொத்து</a> திட்டத்தின் ஒரு பகுதி · கண்காணிப்பு, ஆதரவல்ல. '
+                'ஒவ்வொரு எண்ணும் மூலத்துடன். பயணிகளின் தனிப்பட்ட தரவு இல்லை.</div>'
+                '<div class="ta-line">பொதுப் போக்குவரத்து ஒரு பொதுச் சொத்து. இது உங்கள் சொத்து.</div>')
+    else:
+        extra_css = ""
+        links = (f'<a href="{SITE}/series/">All series</a>'
+                 f'<a href="{SITE}/daily-briefs/">Daily briefs</a>')
+        foot = ('<div>Part of the <a href="{SITE}/">UngalSoththu desk</a> · Monitoring, not endorsement. '
+                'Every number sourced. No rider personal data.</div>'
+                '<div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>')
     return f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · UngalSoththu — உங்கள் சொத்து</title>
 <meta name="description" content="{esc(desc)}">
 {FONT_LINK}
 <style>{POSTER_CSS}</style>
 <style>{PAGE_CSS}</style>
+<style>{extra_css}</style>
 </head><body><div class="wrap">
 <nav class="top">
-  <a class="brand" href="/"><img src="mascot.png" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
-  <div class="links"><a href="{SITE}/series/">All series</a>
-  <a href="{SITE}/daily-briefs/">Daily briefs</a>
+  <a class="brand" href="/"><img src="{pfx}mascot.png" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
+  <div class="links">{alt}{links}
   <a href="https://x.com/UngalSoththu">@UngalSoththu ↗</a></div>
 </nav>
 {body}
 <footer class="site">
-  <div>Part of the <a href="{SITE}/">UngalSoththu desk</a> · Monitoring, not endorsement. Every number sourced. No rider personal data.</div>
-  <div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>
+  {foot}
 </footer></div></body></html>
 """
 
@@ -513,7 +774,7 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
     if MASCOT.exists():
         shutil.copyfile(MASCOT, series_root / "mascot.png")
 
-    cards = []
+    cards, ta_cards = [], []
     for slug, items in sorted(eds.items()):
         items.sort(key=lambda x: x["date_iso"], reverse=True)
         meta = SERIES_META.get(slug, {})
@@ -523,6 +784,12 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
   <h3>{esc(latest['title'])}</h3>
   <p>{esc(meta.get('blurb', ''))}</p>
   <div class="meta">LATEST {esc(latest['date_label'])} · {len(items)} EDITION{'S' if len(items)>1 else ''}</div>
+</a>""")
+        ta_cards.append(f"""<a class="hub-card" href="{esc(latest['series_url'])}ta/">
+  <span class="tag">[{esc(latest['agency'])}] · {esc(meta.get('cadence', ''))}</span>
+  <h3>{esc(meta.get('ta_title', latest['title']))}</h3>
+  <p>{esc(meta.get('ta_blurb', ''))}</p>
+  <div class="meta">சமீபத்தியது {esc(latest['date_iso'])} · {len(items)} பதிப்புகள்</div>
 </a>""")
     body = f"""<div class="kicker" style="margin-top:26px">UNGALSOTHTHU · RECLAIM CITY SERIES</div>
 <h1 class="head">Chennai transit, measured — the series</h1>
@@ -534,13 +801,31 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
                       "UngalSoththu series archive — GPS-measured Chennai bus and rail data, one page per edition."),
         encoding="utf-8")
 
+    ta_body = f"""<div class="kicker" style="margin-top:26px">உங்கள் சொத்து · RECLAIM CITY தொடர்கள்</div>
+<h1 class="head">சென்னை போக்குவரத்து, அளந்து காட்டப்பட்டது — தொடர்கள்</h1>
+<div class="hub-mascot"><img src="../mascot.png" alt="UngalSoththu bus mascot"></div>
+<p class="lede">ஒவ்வொரு தொடரும் Reclaim City-யின் திறந்த பேருந்து/GPS தரவில் ஓடுகிறது (reclaim.city, CC BY 4.0). ஒவ்வொரு பதிப்பும் ஒரு சுவரொட்டி, ஒரு பக்கம், ஒவ்வொரு எண்ணுக்கும் பின்னணிக் களத்துடன் ஒரு ரசீது.</p>
+<div class="hub-list">{''.join(ta_cards)}</div>"""
+    ta_root = series_root / "ta"
+    ta_root.mkdir(parents=True, exist_ok=True)
+    (ta_root / "index.html").write_text(
+        _hub_template("சென்னை போக்குவரத்து தொடர்கள் — காப்பகம்", ta_body,
+                      "UngalSoththu தொடர் காப்பகம் — GPS-அளந்த சென்னை பேருந்து, ரயில் தரவு, ஒரு பதிப்புக்கு ஒரு பக்கம்.",
+                      lang="ta", pfx="../"),
+        encoding="utf-8")
+
     for slug, items in eds.items():
         items.sort(key=lambda x: x["date_iso"], reverse=True)
-        rows = []
+        rows, ta_rows = [], []
         for it in items:
+            ita = localized(it, "ta")
             rows.append(
                 f'<li><span class="d">{esc(it["date_iso"])} · {esc(it["time_label"])}</span>'
                 f'<a href="{esc(it["edition_url"])}">{esc(it["title"])} — {esc(it["hero"]["value"])} {esc(it["hero"]["label"])}</a></li>'
+            )
+            ta_rows.append(
+                f'<li><span class="d">{esc(it["date_iso"])} · {esc(it["time_label"])}</span>'
+                f'<a href="{esc(it["edition_url"])}ta/">{esc(ita.get("title", it["title"]))} — {esc(it["hero"]["value"])} {esc(ita["hero"].get("label", it["hero"]["label"]))}</a></li>'
             )
         latest = items[0]
         meta = SERIES_META.get(slug, {})
@@ -556,7 +841,20 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
             _hub_template(f"{latest['title']} — series archive", b,
                           f"Archive of the {latest['title']} series — UngalSoththu."),
             encoding="utf-8")
-    print(f"indexes: {len(eds)} series -> {series_root}")
+        ta_b = f"""<div class="kicker" style="margin-top:26px">[{esc(latest["agency"])}] · {esc(latest.get("cadence", ""))}</div>
+<h1 class="head">{esc(meta.get("ta_title", latest["title"]))}</h1>
+<p class="lede">{esc(meta.get("ta_blurb", ""))}</p>
+<h2 class="sec">பதிப்புகள் — புதியது முதலில்</h2>
+<ul class="editions">{''.join(ta_rows)}</ul>
+<p class="method">ஒவ்வொரு பதிப்பும் <a href="{esc(latest["data_url"])}">{esc(latest.get("data_label", "reclaim.city"))}</a> தரவிலிருந்து உருவாக்கப்படுகிறது. மூலம்: reclaim.city (CC BY 4.0).</p>"""
+        ta_d = d / "ta"
+        ta_d.mkdir(parents=True, exist_ok=True)
+        (ta_d / "index.html").write_text(
+            _hub_template(f"{meta.get('ta_title', latest['title'])} — தொடர் காப்பகம்", ta_b,
+                          f"{meta.get('ta_title', latest['title'])} தொடரின் காப்பகம் — உங்கள் சொத்து.",
+                          lang="ta", pfx="../../"),
+            encoding="utf-8")
+    print(f"indexes: {len(eds)} series (en+ta) -> {series_root}")
 
 
 def _resolve_urls(e: dict) -> dict:
