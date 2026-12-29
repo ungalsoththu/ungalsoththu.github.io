@@ -732,19 +732,19 @@ SERIES_META = {
 
 def _hub_template(title: str, body: str, desc: str, lang: str = "en", pfx: str = "") -> str:
     alt = (f'<a href="{pfx}ta/"><b>தமிழ் →</b></a>' if lang == "en"
-           else f'<a href="{pfx}../"><b>English →</b></a>')
+           else '<a href="../"><b>English →</b></a>')
     if lang == "ta":
         extra_css = TA_PAGE_CSS
         links = (f'<a href="{SITE}/series/ta/">எல்லாத் தொடர்கள்</a>'
                  f'<a href="{SITE}/daily-briefs/">தினசரி சுருக்கம்</a>')
-        foot = ('<div><a href="{SITE}/">உங்கள் சொத்து</a> திட்டத்தின் ஒரு பகுதி · கண்காணிப்பு, ஆதரவல்ல. '
-                'ஒவ்வொரு எண்ணும் மூலத்துடன். பயணிகளின் தனிப்பட்ட தரவு இல்லை.</div>'
+        foot = (f'<div>Part of the <a href="{SITE}/">UngalSoththu desk</a> (உங்கள் சொத்து) · கண்காணிப்பு, '
+                'ஆதரவல்ல. ஒவ்வொரு எண்ணும் மூலத்துடன். பயணிகளின் தனிப்பட்ட தரவு இல்லை.</div>'
                 '<div class="ta-line">பொதுப் போக்குவரத்து ஒரு பொதுச் சொத்து. இது உங்கள் சொத்து.</div>')
     else:
         extra_css = ""
         links = (f'<a href="{SITE}/series/">All series</a>'
                  f'<a href="{SITE}/daily-briefs/">Daily briefs</a>')
-        foot = ('<div>Part of the <a href="{SITE}/">UngalSoththu desk</a> · Monitoring, not endorsement. '
+        foot = (f'<div>Part of the <a href="{SITE}/">UngalSoththu desk</a> · Monitoring, not endorsement. '
                 'Every number sourced. No rider personal data.</div>'
                 '<div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>')
     return f"""<!doctype html>

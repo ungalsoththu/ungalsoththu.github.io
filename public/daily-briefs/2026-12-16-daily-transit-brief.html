@@ -9,88 +9,103 @@
 <meta property="og:description" content="Chennai/Tamil Nadu transit news brief for 16 Dec 2026 (Wed), with sources — the UngalSoththu desk.">
 <meta property="og:image" content="https://ungalsoththu.github.io/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Share+Tech+Mono&family=Noto+Sans+Tamil:wght@600;700;900&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg: #0b2e2f; --fg: #eef7f5; --muted: #c9e4e0;
-  --accent: #f0b429; --accent-alt: #8fd0c8;
-  --danger: #c62828; --card: rgba(17,52,53,0.85);
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0; background: var(--bg); color: var(--fg);
-  font-family: Inter, 'Noto Sans Tamil', system-ui, sans-serif;
-  line-height: 1.65; -webkit-font-smoothing: antialiased;
-}
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-.wrap { max-width: 780px; margin: 0 auto; padding: 0 20px 64px; }
-header.site {
-  border-bottom: 1px solid rgba(238,247,245,0.14);
-  padding: 28px 0 22px; margin-bottom: 8px;
-}
-.wordmark {
-  font-size: 26px; font-weight: 800; letter-spacing: 0.14em; color: var(--fg);
-}
-.wordmark .ta { color: var(--accent-alt); font-weight: 600; letter-spacing: 0; margin-left: 10px; }
-.tagline { color: var(--muted); font-size: 15px; margin-top: 6px; max-width: 620px; }
-nav.links { margin-top: 14px; font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
-nav.links a { color: var(--accent-alt); font-weight: 600; }
-h1 { font-size: 26px; margin: 34px 0 6px; }
-h2 { font-size: 19px; margin: 30px 0 10px; color: var(--accent-alt); }
-section.brief-list { margin-top: 18px; }
-.brief-row {
-  display: flex; align-items: baseline; gap: 14px;
-  padding: 10px 0; border-bottom: 1px solid rgba(238,247,245,0.09);
-}
-.brief-row .date { min-width: 150px; font-weight: 700; color: var(--fg); }
-.brief-row .meta { color: var(--muted); font-size: 14px; }
-.brief-row .thread { margin-left: auto; font-size: 13px; white-space: nowrap; }
-.card {
-  background: var(--card); border: 1px solid rgba(238,247,245,0.12);
-  border-radius: 12px; padding: 18px 20px; margin: 18px 0;
-}
-article {
-  background: var(--card); border: 1px solid rgba(238,247,245,0.12);
-  border-radius: 12px; padding: 26px 30px; margin-top: 18px;
-}
-article h1 { font-size: 24px; margin-top: 0; }
-article h2 { color: var(--accent-alt); }
-article a { word-break: break-word; }
-article blockquote {
-  border-left: 3px solid var(--accent); margin: 14px 0; padding: 2px 16px;
-  color: var(--muted);
-}
-.crumb { font-size: 13px; color: var(--muted); margin-top: 22px; }
-.crumb a { color: var(--accent-alt); }
-footer.site {
-  margin-top: 56px; border-top: 1px solid rgba(238,247,245,0.14);
-  padding-top: 20px; color: var(--muted); font-size: 14px;
-}
-footer.site .ta-line { color: var(--accent); font-weight: 700; }
-.updated { color: var(--muted); font-size: 13px; margin-top: 4px; }table { border-collapse: collapse; margin: 12px 0; width: 100%; }
-table td, table th { border: 1px solid rgba(238,247,245,0.18); padding: 8px 12px; text-align: left; font-size: 0.93em; }
-table th { background: rgba(240,180,41,0.12); }
-table .dim { font-weight: 400; }
-.cols { display: flex; gap: 24px; flex-wrap: wrap; }
-.cols > div { flex: 1; min-width: 260px; }
-.cols ul { padding-left: 20px; margin: 6px 0; }
-.dim { color: var(--muted); font-size: 0.9em; }
+:root{--paper:#ffffff;--ink:#1f2c4e;--royal:#2f4d95;--sky:#58b7d8;--skypale:#d9ecf6;
+  --orange:#d9772b;--steel:#5f6e8f;--line:#d5e0ee;--deep:#1c2a4a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#eef3f9;color:var(--ink);
+  font-family:'Oswald','DejaVu Sans',sans-serif;line-height:1.6;font-weight:500}
+a{color:var(--royal);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 64px}
+nav.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:20px 0 16px;border-bottom:2px solid var(--royal);flex-wrap:wrap;
+  font-family:'Share Tech Mono',monospace;font-size:15px;letter-spacing:2px}
+nav.top .brand{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:12px}
+nav.top .brand img{width:44px;height:44px;border-radius:10px;border:2px solid var(--sky);
+  background:#fff;display:block}
+nav.top .brand b{color:var(--royal);font-weight:400}
+nav.top .links{display:flex;gap:18px;flex-wrap:wrap}
+nav.top .links a{text-decoration:none}
+nav.top .links a:hover{text-decoration:underline}
+.kicker{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
+  color:var(--orange);text-transform:uppercase;margin-top:26px}
+h1{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:44px;
+  line-height:1.08;color:var(--royal);margin:8px 0 10px;letter-spacing:.5px;
+  text-shadow:3px 4px 0 var(--skypale)}
+h2{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
+  text-transform:uppercase;color:var(--orange);margin:30px 0 10px;
+  border-top:1px solid var(--line);padding-top:16px}
+h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:20px;color:var(--royal)}
+.updated{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:.5px;
+  color:var(--steel);line-height:1.7;margin-top:4px}
+.updated a{text-decoration:underline}
+.hub-mascot{display:flex;justify-content:flex-end;margin-top:-8px}
+.hub-mascot img{width:120px;height:120px;border-radius:24px;border:3px solid var(--sky);
+  background:#fff;box-shadow:6px 8px 0 var(--skypale)}
+section.brief-list{margin-top:22px;background:var(--paper);border:1px solid var(--line);
+  border-radius:14px;padding:6px 26px}
+.brief-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  padding:12px 0;border-bottom:1px solid var(--line)}
+.brief-row:last-child{border-bottom:none}
+.brief-row .date{min-width:170px;font-family:'Share Tech Mono',monospace;font-size:13px;
+  letter-spacing:1px;color:var(--steel)}
+.brief-row a{font-weight:600}
+.brief-row .meta{color:var(--steel);font-size:14px}
+.brief-row .thread{margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:12px;
+  letter-spacing:1px;white-space:nowrap}
+.brief-row .thread a{font-weight:400}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:16px 20px;margin:20px 0;border-top:5px solid var(--sky)}
+article{background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  margin-top:24px;padding:30px 34px 34px}
+article h1{font-size:36px;margin:0 0 14px;text-shadow:2px 3px 0 var(--skypale)}
+article h2{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2.5px;
+  margin:30px 0 10px}
+article h3{margin:20px 0 6px}
+article p{margin:10px 0}
+article ul,article ol{margin:10px 0 10px 22px}
+article li{padding:3px 0}
+article strong{font-weight:600}
+article a{word-break:break-word;text-decoration:underline}
+article blockquote{border-left:3px solid var(--sky);background:#f5f9fd;
+  margin:14px 0;padding:8px 16px;border-radius:0 8px 8px 0}
+article hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+code{font-family:'Share Tech Mono',monospace;font-size:.88em;background:#f2f6fb;
+  border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--steel)}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px}
+table th{text-align:left;font-family:'Share Tech Mono',monospace;font-size:12px;
+  letter-spacing:1.5px;color:var(--steel);font-weight:400;text-transform:uppercase;
+  padding:6px 10px 6px 0;border-bottom:2px solid var(--sky)}
+table td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line);
+  vertical-align:top;font-weight:500}
+table .dim{font-weight:400}
+.crumb{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:1px;
+  color:var(--steel);margin-top:26px}
+.crumb a{text-decoration:none}
+.cols{display:flex;gap:24px;flex-wrap:wrap}
+.cols>div{flex:1;min-width:260px}
+.cols ul{padding-left:20px;margin:6px 0}
+.dim{color:var(--steel);font-size:.92em;font-weight:400}
+footer.site{margin-top:56px;background:var(--deep);border-radius:14px;padding:22px 26px;
+  font-size:14px;color:#9fc3e8;font-weight:400;line-height:1.6}
+footer.site a{color:#fff;text-decoration:underline}
+footer.site .ta-line{color:var(--sky);font-weight:700;margin-top:6px}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="site">
-  <div class="wordmark"><a href="/" style="color:inherit">UNGALSOTHTHU</a><span class="ta">உங்கள் சொத்து</span></div>
-  <div class="tagline">Public transit and urban infrastructure, examined with open data — in the public interest. Chennai &amp; Tamil Nadu: MTC, CMRL, suburban rail, CUMTA, TNSTC, SETC.</div>
-  <nav class="links">
+<nav class="top">
+  <a class="brand" href="/"><img src="/mascot.png" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
+  <div class="links">
     <a href="/">Home</a>
+    <a href="/series/">Series</a>
     <a href="/daily-briefs/">Daily briefs</a>
     <a href="/grm-weekly/">GRM weeklies</a>
-    <a href="https://x.com/UngalSoththu">@UngalSoththu on X</a>
-    <a href="https://logicinczo.github.io/chennai-flood-undersight/">ChennaiFloodUndersight</a>
-  </nav>
-</header>
+    <a href="https://x.com/UngalSoththu">@UngalSoththu ↗</a>
+  </div>
+</nav>
 <div class="crumb"><a href="index.html">← All briefs</a></div><article><h1 id="daily-chennai-transit-brief--2026-12-16">Daily Chennai Transit
 Brief — 2026-12-16</h1>
 <p>Thread: <a
@@ -231,7 +246,7 @@ href="https://x.com/ungalsoththu/status/2133045839471776127">https://x.com/ungal
 needed.</p>
 </article>
 <footer class="site">
-  <div>UngalSoththu — an <b>AI-native</b> transit &amp; public-assets desk, run on Zo Computer · <a href="https://ungalsoththu.github.io/">ungalsoththu.github.io</a>. Sources: linked news reports and agency replies; figures are as reported by the cited publication on the cited date.</div>
+  <div>Part of the <a href="https://ungalsoththu.github.io/">UngalSoththu desk</a> — an <b>AI-native</b> transit &amp; public-assets desk, run on Zo Computer. Monitoring, not endorsement. Every number sourced; sources are linked reports and agency replies, as reported on the cited date. No rider personal data.</div>
   <div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>
 </footer>
 </div>

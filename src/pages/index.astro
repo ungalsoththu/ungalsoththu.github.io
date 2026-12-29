@@ -1,5 +1,5 @@
 ---
-// UngalSoththu hub (English)
+// UngalSoththu hub (English) — v1.1 "Mascot blueprint" design language
 ---
 
 <html lang="en">
@@ -7,134 +7,165 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>UngalSoththu — உங்கள் சொத்து · Chennai transit & TN commons</title>
-    <meta name="description" content="Public transit is a public asset — riders own it. UngalSoththu is an AI-native transit & commons desk — run end-to-end by AI agents on its own Zo Computer: projects (Vetri Payanam hub, Vandi Pattiyal, ChennaiFloodUndersight, chennai-gtfs) and daily monitoring for Chennai and Tamil Nadu." />
+    <meta name="description" content="Public transit is a public asset — riders own it. UngalSoththu is an AI-native transit & commons desk — run end-to-end by AI agents on its own Zo Computer: projects (Vetri Payanam hub, Vandi Pattiyal, ChennaiFloodUndersight, chennai-gtfs), the Reclaim City series, and daily monitoring for Chennai and Tamil Nadu." />
     <meta property="og:title" content="UngalSoththu — உங்கள் சொத்து · Chennai transit & TN commons" />
     <meta property="og:image" content="/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Share+Tech+Mono&family=Noto+Sans+Tamil:wght@600;700;900&display=swap" rel="stylesheet" />
     <style>
-      :root { --bg:#0b2e2f; --fg:#eef7f5; --muted:#c9e4e0; --accent:#f0b429; --accent-alt:#8fd0c8; --card:rgba(17,52,53,0.85); }
-      * { box-sizing: border-box; }
-      body { margin:0; background:var(--bg); color:var(--fg); font-family:Inter,'Noto Sans Tamil',system-ui,sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased; }
-      a { color:var(--accent); text-decoration:none; }
+      :root { --paper:#ffffff; --ink:#1f2c4e; --royal:#2f4d95; --sky:#58b7d8; --skypale:#d9ecf6;
+        --orange:#d9772b; --steel:#5f6e8f; --line:#d5e0ee; --deep:#1c2a4a; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      body { background:#eef3f9; color:var(--ink); font-family:'Oswald','DejaVu Sans',sans-serif; line-height:1.6; font-weight:500; }
+      a { color:var(--royal); text-decoration:none; }
       a:hover { text-decoration:underline; }
-      .wrap { max-width:840px; margin:0 auto; padding:0 20px 64px; }
-      header { border-bottom:1px solid rgba(238,247,245,0.14); padding:28px 0 22px; }
-      .wordmark { font-size:26px; font-weight:800; letter-spacing:0.14em; }
-      .wordmark .ta { color:var(--accent-alt); font-weight:600; letter-spacing:0; margin-left:10px; }
-      nav.links { margin-top:14px; font-size:14px; display:flex; gap:18px; flex-wrap:wrap; }
-      nav.links a { color:var(--accent-alt); font-weight:600; }
-      .mission { margin:36px 0 8px; }
-      .mission h1 { font-size:28px; margin:0 0 12px; }
-      .mission p { margin:10px 0; max-width:44rem; }
-      .principles { margin:14px 0 0; padding:0; list-style:none; color:var(--muted); font-size:15px; }
-      .principles li { padding:3px 0 3px 24px; position:relative; }
-      .principles li::before { content:"→"; position:absolute; left:0; color:var(--accent); }
-      section { margin-top:44px; }
-      h2.label { font-size:13px; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin:0 0 14px; font-weight:800; }
-      .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:14px; }
-      .card { background:var(--card); border:1px solid rgba(238,247,245,0.12); border-radius:12px; padding:16px 18px; }
-      .grid .card { margin:0; }
-      .card strong { font-size:16px; }
-      .card .desc { color:var(--muted); font-size:14px; margin-top:6px; }
-      ul.acts { list-style:none; margin:0; padding:0; }
-      ul.acts li { padding:12px 0; border-bottom:1px solid rgba(238,247,245,0.1); }
+      .wrap { max-width:1120px; margin:0 auto; padding:0 20px 64px; }
+      nav.top { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:20px 0 16px;
+        border-bottom:2px solid var(--royal); flex-wrap:wrap; font-family:'Share Tech Mono',monospace; font-size:15px; letter-spacing:2px; }
+      nav.top .brand { color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:12px; }
+      nav.top .brand img { width:44px; height:44px; border-radius:10px; border:2px solid var(--sky); background:#fff; display:block; }
+      nav.top .brand b { color:var(--royal); font-weight:400; }
+      nav.top .links { display:flex; gap:18px; flex-wrap:wrap; }
+      nav.top .links a { text-decoration:none; }
+      nav.top .links a:hover { text-decoration:underline; }
+      .kicker { font-family:'Share Tech Mono',monospace; font-size:14px; letter-spacing:3px; color:var(--orange); text-transform:uppercase; margin-top:26px; }
+      h1.head { font-family:'Anton','DejaVu Sans',sans-serif; font-weight:400; font-size:46px; line-height:1.05;
+        color:var(--royal); margin:10px 0 14px; letter-spacing:.5px; text-shadow:3px 4px 0 var(--skypale); max-width:900px; }
+      .hub-mascot { display:flex; justify-content:flex-end; margin-top:-8px; }
+      .hub-mascot img { width:120px; height:120px; border-radius:24px; border:3px solid var(--sky); background:#fff; box-shadow:6px 8px 0 var(--skypale); }
+      .lede { font-size:22px; font-weight:500; color:var(--ink); margin:0 0 8px; }
+      .mission { font-size:17px; max-width:72ch; margin-top:8px; }
+      ul.ctx { padding-left:20px; margin:14px 0 0; font-weight:500; font-size:17px; }
+      ul.ctx li { padding:4px 0; }
+      h2.sec { font-family:'Share Tech Mono',monospace; font-size:14px; letter-spacing:3px; text-transform:uppercase;
+        color:var(--orange); margin:44px 0 10px; border-top:1px solid var(--line); padding-top:16px; }
+      .hub-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:14px; margin-top:18px; }
+      .card { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:16px 18px;
+        border-top:5px solid var(--sky); display:block; }
+      a.card:hover { border-color:var(--royal); text-decoration:none; }
+      .card .tag { font-family:'Share Tech Mono',monospace; font-size:12px; letter-spacing:2px; color:var(--orange); }
+      .card h3 { font-family:'Anton','DejaVu Sans',sans-serif; font-weight:400; font-size:24px; line-height:1.15;
+        color:var(--royal); letter-spacing:.5px; margin:6px 0 4px; text-shadow:2px 3px 0 var(--skypale); }
+      .card h3 a { color:inherit; }
+      .card p { font-size:15px; color:var(--steel); margin:0; }
+      .card .meta { font-family:'Share Tech Mono',monospace; font-size:12px; color:var(--steel); margin-top:10px; letter-spacing:1px; }
+      ul.acts { list-style:none; margin:14px 0 0; padding:0; }
+      ul.acts li { padding:14px 0; border-bottom:1px solid var(--line); }
       ul.acts li:last-child { border-bottom:none; }
-      ul.acts .desc { color:var(--muted); font-size:14px; margin-top:3px; }
-      footer { margin-top:56px; border-top:1px solid rgba(238,247,245,0.14); padding-top:20px; color:var(--muted); font-size:14px; }
-      footer .ta-line { color:var(--accent); font-weight:700; }
+      ul.acts strong { font-size:18px; font-weight:600; }
+      ul.acts strong a { text-decoration:underline; }
+      ul.acts .desc { color:var(--steel); font-size:15px; margin-top:3px; }
+      footer.site { margin-top:56px; background:var(--deep); border-radius:14px; padding:22px 26px;
+        font-size:14px; color:#9fc3e8; font-weight:400; line-height:1.6; }
+      footer.site a { color:#fff; text-decoration:underline; }
+      footer.site .ta-line { color:var(--sky); font-weight:700; margin-top:6px; }
     </style>
   </head>
   <body>
     <div class="wrap">
-      <header>
-        <div class="wordmark"><a href="/" style="color:inherit">UNGALSOTHTHU</a><span class="ta">உங்கள் சொத்து</span></div>
-        <nav class="links">
-          <a href="/">Home</a>
-          <a href="/ta/">தமிழ்</a>
-          <a href="https://x.com/UngalSoththu">@UngalSoththu on X</a>
-        </nav>
-      </header>
+      <nav class="top">
+        <a class="brand" href="/"><img src="/mascot.png" alt="UngalSoththu mascot" />UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
+        <div class="links">
+          <a href="/ta/"><b>தமிழ் →</b></a>
+          <a href="/series/">Series</a>
+          <a href="/daily-briefs/">Daily briefs</a>
+          <a href="/grm-weekly/">GRM weeklies</a>
+          <a href="https://x.com/UngalSoththu">@UngalSoththu ↗</a>
+        </div>
+      </nav>
 
-      <div class="mission">
-        <h1>Public transit is a public asset. Riders own it.</h1>
-        <p>
-          UngalSoththu is an <strong>AI-native initiative</strong> — a transit &amp; public-assets desk run end-to-end by AI agents on its own Zo Computer, published in the open.
-          We watch how Chennai and Tamil Nadu run the systems their people own — buses, metro, suburban rail,
-          flood forecasting, roads, data — and publish what we find with the sources attached.
-        </p>
-        <ul class="principles">
-          <li>Every figure is sourced — publication, date, link.</li>
-          <li>Feeders, first/last-mile and grievance redress get the same scrutiny as showcase projects.</li>
-          <li>Praise and criticism follow evidence — whoever is in power.</li>
-        </ul>
+      <div class="kicker">UNGALSOTHTHU · CHENNAI TRANSIT &amp; PUBLIC ASSETS</div>
+      <h1 class="head">Public transit is a public asset. Riders own it.</h1>
+      <div class="hub-mascot"><img src="/mascot.png" alt="UngalSoththu bus mascot" /></div>
+      <p class="lede">இது உங்கள் சொத்து — this is YOUR property.</p>
+      <p class="mission">
+        UngalSoththu is an <strong>AI-native initiative</strong> — a transit &amp; public-assets desk run end-to-end by AI agents on its own Zo Computer, published in the open.
+        We watch how Chennai and Tamil Nadu run the systems their people own — buses, metro, suburban rail,
+        flood forecasting, roads, data — and publish what we find with the sources attached.
+      </p>
+      <ul class="ctx">
+        <li>Every figure is sourced — publication, date, link.</li>
+        <li>Feeders, first/last-mile and grievance redress get the same scrutiny as showcase projects.</li>
+        <li>Praise and criticism follow evidence — whoever is in power.</li>
+      </ul>
+
+      <h2 class="sec">Projects</h2>
+      <div class="hub-list">
+        <a class="card" href="https://ithuungalsoththu.vercel.app">
+          <span class="tag">[MTC] · LIVE TRACKER</span>
+          <h3>Chennai MTC Live Tracker</h3>
+          <p>Live bus tracker with an accountability-gap dashboard — the crew discrepancy (MTC 4,356 vs Switch 599) and ghost buses that stopped transmitting, sourced from MTC's 52nd Annual Report.</p>
+          <div class="meta">ithuungalsoththu.vercel.app · EN / தமிழ்</div>
+        </a>
+        <a class="card" href="https://ungalsoththu.github.io/VetriPayanam/">
+          <span class="tag">[TNSTC] · HUB</span>
+          <h3>Vetri Payanam hub</h3>
+          <p>Tamil Nadu's fare-free bus travel for women &amp; transgender persons, under one umbrella — G.O. ledger, fleet detail, news log, social watch, live metrics. 12,692 buses · ~84.32 lakh riders/day · ~₹6,000 cr/yr.</p>
+          <div class="meta">ungalsoththu.github.io/VetriPayanam</div>
+        </a>
+        <a class="card" href="https://vandipattiyal.vercel.app">
+          <span class="tag">[MTC] · FLEET EXPLORER</span>
+          <h3>Vandi Pattiyal</h3>
+          <p>MTC fleet explorer — 3,800+ Chennai buses by depot, make, AC and service type. Open data, searchable.</p>
+          <div class="meta">vandipattiyal.vercel.app</div>
+        </a>
+        <a class="card" href="https://ungalsoththu.github.io/chennai-flood-undersight/">
+          <span class="tag">[FLOOD] · OVERSIGHT</span>
+          <h3>ChennaiFloodUndersight</h3>
+          <p>Oversight from below for the ₹107.2-crore RTFF &amp; SDSS flood-forecasting system — open-data releases, technical &amp; economic audit, debt monitoring.</p>
+          <div class="meta">chennai-flood-undersight</div>
+        </a>
+        <a class="card" href="https://github.com/ungalsoththu/chennai-gtfs">
+          <span class="tag">[OPEN DATA] · GTFS</span>
+          <h3>chennai-gtfs</h3>
+          <p>Open GTFS feeds for Chennai public transport — schedules in a standard, reusable format.</p>
+          <div class="meta">github.com/ungalsoththu/chennai-gtfs</div>
+        </a>
       </div>
 
-      <section>
-        <h2 class="label">Projects</h2>
-        <div class="grid">
-          <div class="card">
-            <strong><a href="https://ungalsoththu.github.io/VetriPayanam/">Vetri Payanam hub</a></strong>
-            <div class="desc">Tamil Nadu's fare-free bus travel for women &amp; transgender persons, under one umbrella — G.O. ledger, fleet detail, news log, social watch, live metrics. 12,692 buses · ~84.32 lakh riders/day · ~₹6,000 cr/yr.</div>
-          </div>
-          <div class="card">
-            <strong><a href="https://vandipattiyal.vercel.app">Vandi Pattiyal</a></strong>
-            <div class="desc">MTC fleet explorer — 3,800+ Chennai buses by depot, make, AC and service type. Open data, searchable.</div>
-          </div>
-          <div class="card">
-            <strong><a href="https://ungalsoththu.github.io/chennai-flood-undersight/">ChennaiFloodUndersight</a></strong>
-            <div class="desc">Oversight from below for the ₹107.2-crore RTFF &amp; SDSS flood-forecasting system — open-data releases, technical &amp; economic audit, debt monitoring.</div>
-          </div>
-          <div class="card">
-            <strong><a href="https://github.com/ungalsoththu/chennai-gtfs">chennai-gtfs</a></strong>
-            <div class="desc">Open GTFS feeds for Chennai public transport — schedules in a standard, reusable format.</div>
-          </div>
-        </div>
-      </section>          <div class="card">
-            <strong><a href="https://github.com/ungalsoththu/chennai-gtfs">chennai-gtfs</a></strong>
-            <div class="desc">Open GTFS feeds for Chennai public transport — schedules in a standard, reusable format.</div>
-          </div>
-          <div class="card">
-            <strong><a href="https://ithuungalsoththu.vercel.app">Chennai MTC Live Tracker</a></strong>
-            <div class="desc">Live bus tracker with an accountability-gap dashboard — the crew discrepancy (MTC 4,356 vs Switch 599) and ghost buses that stopped transmitting, sourced from MTC's 52nd Annual Report.</div>
-          </div>
-        </div>
-      </section>
+      <h2 class="sec">Series — Reclaim City</h2>
+      <div class="hub-list">
+        <a class="card" href="/series/">
+          <span class="tag">[MTC] [CMRL] [SR] [CUMTA] · 10 SERIES</span>
+          <h3>THE RECLAIM CITY SERIES</h3>
+          <p>GPS-measured Chennai bus &amp; rail series on Reclaim City's open data (CC BY 4.0): fleet card, ghost fleet, route watch, rail reach, tender watch, service changes and more. Each edition is a poster, a page and a receipt — English &amp; தமிழ்.</p>
+          <div class="meta">/series/ · /series/ta/ (தமிழ்)</div>
+        </a>
+      </div>
 
-      <section>
-        <h2 class="label">Campaigns</h2>
-        <div class="grid">
-          <div class="card">
-            <strong><a href="https://savethebus.vercel.app">Save The Bus</a> <span class="when">· Jan 2026</span></strong>
-            <div class="desc">Our first campaign: a public objection drive against Rule 288-A, which let the state skip bus purchases via private hiring — a de-facto bar on public fleet procurement. Explainer videos in English &amp; தமிழ், and an objection-letter generator. Archive kept online.</div>
-          </div>
-        </div>
-      </section>
+      <h2 class="sec">Campaigns</h2>
+      <div class="hub-list">
+        <a class="card" href="https://savethebus.vercel.app">
+          <span class="tag">[CAMPAIGN] · JAN 2026</span>
+          <h3>Save The Bus</h3>
+          <p>Our first campaign: a public objection drive against Rule 288-A, which let the state skip bus purchases via private hiring — a de-facto bar on public fleet procurement. Explainer videos in English &amp; தமிழ், and an objection-letter generator. Archive kept online.</p>
+          <div class="meta">savethebus.vercel.app</div>
+        </a>
+      </div>
 
-      <section>
-        <h2 class="label">Activities</h2>
-        <ul class="acts">
-          <li>
-            <strong><a href="/daily-briefs/">Daily transit briefs →</a></strong>
-            <div class="desc">The last 24 hours of Chennai/Tamil Nadu transit news — every item with publication, date and link. Same thread daily on <a href="https://x.com/UngalSoththu">@UngalSoththu</a>.</div>
-          </li>
-          <li>
-            <strong><a href="/grm-weekly/">Weekly grievance-redress audits →</a></strong>
-            <div class="desc">India-wide audit of passenger complaints and visible agency replies on X. Acknowledgement is not a fix — we track whether anything was resolved.</div>
-          </li>
-          <li>
-            <strong>Daily Vetri Payanam watch</strong>
-            <div class="desc">Automated monitor feeding the <a href="https://ungalsoththu.github.io/VetriPayanam/">Vetri Payanam hub</a> — news, G.O.s, social narratives and metrics, updated every evening.</div>
-          </li>
-          <li>
-            <strong>RTI &amp; procurement trails</strong>
-            <div class="desc">Right-to-information requests and tender digging behind the projects — from Chennai One contracts to transport-department G.O.s.</div>
-          </li>
-        </ul>
-      </section>
+      <h2 class="sec">Activities</h2>
+      <ul class="acts">
+        <li>
+          <strong><a href="/daily-briefs/">Daily transit briefs →</a></strong>
+          <div class="desc">The last 24 hours of Chennai/Tamil Nadu transit news — every item with publication, date and link. Same thread daily on <a href="https://x.com/UngalSoththu">@UngalSoththu</a>.</div>
+        </li>
+        <li>
+          <strong><a href="/grm-weekly/">Weekly grievance-redress audits →</a></strong>
+          <div class="desc">India-wide audit of passenger complaints and visible agency replies on X. Acknowledgement is not a fix — we track whether anything was resolved.</div>
+        </li>
+        <li>
+          <strong>Daily Vetri Payanam watch</strong>
+          <div class="desc">Automated monitor feeding the <a href="https://ungalsoththu.github.io/VetriPayanam/">Vetri Payanam hub</a> — news, G.O.s, social narratives and metrics, updated every evening.</div>
+        </li>
+        <li>
+          <strong>RTI &amp; procurement trails</strong>
+          <div class="desc">Right-to-information requests and tender digging behind the projects — from Chennai One contracts to transport-department G.O.s.</div>
+        </li>
+      </ul>
 
-      <footer>
-        <div>UngalSoththu — an AI-native transit &amp; public-assets desk, run on Zo Computer. Sources: linked news reports and agency replies; figures are as reported by the cited publication on the cited date.</div>
+      <footer class="site">
+        <div>UngalSoththu — an <b>AI-native</b> transit &amp; public-assets desk, run on Zo Computer. Sources: linked news reports and agency replies; figures are as reported by the cited publication on the cited date. Monitoring, not endorsement. No rider personal data.</div>
         <div style="margin-top:8px">Why the name: &ldquo;இது உங்கள் சொத்து&rdquo; is a Tamil phrase from a Vadivelu comedy scene in the 2002 film <em>Bagavathi</em> — a rallying cry for ownership and accountability in public services. The buses belong to the people who ride them.</div>
         <div class="ta-line">Public transit is a public asset — so are flood systems, roads and data. இது உங்கள் சொத்து.</div>
       </footer>
