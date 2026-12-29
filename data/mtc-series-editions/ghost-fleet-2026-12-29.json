@@ -1,0 +1,82 @@
+{
+  "series": "ghost-fleet",
+  "agency": "MTC",
+  "title": "GHOST FLEET",
+  "edition_no": 1,
+  "date_iso": "2026-12-29",
+  "date_label": "TUE 29 DEC 2026",
+  "time_label": "20:30 IST",
+  "cadence": "20:30 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "value": "681",
+    "label": "buses with no trip right now",
+    "field": "db/data.json → ghost.now"
+  },
+  "stats": [
+    {
+      "value": "384",
+      "label": "parked at termini",
+      "sub": "of the idle buses",
+      "field": "db/data.json → ghost.now_at_terminus"
+    },
+    {
+      "value": "19",
+      "label": "idle at M.G.R. Koyambedu",
+      "sub": "largest single idle spot",
+      "field": "db/data.json → ghost.now_places[0]"
+    },
+    {
+      "value": "2,699",
+      "label": "buses reporting GPS at 8 PM",
+      "sub": "for context",
+      "field": "db/data.json → fleet_by_hour[20][0]"
+    }
+  ],
+  "lede": "At 20:30 IST, 681 MTC buses on the GPS map had no trip in MTC's system — 384 of them parked at a terminus. Biggest idle cluster: M.G.R. Koyambedu (19). Meanwhile 2,699 buses were reporting GPS in the 8 PM hour.",
+  "context": [
+    "Ghost rule: no trip for 15 minutes while within 300 m of a terminus (ghost.rule: now_min 15, terminus_m 300).",
+    "Top idle spots: M.G.R. Koyambedu 19, Island Ground 16, Tambaram West Bus Stand 15.",
+    "3,663 distinct buses have appeared with no trip at some point in the rollup window; 10.1% of GPS fixes are from such buses.",
+    "Context: 2,699 buses reported GPS in the 8 PM hour (fleet_by_hour[20][0]).",
+    "Figures are GPS-measured from the public rollup, not MTC statements."
+  ],
+  "method": "Source: the public Reclaim City rollup at mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-29T19:58+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "ஆவி கூட்டம்",
+    "date_label": "செவ்வாய் 29 டிசம்பர் 2026",
+    "cadence": "தினம் 20:30",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "இப்போது பயணம் இல்லாத பேருந்துகள்"
+    },
+    "stats": [
+      {
+        "label": "முனையங்களில் நிற்கின்றன",
+        "sub": "ஓய்வாக உள்ள பேருந்துகளில்"
+      },
+      {
+        "label": "M.G.R. Koyambedu இல் ஓய்வு",
+        "sub": "அதிக பேருந்துகள் உள்ள இடம்"
+      },
+      {
+        "label": "இரவு 8 மணியில் GPS தெரிவித்தவை",
+        "sub": "ஒப்பீட்டுக்காக"
+      }
+    ],
+    "lede": "20:30 வாக்கில் GPS வரைபடத்தில் இருந்த 681 MTC பேருந்துகளுக்கு பயணம் இல்லை — அதில் 384 முனையங்களில் நிற்கின்றன. அதிகம் ஓய்வாக உள்ள இடம்: M.G.R. Koyambedu (19). இரவு 8 மணி நேரத்தில் 2,699 பேருந்துகள் GPS தெரிவித்தன.",
+    "context": [
+      "ஆவி பேருந்து விதி: முனையத்திலிருந்து 300 மீட்டருக்குள் 15 நிமிடம் பயணமின்றி இருப்பது (ghost.rule: now_min 15, terminus_m 300).",
+      "ஓய்வு இடங்கள்: M.G.R. Koyambedu 19, Island Ground 16, Tambaram West Bus Stand 15.",
+      "திரட்டல் சாளரத்தில் 3,663 பேருந்துகள் ஏதாவது நேரம் பயணமின்றி காணப்பட்டன; 10.1% GPS பதிவுகள் அவற்றிலிருந்து.",
+      "ஒப்பீடு: இரவு 8 மணி நேரத்தில் 2,699 பேருந்துகள் GPS அனுப்பின (fleet_by_hour[20][0]).",
+      "எண்கள் GPS-அளந்தவை; MTC கூற்றுகளல்ல."
+    ],
+    "method": "மூலம்: mtc.reclaimchennai.city/db/data.json பொதுத் திரட்டல் (2026-12-29T19:58+05:30 அளவுநிலை). Reclaim City Foundation MTC-யின் நேரலை GPS-ஐ அளக்கிறது; UngalSoththu பொதுத் திரட்டலை மேற்கோள் காட்டுகிறது. எண்கள் GPS-அளந்தவை, MTC கூற்றுகளல்ல. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2137927435647656046"
+}
