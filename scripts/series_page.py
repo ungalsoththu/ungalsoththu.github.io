@@ -269,12 +269,12 @@ def esc(s) -> str:
 POSTER_STRINGS = {
     "en": dict(scan="SCAN FOR THE FULL RECEIPT →",
                measured='DATA: <b>MEASURED, NOT CLAIMED</b> — GPS-TRACKED, NOT OFFICIAL CLAIMS',
-               band='DATA: reclaim.city · mtc.reclaimchennai.city <b>(CC BY 4.0)</b>'
+               band='DATA: {data_label}'
                     '<span class="ta">இது உங்கள் சொத்து</span>',
                ed="EDITION", series="MTC ACCOUNTABILITY SERIES"),
     "ta": dict(scan="முழு ரசீதுக்கு ஸ்கேன் செய்யுங்கள் →",
                measured='தரவு: <b>அளந்த எண்கள், கூற்றுகளல்ல</b> — GPS அளவீடு, அதிகாரப்பூர்வ கூற்றல்ல',
-               band='தரவு: reclaim.city · mtc.reclaimchennai.city <b>(CC BY 4.0)</b>'
+               band='தரவு: {data_label}'
                     '<span class="ta">இது உங்கள் சொத்து</span>',
                ed="பதிப்பு", series="MTC கணக்குத் தொடர்"),
 }
@@ -296,7 +296,8 @@ def localized(e: dict, lang: str) -> dict:
 def poster_markup(e: dict, lang: str = "en", qr_src: str = "qrcode.png",
                   mascot_src: str = "mascot.png") -> str:
     d = localized(e, lang)
-    s = POSTER_STRINGS[lang]
+    data_label = esc(d.get("data_label", "reclaim.city · mtc.reclaimchennai.city (CC BY 4.0)"))
+    s = {**POSTER_STRINGS[lang], "band": POSTER_STRINGS[lang]["band"].format(data_label=data_label)}
     taf = " ta-f" if lang == "ta" else ""
     hero = d["hero"]
     unit = f'<span class="u"> {esc(hero["unit"])}</span>' if hero.get("unit") else ""

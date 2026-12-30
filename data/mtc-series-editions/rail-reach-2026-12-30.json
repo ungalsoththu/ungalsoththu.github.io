@@ -1,0 +1,86 @@
+{
+  "series": "rail-reach",
+  "agency": "CMRL · SR",
+  "title": "RAIL REACH",
+  "edition_no": 1,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "08:30 IST",
+  "cadence": "WED 08:30",
+  "series_name": "CHENNAI RAIL SERIES",
+  "hashtags": "#Chennai #RailReach",
+  "hero": {
+    "value": "8.3",
+    "unit": "%",
+    "label": "of Chennai within a 10-minute walk of a rail stop, 08:15",
+    "field": "transitday reach computation"
+  },
+  "stats": [
+    {
+      "value": "47.5",
+      "unit": "%",
+      "label": "the bus network, 08:15",
+      "sub": "5.7× rail reach",
+      "field": "transitday reach computation · bus 08:15"
+    },
+    {
+      "value": "9.0",
+      "unit": "%",
+      "label": "rail reach at 17:30",
+      "sub": "evening peak",
+      "field": "transitday reach computation · rail 17:30"
+    },
+    {
+      "value": "5.8",
+      "unit": "%",
+      "label": "rail reach at 22:30",
+      "sub": "the night shift walks home",
+      "field": "transitday reach computation · rail 22:30"
+    }
+  ],
+  "lede": "At 08:15, only 8.3% of Chennai is within a 10-minute walk of a metro, MRTS or suburban rail stop. The bus network reaches 47.5% — 5.7 times as much of the city. By 22:30, rail reach falls to 5.8% while the night shift walks home.",
+  "context": [
+    "Reach = a 10-minute walk (walk isochrone) from a stop to a departure you can board within 15 minutes, computed from GPS/GTFS and timetables over 200,008 street points.",
+    "This is a fixed schedule snapshot (built 2026-10-20, network snapshot 17 Oct 2026), not live GPS or an MTC/CMRL statement.",
+    "Rail = 146 metro, MRTS and suburban stations (2 nearest); bus = 3,393 MTC stops (4 nearest).",
+    "Day average: bus 43.3% vs rail 6.7%. Bus covers far more of Chennai than rail — rail gets the money, bus gets the riders.",
+    "At 22:30 rail reach drops from 8.3% to 5.8%, while bus reach is 33.0%."
+  ],
+  "method": "Source: https://maps.reclaim.city/transitday/ · data snapshot built 2026-10-20 from MTC, CMRL and Southern Railway timetables (17 Oct 2026 network snapshot) via the Chennai One app, computed from GPS/GTFS by Reclaim City. Fixed schedule snapshot, not live GPS. Figures are a reach computation, not agency claims. Data CC BY 4.0.",
+  "data_url": "https://maps.reclaim.city/transitday/",
+  "data_label": "reclaim.city transitday (CC BY 4.0)",
+  "map_url": "https://maps.reclaim.city/transitday/",
+  "ta": {
+    "title": "ரயில் எட்டம்",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "புதன் 08:30",
+    "series_name": "சென்னை ரயில் தொடர்",
+    "hero": {
+      "label": "08:15-ல் ரயில் நிறுத்தத்திலிருந்து 10 நிமிட நடைக்குள் உள்ள சென்னை"
+    },
+    "stats": [
+      {
+        "label": "பேருந்து, 08:15",
+        "sub": "ரயிலை விட 5.7 மடங்கு"
+      },
+      {
+        "label": "ரயில், 17:30",
+        "sub": "மாலை உச்சி"
+      },
+      {
+        "label": "ரயில், 22:30",
+        "sub": "நடந்தே வீடு திரும்பும் இரவுப் பணி"
+      }
+    ],
+    "lede": "காலை 08:15-ல் சென்னையில் 8.3% பகுதியே மெட்ரோ, MRTS அல்லது புறநகர் ரயில் நிறுத்தத்திலிருந்து 10 நிமிட நடைக்குள் உள்ளது. பேருந்து 47.5% எட்டுகிறது — 5.7 மடங்கு. இரவு 22:30-ல் ரயில் 5.8% ஆகக் குறைகிறது.",
+    "context": [
+      "எட்டம் = நிறுத்தத்திலிருந்து 10 நிமிட நடைத் தூரம்; 15 நிமிடத்தில் ஏற முடியும் புறப்பாடு — GPS/GTFS மற்றும் அட்டவணையில் இருந்து 200,008 தெருப் புள்ளிகளில் கணக்கிடப்பட்டது.",
+      "இது நிலையான அட்டவணைப் படிமம் (2026-10-20), நேரலை GPS அல்ல; MTC/CMRL கூற்றும் அல்ல.",
+      "ரயில் = 146 மெட்ரோ, MRTS, புறநகர் நிலையங்கள்; பேருந்து = 3,393 MTC நிறுத்தங்கள்.",
+      "நாள் சராசரி: பேருந்து 43.3%, ரயில் 6.7%. பணம் ரயிலுக்குச் செல்கிறது; பயணிகள் பேருந்தில் செல்கிறார்கள்.",
+      "இரவு 22:30-ல் ரயில் 5.8%, பேருந்து 33.0%."
+    ],
+    "method": "மூலம்: https://maps.reclaim.city/transitday/ · அளவுநிலை 2026-10-20 (17 அக்டோபர் 2026 வலையமைப்பு); MTC, CMRL, தென் ரயில்வே அட்டவணைகள் சென்னை ஒன் செயலியிலிருந்து GPS/GTFS அடிப்படையில் Reclaim City கணக்கிட்டது. நிலையான அட்டவணைப் படிமம், நேரலை GPS அல்ல. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138109206083309922"
+}
