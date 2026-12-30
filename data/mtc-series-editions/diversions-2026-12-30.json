@@ -1,0 +1,91 @@
+{
+ "series": "diversions",
+ "agency": "MTC",
+ "title": "DIVERSIONS",
+ "edition_no": 1,
+ "date_iso": "2026-12-30",
+ "date_label": "WED 30 DEC 2026",
+ "time_label": "15:01 IST",
+ "cadence": "AS IT HAPPENS",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #Chennai",
+ "hero": {
+  "value": "1",
+  "label": "new GCTP diversion advisory — Pinjala Subramanian Street",
+  "field": "api.reclaim.city → alerts"
+ },
+ "facts": [
+  "Venkatanarayanan Road (Pinjala Subramanian Street to Nageswaran Rao Road) closed 07.12.2026–05.03.2027 for CMRL work at Panagal Park Metro Station.",
+  "Thanikachalam Road temporarily two-way; one-way traffic on Thiyagaraya Road temporarily reversed."
+ ],
+ "stats": [
+  {
+   "value": "3",
+   "label": "months road closed",
+   "sub": "07.12.2026 to 05.03.2027",
+   "field": "api.reclaim.city → alerts[].properties.text"
+  },
+  {
+   "value": "CMRL",
+   "label": "stated reason for closure",
+   "sub": "Panagal Park Metro Station work",
+   "field": "api.reclaim.city → alerts[].properties.text"
+  },
+  {
+   "value": "2-way",
+   "label": "Thanikachalam Road",
+   "sub": "Thiyagaraya Road one-way reversed",
+   "field": "api.reclaim.city → alerts[].properties.text"
+  }
+ ],
+ "lede": "Greater Chennai Traffic Police issued a diversion advisory for CMRL construction work at Panagal Park Metro Station. Venkatanarayanan Road, from Pinjala Subramanian Street to Nageswaran Rao Road, is temporarily closed for 3 months from 07.12.2026 to 05.03.2027. Thanikachalam Road will temporarily operate two-way and one-way traffic on Thiyagaraya Road will be temporarily reversed.",
+ "context": [
+  "Source: active GCTP traffic-police advisory carried in Reclaim City's Chennai traffic API, captured 30 Dec 2026.",
+  "The advisory lists road closures and diversions, including diversions for vehicles and MTC buses from Burkitt Road and North Usman Road; it does not state MTC route-level service impact.",
+  "Dates are kept as written in the police text (DD.MM.YYYY): 07.12.2026 to 05.03.2027, described as 3 months.",
+  "This edition reports the police advisory only; no route impact is inferred or claimed.",
+  "Data attribution: GCTP advisory text via reclaim.city, CC BY 4.0."
+ ],
+ "method": "Source: https://api.reclaim.city/traffic/v1/chennai/alerts (active alert chennai_x:2129217272657109321, source https://x.com/ChennaiTraffic/status/2129217272657109321). GCTP advisory text via reclaim.city, CC BY 4.0. Captured 30 Dec 2026.",
+ "data_url": "https://api.reclaim.city/traffic/v1/chennai/alerts",
+ "data_label": "api.reclaim.city → alerts (reclaim.city, CC BY 4.0)",
+ "map_url": "https://ungalsoththu.github.io/series/diversions/2026-12-30/",
+ "ta": {
+  "title": "திருப்புதல்கள்",
+  "date_label": "புதன் 30 டிசம்பர் 2026",
+  "cadence": "நிகழும்போது",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "புதிய GCTP வழித் திருப்பு அறிவிப்பு — Pinjala Subramanian Street"
+  },
+  "facts": [
+   "Panagal Park Metro Station-இல் CMRL பணிகளுக்காக Venkatanarayanan Road (Pinjala Subramanian Street முதல் Nageswaran Rao Road வரை) 07.12.2026–05.03.2027 வரை மூடப்பட்டுள்ளது.",
+   "Thanikachalam Road தற்காலிகமாக இருவழிப் பாதையாகவும், Thiyagaraya Road-இல்லி ஒருவழிப் போக்குவரத்து தற்காலிகமாக மாற்றியமைக்கப்படும்."
+  ],
+  "stats": [
+   {
+    "label": "மாதங்கள் சாலை மூடல்",
+    "sub": "07.12.2026 முதல் 05.03.2027 வரை"
+   },
+   {
+    "label": "கூறப்பட்ட காரணம்",
+    "sub": "Panagal Park Metro Station-இல் CMRL பணிகள்"
+   },
+   {
+    "label": "Thanikachalam Road",
+    "sub": "Thiyagaraya Road ஒருவழித் திசை மாற்றம்"
+   }
+  ],
+  "lede": "பெருநகர சென்னை காவல்துறை Panagal Park Metro Station-இல் CMRL கட்டுமானப் பணிகள் காரணமாக வழித் திருப்பு அறிவிப்பு வெளியிட்டுள்ளது. Pinjala Subramanian Street முதல் Nageswaran Rao Road வரையிலான Venkatanarayanan Road, 07.12.2026 முதல் 05.03.2027 வரை 3 மாதங்களுக்குத் தற்காலிகமாக மூடப்படும். Thanikachalam Road தற்காலிகமாக இருவழிப் பாதையாகச் செயல்படும்; Thiyagaraya Road-இல்லி ஒருவழிப் போக்குவரத்து தற்காலிகமாக மாற்றப்படும்.",
+  "context": [
+   "மூலம்: 30 Dec 2026 அன்று Reclaim City-யின் சென்னை போக்குவரத்து API-இல் இருந்த செயலில் உள்ள GCTP காவல்துறை அறிவிப்பு.",
+   "இந்த அறிவிப்பு சாலை மூடல் மற்றும் வழித் திருப்புகளைப் பட்டியலிடுகிறது; MTC வழித்தடங்களின் சேவைத் தாக்கத்தைக் கூறவில்லை.",
+   "காவல்துறை எழுத்திலுள்ள தேதிகள் (DD.MM.YYYY) அப்படியே தரப்பட்டுள்ளன: 07.12.2026 முதல் 05.03.2027 வரை, 3 மாதங்கள் எனக் குறிப்பிடப்பட்டுள்ளது.",
+   "இந்தப் பதிப்பு காவல்துறை அறிவிப்பை மட்டுமே தெரிவிக்கிறது; எந்த வழித்தடத் தாக்கமும் ஊகிக்கப்படவில்லை.",
+   "தரவு மூலம்: GCTP அறிவிப்பு உரை reclaim.city வழியாக, CC BY 4.0."
+  ],
+  "method": "மூலம்: https://api.reclaim.city/traffic/v1/chennai/alerts (செயலில் உள்ள அறிவிப்பு chennai_x:2129217272657109321, அசல் https://x.com/ChennaiTraffic/status/2129217272657109321). GCTP அறிவிப்பு உரை reclaim.city வழியாக, CC BY 4.0. 30 Dec 2026 பதிவு."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138206704625959147",
+ "tweet_text": "[MTC] 🚧 DIVERSION — Pinjala Subramanian Street. Venkatanarayanan Road closed 07.12.2026–05.03.2027 for CMRL works at Panagal Park Metro Station. GCTP advisory, via reclaim.city (CC BY) #MTC #Chennai\nReceipt: https://ungalsoththu.github.io/series/diversions/2026-12-30/"
+}
