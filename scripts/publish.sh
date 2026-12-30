@@ -10,7 +10,9 @@ if git diff --cached --quiet; then
   echo "publish: no changes"
   exit 0
 fi
-git commit -q -m "${1:-daily briefs: $(date +%F)}"
+# Commit as the dedicated ungalsoththu identity (never the operator's personal git config).
+UF_GIT_ID=(-c user.name="UngalSoththu" -c user.email="236116851+ungalsoththu@users.noreply.github.com")
+git "${UF_GIT_ID[@]}" commit -q -m "${1:-daily briefs: $(date +%F)}"
 if [ -n "${UNGALSOTHTHU_GH_TOKEN:-}" ]; then
   # Reset ambient credential helpers (gh/srikanthlogic) and auth as ungalsoththu.
   PUSH_OK=$(git -c credential.helper= \
