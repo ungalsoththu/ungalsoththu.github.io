@@ -41,3 +41,10 @@ Additional verified context from the same 24h window (excluded from tweets due t
    5 items, one gap: ₹63,246 cr of Metro and 41 stations, yet feeders and footpaths still decide who can reach them. Follow @UngalSoththu for daily Chennai transit accountability. #உங்கள்சொத்து
 
 Final thread URL: https://x.com/ungalsoththu/status/2138116690038653251
+
+## Summary poster edition (added retroactively 2026-12-30)
+
+- Edition JSON: /home/workspace/UngalSoththu/site/data/mtc-series-editions/daily-brief-2026-12-30.json (series `daily-brief`, edition 01, tweet_url set to the thread).
+- Edition page: https://ungalsoththu.github.io/series/daily-brief/2026-12-30/ · TA: https://ungalsoththu.github.io/series/daily-brief/2026-12-30/ta/
+- Posters: /home/workspace/UngalSoththu/site/public/series/daily-brief/2026-12-30/poster.png (EN) and poster-ta.png (TA) — not attached to the already-posted tweet 1.
+- Automation change note: notes/2026-12-30-daily-brief-poster-automation.md
