@@ -1,0 +1,89 @@
+{
+ "series": "fleet-card",
+ "agency": "MTC",
+ "title": "FLEET CARD",
+ "edition_no": 2,
+ "date_iso": "2026-12-30",
+ "date_label": "WED 30 DEC 2026",
+ "time_label": "08:15 IST",
+ "cadence": "08:15 DAILY",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#YourCommute #YourData",
+ "hero": {
+  "value": "483",
+  "label": "buses with no trip this morning — 294 parked at termini",
+  "field": "ghost.now · ghost.now_at_terminus"
+ },
+ "stats": [
+  {
+   "value": "24",
+   "label": "idle buses at Island Ground",
+   "sub": "biggest layover spot in this morning's rollup",
+   "field": "ghost.now_places[0]"
+  },
+  {
+   "value": "2,381",
+   "label": "buses GPS-reporting at the 7 AM peak",
+   "sub": "fleet_by_hour[7][0]",
+   "field": "fleet_by_hour[7][0]"
+  },
+  {
+   "value": "15.2",
+   "unit": "km/h",
+   "label": "city median speed at 18:00, slowest hour",
+   "sub": "19.4 km/h was this morning's overall city median",
+   "field": "speeds.city_by_hour[18] · speeds.median"
+  }
+ ],
+ "lede": "By 08:15, 483 MTC buses had no trip running — 294 of them parked at a terminus, most at Island Ground (24), Tambaram West (15) and Poonamallee (14). At the 7 AM peak, 2,381 buses were reporting GPS. The city's median bus speed slows to 15.2 km/h at 18:00, the slowest hour of the day.",
+ "context": [
+  "No trip right now = no trip for 15 minutes while within 300 m of a terminus (ghost.rule: now_min 15, terminus_m 300).",
+  "Island Ground 24, Tambaram West 15, Poonamallee 14 are the top ghost.now_places rows in the rollup.",
+  "Reporting = buses that sent GPS fixes in the 7 AM hour (fleet_by_hour[7][0]).",
+  "City median speed by hour = speeds.city_by_hour; 18:00 is the slowest hour in the 8-day average; overall median 19.4 km/h at 08:15."
+ ],
+ "method": "Source: the public Reclaim City rollup at mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-30T06:37+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "பேருந்து கணக்குச் சீட்டு",
+  "date_label": "புதன் 30 டிசம்பர் 2026",
+  "cadence": "தினம் 08:15",
+  "series_name": "MTC கணக்குத் தொடர்",
+  "hero": {
+   "label": "இன்று காலை பயணம் இல்லாத பேருந்துகள் — 294 முனையத்தில்"
+  },
+  "facts": [
+   "அதிக ஓய்வுப் பேருந்துகள்: Island Ground (24), Tambaram West (15), Poonamallee (14).",
+   "காலை 7 மணி உச்சியில் 2,381 பேருந்துகள் GPS தெரிவித்தன."
+  ],
+  "stats": [
+   {
+    "label": "Island Ground-இல் ஓய்வுப் பேருந்துகள்",
+    "sub": "இன்று காலைத் திரட்டலில் மிகப்பெரிய ஓய்விடம்"
+   },
+   {
+    "label": "காலை 7 மணி உச்சியில் GPS தெரிவித்த பேருந்துகள்",
+    "sub": "fleet_by_hour[7][0]"
+   },
+   {
+    "label": "18:00 மணிக்கு நகர மத்தியிய வேகம், மெதுவான நேரம்",
+    "sub": "இன்று காலை நகர மத்தியியம் 19.4 km/h"
+   }
+  ],
+  "lede": "08:15 வாக்கில் 483 MTC பேருந்துகளுக்குப் பயணம் இல்லை — அவற்றில் 294 முனையத்தில் நின்றன; அதிகம் Island Ground (24), Tambaram West (15), Poonamallee (14). காலை 7 மணி உச்சியில் 2,381 பேருந்துகள் GPS தெரிவித்தன. 18:00 மணிக்கு நகர மத்தியிய வேகம் 15.2 km/h ஆக, நாளின் மெதுவான நேரம்.",
+  "context": [
+   "இப்போது பயணம் இல்லை = 15 நிமிடம் பயணமின்றி, முனையத்திலிருந்து 300 மீட்டருக்குள் இருப்பது (ghost.rule: now_min 15, terminus_m 300).",
+   "Island Ground 24, Tambaram West 15, Poonamallee 14 — திரட்டலில் முதன்மை ghost.now_places வரிசைகள்.",
+   "தெரிவிப்பது = காலை 7 மணி நேரத்தில் GPS சமிக்ஞை அனுப்பிய பேருந்துகள் (fleet_by_hour[7][0]).",
+   "மணிநேர நகர மத்தியிய வேகம் = speeds.city_by_hour; 8 நாள் சராசரியில் 18:00 மிக மெதுவானது; 08:15-க்கு மொத்த மத்தியியம் 19.4 km/h."
+  ],
+  "method": "மூலம்: mtc.reclaimchennai.city/db/data.json பொதுத் திரட்டல் (2026-12-30T06:37+05:30 அளவுநிலை). Reclaim City Foundation MTC-யின் நேரலை GPS-ஐ அளக்கிறது; UngalSoththu பொதுத் திரட்டலை மேற்கோள் காட்டுகிறது. எண்கள் GPS-அளந்தவை, MTC கூற்றுகளல்ல. தரவு CC BY 4.0."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138096986876223512",
+ "facts": [
+  "Most idle buses: Island Ground (24), Tambaram West (15), Poonamallee (14).",
+  "2,381 buses were reporting GPS at the 7 AM peak."
+ ]
+}

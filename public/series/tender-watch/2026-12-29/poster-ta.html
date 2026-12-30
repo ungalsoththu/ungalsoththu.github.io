@@ -35,22 +35,34 @@ html,body{background:#e9eef5}
   text-shadow:5px 6px 0 var(--skypale)}
 .p-date{font-family:'Share Tech Mono',monospace;font-size:27px;letter-spacing:2px;
   color:var(--orange);margin-top:12px}
-.p-board{flex:1;display:flex;flex-direction:column;justify-content:space-around;
+.p-board{--k:1;flex:1;display:flex;flex-direction:column;justify-content:space-around;
   min-height:0;padding:8px 0 2px}
-.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:250px;line-height:.82;
-  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale)}
-.p-hero-num .u{font-size:96px;color:var(--ink);margin-left:10px;letter-spacing:0}
-.p-hero-label{font-weight:500;font-size:34px;letter-spacing:1.5px;color:var(--ink);
-  margin-top:22px}
-.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
-  border-top:2px dashed #b9cfe4;padding-top:18px}
-.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:70px;line-height:1;
+.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(250px*var(--k,1));line-height:.82;
+  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale);white-space:nowrap}
+.p-hero-num .u{font-size:calc(96px*var(--k,1));color:var(--ink);margin-left:10px;letter-spacing:0}
+.p-hero-label{font-weight:500;font-size:calc(34px*var(--k,1));letter-spacing:1.5px;color:var(--ink);
+  margin-top:calc(22px*var(--k,1))}
+/* v2 — subject hero: a route / depot / stop name, auto-fit by JS */
+.p-hero-num.subj{display:block;max-height:190px;overflow:hidden;white-space:nowrap;
+  font-size:170px;line-height:.92}
+.p-hero.subj .p-hero-label{font-weight:600;font-size:calc(40px*var(--k,1));margin-top:calc(16px*var(--k,1));line-height:1.2;
+  letter-spacing:.5px}
+.p-hero.subj .p-hero-label.ta-f{letter-spacing:0;font-weight:700;font-size:calc(34px*var(--k,1));line-height:1.4}
+/* v2 — public-facing facts straight from the lede */
+.p-facts{display:flex;flex-direction:column;gap:calc(8px*var(--k,1));margin-top:calc(16px*var(--k,1));padding-left:18px;
+  border-left:6px solid var(--orange)}
+.p-facts p{font-weight:500;font-size:calc(28px*var(--k,1));line-height:1.25;color:var(--ink);letter-spacing:.2px}
+.p-facts p.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:calc(26px*var(--k,1));
+  line-height:1.4;letter-spacing:0;font-weight:600}
+.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(22px*var(--k,1));
+  border-top:2px dashed #b9cfe4;padding-top:calc(18px*var(--k,1))}
+.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(70px*var(--k,1));line-height:1;
   color:var(--royal);letter-spacing:1px}
-.p-stat .v .u{font-size:32px;font-family:'Oswald';font-weight:600;color:var(--steel);
+.p-stat .v .u{font-size:calc(32px*var(--k,1));font-family:'Oswald';font-weight:600;color:var(--steel);
   margin-left:6px;letter-spacing:1px}
-.p-stat .l{font-weight:500;font-size:23px;line-height:1.18;color:var(--ink);margin-top:6px}
-.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:17px;color:var(--orange);
-  margin-top:4px;letter-spacing:.5px}
+.p-stat .l{font-weight:500;font-size:calc(23px*var(--k,1));line-height:1.18;color:var(--ink);margin-top:calc(6px*var(--k,1))}
+.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:calc(19px*var(--k,1));color:#a1520f;
+  margin-top:calc(5px*var(--k,1));letter-spacing:.3px;line-height:1.2}
 .p-foot{display:flex;align-items:center;gap:24px;margin-top:14px}
 .p-qr{border:4px solid var(--royal);border-radius:14px;padding:10px;line-height:0;
   flex:0 0 auto;background:#fff}
@@ -88,7 +100,7 @@ html.still .p-anim{animation:none !important}
 .p-ed.ta-f{letter-spacing:0}
 .p-date.ta-f{letter-spacing:0}
 .p-hero-label.ta-f{letter-spacing:0;font-weight:600;line-height:1.35}
-.p-stat .l.ta-f{letter-spacing:0;line-height:1.32}
+.p-stat .l.ta-f{letter-spacing:0;line-height:1.32;font-size:calc(23px*var(--k,1));margin-top:calc(6px*var(--k,1))}
 .p-k.ta-f{letter-spacing:0;font-weight:600;font-size:21px;line-height:1.3}
 .p-tag.ta-f{letter-spacing:0}
 .p-band .src.ta-f{letter-spacing:0}
@@ -114,6 +126,7 @@ html.still .p-anim{animation:none !important}
     <div class="p-hero p-anim p-d4">
       <div class="p-hero-num">3</div>
       <div class="p-hero-label ta-f">இன்று வெளியான புதிய போக்குவரத்து தொடர்பான ஒப்பந்தங்கள்</div>
+      
     </div>
     <div class="p-stats p-anim p-d5">
       <div class="p-stat"><div class="v">1.08<span class="u"> ₹ cr</span></div><div class="l ta-f">வெளியிடப்பட்ட மிக அதிக மதிப்பு</div><div class="s">MAWS · சங்கரன்கோவில் பேருந்து நிலைய நுழைவாயிலில் மழைநீர் வடிகால்</div></div><div class="p-stat"><div class="v">12 Jan</div><div class="l ta-f">முதலில் மூடும் ஒப்பந்தம்</div><div class="s">வாழ்ப்பாரை · பேருந்து நிறுத்தம் அருகே கிணறு பழுது · மதிப்பு வெளியிடப்படவில்லை</div></div><div class="p-stat"><div class="v">3</div><div class="l ta-f">அமைப்பு வாரியாக ஒப்பந்தங்கள்</div><div class="s">3 MAWS · CUMTA/MTC/CMRL/CMDA 0</div></div>
@@ -130,7 +143,7 @@ html.still .p-anim{animation:none !important}
 </div>
 <div class="p-band">
   <div class="url">ungalsoththu.github.io/series/tender-watch/2026-12-29/</div>
-  <div class="src ta-f">தரவு: reclaim.city · mtc.reclaimchennai.city <b>(CC BY 4.0)</b><span class="ta">இது உங்கள் சொத்து</span></div>
+  <div class="src ta-f">தரவு: reclaim.city (CC BY 4.0)<span class="ta">இது உங்கள் சொத்து</span></div>
 </div>
 </div>
 <script>
@@ -152,11 +165,64 @@ html.still .p-anim{animation:none !important}
       }
       t.style.fontSize = best + 'px';
     }
+    var hp = document.querySelector('.p-hero-num.subj');
+    if (hp) {
+      var hcap = parseInt(getComputedStyle(hp).maxHeight, 10) || 190;
+      var hlo = 48, hhi = 230, hbest = hlo;
+      while (hlo <= hhi) {
+        var hmid = (hlo + hhi) >> 1;
+        hp.style.fontSize = hmid + 'px';
+        if (hp.scrollWidth <= hp.clientWidth + 1 && hp.scrollHeight <= hcap + 1) {
+          hbest = hmid; hlo = hmid + 1;
+        } else { hhi = hmid - 1; }
+      }
+      hp.style.fontSize = hbest + 'px';
+      hp.dataset.fit = hbest;
+    }
+    /* v2.1 — number hero: keep "~1 lakh" / "1,404 buses" on one line, shrink to fit width */
+    var hn = document.querySelector('.p-hero-num:not(.subj)');
+    if (hn) {
+      var nlo = 60, nhi = 250, nbest = nlo;
+      while (nlo <= nhi) {
+        var nmid = (nlo + nhi) >> 1;
+        hn.style.fontSize = nmid + 'px';
+        if (hn.scrollWidth <= hn.clientWidth + 1) { nbest = nmid; nlo = nmid + 1; }
+        else { nhi = nmid - 1; }
+      }
+      hn.style.fontSize = nbest + 'px';
+    }
+    var board = document.querySelector('.p-board');
+    if (board) {
+      var subj = document.querySelector('.p-hero-num.subj');
+      var hbase = subj ? parseFloat(subj.dataset.fit || '170') : 0;
+      for (var k = 1; k >= 0.68; k = Math.round((k - 0.02) * 100) / 100) {
+        board.style.setProperty('--k', k);
+        if (subj) {
+          subj.style.fontSize = Math.max(40, Math.floor(hbase * Math.min(1, k + 0.1))) + 'px';
+          var hcap2 = (parseInt(getComputedStyle(subj).maxHeight, 10) || 190);
+          if (subj.scrollHeight > hcap2 + 1) subj.style.fontSize = Math.floor(parseFloat(subj.style.fontSize) * hcap2 / subj.scrollHeight) + 'px';
+        }
+        var foot = document.querySelector('.p-foot');
+        var st = document.querySelector('.p-stats');
+        var hf = document.querySelector('.p-hero');
+        var ok = board.scrollHeight <= board.clientHeight + 1;
+        if (ok && foot && st) ok = st.getBoundingClientRect().bottom <= foot.getBoundingClientRect().top + 1;
+        if (ok && hf) ok = hf.getBoundingClientRect().top >= board.getBoundingClientRect().top - 1;
+        if (ok) break;
+      }
+    }
     var u = document.querySelector('.p-band .url');
     if (u) {
       for (var fs = 31; fs >= 18; fs--) {
         u.style.fontSize = fs + 'px';
         if (u.scrollWidth <= u.clientWidth + 1) break;
+      }
+    }
+    var tg = document.querySelector('.p-tag');
+    if (tg) {
+      for (var tfs = 17; tfs >= 11; tfs--) {
+        tg.style.fontSize = tfs + 'px';
+        if (tg.scrollWidth <= tg.clientWidth + 1) break;
       }
     }
   }

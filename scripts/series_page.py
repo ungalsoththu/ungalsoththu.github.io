@@ -522,6 +522,16 @@ def build_edition(e: dict, outdir: Path) -> None:
     hreflang = (f'\n<link rel="alternate" hreflang="en" href="{esc(canonical)}">'
                 f'\n<link rel="alternate" hreflang="ta" href="{esc(canonical)}ta/">'
                 f'\n<link rel="alternate" hreflang="x-default" href="{esc(canonical)}">')
+    ld = json.dumps({
+        "@context": "https://schema.org", "@type": "Article",
+        "headline": f'{e["title"]} — {e["date_label"]}',
+        "description": meta_desc, "datePublished": e["date_iso"],
+        "url": canonical, "mainEntityOfPage": canonical, "inLanguage": "en",
+        "isPartOf": {"@type": "WebSite", "name": "UngalSoththu", "url": SITE},
+        "publisher": {"@type": "Organization", "name": "UngalSoththu", "url": SITE,
+                      "logo": {"@type": "ImageObject", "url": f"{SITE}/mascot.png"}},
+        "author": {"@type": "Organization", "name": "UngalSoththu", "url": SITE}},
+        ensure_ascii=False)
 
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -529,6 +539,8 @@ def build_edition(e: dict, outdir: Path) -> None:
 <title>{esc(e["title"])} · {esc(e["date_label"])} · UngalSoththu — உங்கள் சொத்து</title>
 <meta name="description" content="{esc(meta_desc)}">
 <link rel="canonical" href="{esc(canonical)}">{hreflang}
+<link rel="alternate" type="text/markdown" href="{SITE}/llms.txt" title="llms.txt">
+<script type="application/ld+json">{ld}</script>
 <meta property="og:title" content="{esc(e["title"])} — {esc(e["date_label"])} · UngalSoththu">
 <meta property="og:description" content="{esc(meta_desc)}">
 <meta property="og:image" content="{esc(og_img)}">
@@ -665,6 +677,17 @@ def ta_edition_page(e: dict, dta: dict) -> str:
     ta_canonical = e["edition_url"] + "ta/"
     ta_desc = ta_lede[:300]
     ta_og = ta_canonical + "poster-ta.png"
+    ta_headline = f'{dta.get("title", e["title"])} — {dta.get("date_label", e["date_label"])}'
+    ta_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "Article",
+        "headline": ta_headline, "description": ta_desc,
+        "datePublished": e["date_iso"], "url": ta_canonical,
+        "mainEntityOfPage": ta_canonical, "inLanguage": "ta",
+        "isPartOf": {"@type": "WebSite", "name": "UngalSoththu", "url": SITE},
+        "publisher": {"@type": "Organization", "name": "UngalSoththu", "url": SITE,
+                      "logo": {"@type": "ImageObject", "url": f"{SITE}/mascot.png"}},
+        "author": {"@type": "Organization", "name": "UngalSoththu", "url": SITE}},
+        ensure_ascii=False)
     return f"""<!doctype html>
 <html lang="ta"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -674,6 +697,8 @@ def ta_edition_page(e: dict, dta: dict) -> str:
 <link rel="alternate" hreflang="en" href="{esc(e["edition_url"])}">
 <link rel="alternate" hreflang="ta" href="{esc(ta_canonical)}">
 <link rel="alternate" hreflang="x-default" href="{esc(e["edition_url"])}">
+<link rel="alternate" type="text/markdown" href="{SITE}/llms.txt" title="llms.txt">
+<script type="application/ld+json">{ta_ld}</script>
 <meta property="og:title" content="{esc(dta.get("title", e["title"]))} — {esc(dta.get("date_label", e["date_label"]))} · உங்கள் சொத்து">
 <meta property="og:description" content="{esc(ta_desc)}">
 <meta property="og:image" content="{esc(ta_og)}">
@@ -866,11 +891,20 @@ def _hub_template(title: str, body: str, desc: str, lang: str = "en", pfx: str =
         foot = (f'<div>Part of the <a href="{SITE}/">UngalSoththu desk</a> · Monitoring, not endorsement. '
                 'Every number sourced. No rider personal data.</div>'
                 '<div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>')
+    hub_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "CollectionPage",
+        "name": title, "description": desc, "inLanguage": lang,
+        "isPartOf": {"@type": "WebSite", "name": "UngalSoththu", "url": SITE},
+        "publisher": {"@type": "Organization", "name": "UngalSoththu", "url": SITE,
+                      "logo": {"@type": "ImageObject", "url": f"{SITE}/mascot.png"}},
+    }, ensure_ascii=False)
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · UngalSoththu — உங்கள் சொத்து</title>
 <meta name="description" content="{esc(desc)}">
+<link rel="alternate" type="text/markdown" href="{SITE}/llms.txt" title="llms.txt">
+<script type="application/ld+json">{hub_ld}</script>
 {FONT_LINK}
 <style>{POSTER_CSS}</style>
 <style>{PAGE_CSS}</style>

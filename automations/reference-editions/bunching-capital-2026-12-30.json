@@ -1,0 +1,53 @@
+{
+  "series": "bunching-capital",
+  "agency": "MTC",
+  "title": "BUNCHING CAPITAL",
+  "edition_no": 1,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "20:00 IST",
+  "cadence": "WED 20:00",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourData",
+  "hero": {
+    "kind": "subject",
+    "value": "Vandalur Zoo",
+    "label": "900 bunched bus pairs in 8 days — the city's worst stop",
+    "field": "db/data.json → bunching.hotspots[0]"
+  },
+  "facts": [
+    "6 routes bunch there: 104C, 104CC, 104CX, 104K, 118, 170TXCT.",
+    "Next: Tambaram West 802 pairs, High Court 668, Poonamallee 657."
+  ],
+  "stats": [
+    {
+      "value": "802",
+      "label": "bunched pairs at Tambaram West Bus Stand",
+      "sub": "6 routes: 104, 170TX, 170TXCT, 18A, 202, 21G",
+      "field": "bunching.hotspots[1]"
+    },
+    {
+      "value": "668",
+      "label": "bunched pairs at High Court",
+      "sub": "routes incl. 1, 101, 102, 102CT",
+      "field": "bunching.hotspots[2]"
+    },
+    {
+      "value": "6.4%",
+      "label": "of all tracked bus pairs were bunched",
+      "sub": "86,801 of 1,364,640 pairs, 8 days",
+      "field": "bunching.total_bunched / total_pairs"
+    }
+  ],
+  "lede": "Vandalur Zoo is where MTC buses catch each other most: 900 bunched pairs in 8 days across 6 routes (104C, 104CC, 104CX, 104K, 118, 170TXCT). Tambaram West follows at 802, High Court at 668 and Poonamallee at 657. City-wide 86,801 of 1,364,640 tracked bus pairs (6.4%) were bunched.",
+  "context": [
+    "A bunched pair = two buses on the same route within 250 m (bunching rule: bunch_m 250) — one right behind the other.",
+    "Hotspot counts are 8-day sums from bunching.hotspots (stop name, count, lat, lon, routes).",
+    "6.4% = total_bunched 86,801 ÷ total_pairs 1,364,640 (8 days).",
+    "Bunching is a schedule failure riders feel as an hour wait after three buses pass together."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/data.json → bunching (rollup generated 2026-12-30T08:37+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu quotes the public rollup. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/"
+}

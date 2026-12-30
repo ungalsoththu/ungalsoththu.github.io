@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+LLM-Index: https://ungalsoththu.github.io/llms.txt
+Sitemap: https://ungalsoththu.github.io/sitemap.xml

@@ -1,0 +1,53 @@
+{
+  "series": "timetable-truth",
+  "agency": "MTC",
+  "title": "TIMETABLE TRUTH",
+  "edition_no": 1,
+  "date_iso": "2026-12-28",
+  "date_label": "MON 28 DEC 2026",
+  "time_label": "20:00 IST",
+  "cadence": "MON 20:00",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourData",
+  "hero": {
+    "value": "28.3%",
+    "label": "of GPS-followed MTC trips ran 20+ min late (22–29 Dec)",
+    "field": "db/data.json → directions.city.late (trips 175,118)"
+  },
+  "facts": [
+    "11.2% ran 20+ min early. Worst late: route 500 Tambaram–Chengalpattu, 51.6%.",
+    "Window is 8 days today; this becomes a rolling 30-day ledger as the daily snapshot fills."
+  ],
+  "stats": [
+    {
+      "value": "175,118",
+      "label": "trips followed against the timetable, 22–29 Dec",
+      "sub": "60 detailed routes; window is 8 days today",
+      "field": "directions.city.trips"
+    },
+    {
+      "value": "51.6%",
+      "label": "late on route 500 Tambaram–Chengalpattu",
+      "sub": "median +21 min · 11.2% early · 1,120 trips",
+      "field": "directions.routes[500].late"
+    },
+    {
+      "value": "4.0%",
+      "label": "late on route MAA2 Airport–Siruseri IT Park",
+      "sub": "median −2 min · 791 trips · lowest of the 60 routes",
+      "field": "directions.routes[MAA2].late"
+    }
+  ],
+  "lede": "Over 22–29 Dec, GPS followed 175,118 timetable trips on MTC routes: 28.3% ran 20+ minutes late and 11.2% 20+ minutes early. The worst late route is 500 Tambaram–Chengalpattu at 51.6% late (median +21 min); the best is MAA2 Airport–Siruseri at 4.0%. Early is also a failure: 27D ran 20+ min early 35.6% of the time.",
+  "context": [
+    "Late/early = 20+ min against MTC's own timetable (directions rule: early_min 20); 10-minute slots from 05:00.",
+    "City totals cover every trip with GPS and a timetable (156 routes); the published route table shows 60 routes with ≥200 trips.",
+    "Worst late: 500 51.6% (+21 min), 142 48.3% (+17), 111 47.2% (+16), 121A 43.3% (+13), 29A 43.0% (+9). Best: MAA2 4.0%, 61K 4.7%, 14M 8.0%.",
+    "Early tail: 27D ICF–Foreshore Estate 35.6% early (median −12 min), 32B 35.2%.",
+    "8-day rolling window today; a 30-day weighted rate needs the daily data.json snapshot (~06:00) to fill."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/data.json → directions (rollup generated 2026-12-30T08:37+05:30; window 22–29 Dec 2026). Reclaim City Foundation matches GPS against MTC's timetable; UngalSoththu quotes the public rollup. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/"
+}

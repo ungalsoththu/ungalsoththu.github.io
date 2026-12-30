@@ -1,0 +1,53 @@
+{
+ "series": "depot-league",
+ "agency": "MTC",
+ "title": "DEPOT LEAGUE",
+ "edition_no": 1,
+ "date_iso": "2027-01-01",
+ "date_label": "FRI 1 JAN 2027",
+ "time_label": "13:30 IST",
+ "cadence": "1st, MONTHLY 13:30",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "kind": "subject",
+  "value": "81.2%",
+  "label": "T.NAGAR runs the smallest share of its fleet on the schedule — 69 of 85",
+  "field": "db/official.json → fleet.latest.depots[depot=T.NAGAR]"
+ },
+ "facts": [
+  "T.NAGAR 69 scheduled of 85 held; MANDAVELI 84.4%; PADIYANALLUR 84.5%.",
+  "City-wide 3,988 scheduled of 4,304 held — 92.7% across 35 depots."
+ ],
+ "stats": [
+  {
+   "value": "84.4%",
+   "label": "MANDAVELI: 65 scheduled of 77 held",
+   "sub": "second lowest in the register",
+   "field": "fleet.latest.depots[MANDAVELI]"
+  },
+  {
+   "value": "84.5%",
+   "label": "PADIYANALLUR: 109 scheduled of 129 held",
+   "sub": "third lowest",
+   "field": "fleet.latest.depots[PADIYANALLUR]"
+  },
+  {
+   "value": "92.7%",
+   "label": "all 35 depots: scheduled ÷ held",
+   "sub": "3,988 of 4,304 buses",
+   "field": "fleet.latest.depots[*] sums"
+  }
+ ],
+ "lede": "MTC's own fleet register ranks its 35 depots by how much of the fleet they put on the schedule. T.NAGAR is lowest at 81.2% (69 of 85 buses), followed by MANDAVELI 84.4% (65/77) and PADIYANALLUR 84.5% (109/129). City-wide the register schedules 3,988 of 4,304 buses held (92.7%).",
+ "context": [
+  "Ranked by scheduled ÷ fleet from db/official.json → fleet.latest.depots (built 2026-12-30).",
+  "35 depots, 4,304 fleet, 3,988 scheduled; register updated_on reads 12-10-2026 (date order ambiguous).",
+  "Held but unscheduled ≠ idle: spares, repairs and crew shortages sit outside the schedule.",
+  "Biggest depots by fleet: TAMBARAM 209/193, K.K.NAGAR 203/180, AVADI 196/168, ADYAR 196/184."
+ ],
+ "method": "Source: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots (parsed by Reclaim City from MTC's own register; built 2026-12-30T05:44+05:30). UngalSoththu quotes the public rollup. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/db/official.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/"
+}

@@ -15,6 +15,7 @@ The Astro hub (src/pages/index.astro, /ta/) links to these subsites.
 Zero-dep besides pandoc (system). Deterministic; safe to re-run.
 """
 import html
+import json
 import re
 import shutil
 import subprocess
@@ -137,20 +138,36 @@ FOOTER = """<footer class="site">
 </footer>"""
 
 
-def page(title: str, desc: str, body: str) -> str:
+def article_jsonld(headline: str, date_iso: str, url: str) -> str:
+    data = {"@context": "https://schema.org", "@type": "Article",
+            "headline": headline, "url": url, "inLanguage": "en",
+            "datePublished": date_iso, "mainEntityOfPage": url,
+            "publisher": {"@type": "Organization", "name": "UngalSoththu",
+                          "url": SITE_URL, "logo": {"@type": "ImageObject",
+                          "url": f"{SITE_URL}/mascot.png"}},
+            "author": {"@type": "Organization", "name": "UngalSoththu",
+                       "url": SITE_URL}}
+    return json.dumps(data, ensure_ascii=False)
+
+
+def page(title: str, desc: str, body: str, url: str = "", jsonld: str = "") -> str:
+    canonical = (f'\n<link rel="canonical" href="{html.escape(url)}">'
+                 f'\n<meta property="og:url" content="{html.escape(url)}">') if url else ""
+    ld = f'\n<script type="application/ld+json">{jsonld}</script>' if jsonld else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(desc)}">
+<meta name="description" content="{html.escape(desc)}">{canonical}
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{SITE_URL}/og.png">
+<link rel="alternate" type="text/markdown" href="{SITE_URL}/llms.txt" title="llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 {FONT_LINK}
-<style>{CSS}</style>
+<style>{CSS}</style>{ld}
 </head>
 <body>
 <div class="wrap">
@@ -271,7 +288,7 @@ before the change ships.</li>
         page("How the weekly GRM audit is made · UngalSoththu — உங்கள் சொத்து",
              "Methodology of the weekly India transit grievance-redressal audit: "
              "watchlist, detection rules, changelog and labeled eval set.",
-             body),
+             body, url=f"{SITE_URL}/grm-weekly/how.html"),
         encoding="utf-8")
     for name in ("grm-detection.json", "eval-set.json", "CHANGELOG.md"):
         shutil.copyfile(DETECTION / name, REPORTS / name)
@@ -316,7 +333,10 @@ def sync_and_render() -> tuple[list[dict], list[dict]]:
                  f"Chennai/Tamil Nadu transit news brief for {meta['date']}, "
                  f"with sources — the UngalSoththu desk.",
                  f'<div class="crumb"><a href="index.html">← All briefs</a></div>'
-                 f"<article>{body}</article>"),
+                 f"<article>{body}</article>",
+                 url=f"{SITE_URL}/daily-briefs/{src.stem}.html",
+                 jsonld=article_jsonld(title, meta['iso'],
+                                       f"{SITE_URL}/daily-briefs/{src.stem}.html")),
             encoding="utf-8")
         briefs.append(meta)
 
@@ -330,7 +350,10 @@ def sync_and_render() -> tuple[list[dict], list[dict]]:
                  "Weekly India transit grievance-redressal audit from the "
                  "UngalSoththu desk — complaints, agency replies, fixes shown.",
                  f'<div class="crumb"><a href="index.html">← All audits</a></div>'
-                 f"<article>{body}</article>"),
+                 f"<article>{body}</article>",
+                 url=f"{SITE_URL}/grm-weekly/{src.stem}.html",
+                 jsonld=article_jsonld(title, src.stem[:10],
+                                       f"{SITE_URL}/grm-weekly/{src.stem}.html")),
             encoding="utf-8")
         reports.append({"iso": src.stem[:10], "name": src.stem,
                         "title": title, "href": f"{src.stem}.html"})
@@ -405,7 +428,7 @@ def build_reports_index(reports: list[dict]) -> None:
         page("Weekly Grievance-Redress Audits · UngalSoththu — உங்கள் சொத்து",
              "India-wide weekly transit grievance-redressal audit — "
              "complaints, agency replies, fixes shown.",
-             body),
+             body, url=f"{SITE_URL}/grm-weekly/"),
         encoding="utf-8")
 
 

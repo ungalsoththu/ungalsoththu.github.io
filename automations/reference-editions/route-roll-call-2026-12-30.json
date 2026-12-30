@@ -1,0 +1,90 @@
+{
+  "series": "route-roll-call",
+  "agency": "MTC",
+  "title": "ROUTE ROLL CALL",
+  "edition_no": 1,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "09:15 IST",
+  "cadence": "09:15 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "kind": "subject",
+    "value": "29A",
+    "label": "runs every ~7 min — Anna Square ↔ Perambur",
+    "field": "db/route/29A.json → ends, freq"
+  },
+  "facts": [
+    "First bus 05:22, last 21:55. 951 GPS-followed trips 22–29 Dec: 43.0% ran 20+ min late.",
+    "ACA Church: 5 days with no stop record in 14 days."
+  ],
+  "stats": [
+    {
+      "value": "951",
+      "label": "timetable trips followed by GPS, 22–29 Dec",
+      "sub": "median +9 min late · 172 ran against the timetable",
+      "field": "db/data.json → directions.routes[29A].trips"
+    },
+    {
+      "value": "43.0%",
+      "label": "ran 20+ min late",
+      "sub": "11.9% ran 20+ min early · 7 days with slots",
+      "field": "directions.routes[29A].late / .early"
+    },
+    {
+      "value": "5",
+      "label": "days with no stop record at ACA Church",
+      "sub": "14 days to 30 Dec — tracker gap or a skipped stop",
+      "field": "db/route/29A.json → skipped"
+    }
+  ],
+  "lede": "Route 29A runs between Anna Square and Perambur every ~7 minutes, first bus 05:22, last 21:55. Over 22–29 Dec, GPS followed 951 timetable trips on 29A: 43.0% ran 20+ minutes late (median +9 min), 11.9% ran 20+ minutes early. ACA Church had 5 days with no stop record in 14 days.",
+  "context": [
+    "Ends: Anna Square B.T. ↔ Perambur B.T.; scheduled frequency ~every 7 min; first 05:22, last 21:55 (db/route/29A.json).",
+    "Late/early = 20+ min against MTC's own timetable; 951 trips over 7 days with 10-min slots (directions rule: early_min 20).",
+    "172 trips ran against the timetable direction; median offset +9 min.",
+    "Stop records missing at ACA Church on 5 days of 14 (route JSON skipped[]); could be a GPS/tracker gap, not necessarily a skipped stop.",
+    "GPS-measured by Reclaim City's MTC open-data map (CC BY 4.0) — not MTC claims."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/route/29A.json and https://mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-30T08:37+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "இன்றைய வழித்தடம்",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "தினம் 09:15",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "ஒவ்வொரு ~7 நிமிடத்திற்கும் — Anna Square ↔ Perambur"
+    },
+    "facts": [
+      "முதல் பேருந்து 05:22; கடைசி 21:55. 22–29 டிசம்பர் 951 அட்டவணை பயணங்களில் 43.0% 20+ நிமிடம் தாமதம்.",
+      "ACA Church: 14 நாட்களில் 5 நாட்கள் நிறுத்தப் பதிவு இல்லை."
+    ],
+    "stats": [
+      {
+        "label": "GPS பின்தொடர்ந்த அட்டவணைப் பயணங்கள், 22–29 டிசம்பர்",
+        "sub": "மத்தியியம் +9 நிமிடம் தாமதம் · 172 அட்டவணை திசைக்கு எதிராக"
+      },
+      {
+        "label": "20+ நிமிடம் தாமதமாக ஓடியவை",
+        "sub": "11.9% 20+ நிமிடம் முன்னதாக · 7 நாட்கள் நேரவரிசையுடன்"
+      },
+      {
+        "label": "ACA Church-இல் நிறுத்தப் பதிவு இல்லாத நாட்கள்",
+        "sub": "30 டிசம்பர் வரை 14 நாட்களில் — ட்ராக்கர் இடைவெளியோ விட்ட நிறுத்தமோ"
+      }
+    ],
+    "lede": "29A வழித்தடம் Anna Square – Perambur இடையே சுமார் 7 நிமிடத்திற்கு ஒருமுறை ஓடுகிறது; முதல் பேருந்து 05:22, கடைசி 21:55. 22–29 டிசம்பரில் GPS 29A-வின் 951 அட்டவணைப் பயணங்களைப் பின்தொடர்ந்தது: 43.0% 20+ நிமிடம் தாமதம் (மத்தியியம் +9 நிமிடம்), 11.9% 20+ நிமிடம் முன்னதாக. ACA Church-இல் 14 நாட்களில் 5 நாட்கள் நிறுத்தப் பதிவு இல்லை.",
+    "context": [
+      "முனையங்கள்: Anna Square B.T. ↔ Perambur B.T.; திட்டமிட்ட இடைவெளி ~7 நிமிடம்; முதல் 05:22, கடைசி 21:55 (db/route/29A.json).",
+      "தாமதம்/முன்னதாக = MTC அட்டவணையிலிருந்து 20+ நிமிடம் வேறுபாடு; 7 நாட்களில் 951 பயணங்கள் (early_min 20).",
+      "172 பயணங்கள் அட்டவணை திசைக்கு எதிராக ஓடின; மத்தியிய வேறுபாடு +9 நிமிடம்.",
+      "ACA Church-இல் 14 நாட்களில் 5 நாட்கள் நிறுத்தப் பதிவு இல்லை (skipped[]); இது GPS இடைவெளியாகவும் இருக்கலாம் — விட்ட நிறுத்தம் என உறுதி செய்யவில்லை.",
+      "Reclaim City-யின் MTC திறந்த தரவு வரைபடத்தில் GPS-இல் அளந்தது (CC BY 4.0) — MTC கூற்று அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/db/route/29A.json மற்றும் https://mtc.reclaimchennai.city/db/data.json (2026-12-30T08:37+05:30 திரட்டல்). Reclaim City Foundation MTC-யின் நேரலை GPS-ஐ அளக்கிறது; UngalSoththu பொதுத் திரட்டலை மேற்கோள் காட்டுகிறது. எண்கள் GPS-அளந்தவை, MTC கூற்றுகளல்ல. தரவு CC BY 4.0."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "series": "route-watch",
+  "agency": "MTC",
+  "title": "ROUTE WATCH",
+  "edition_no": 1,
+  "date_iso": "2026-12-29",
+  "date_label": "TUE 29 DEC 2026",
+  "time_label": "19:00 IST",
+  "cadence": "19:00 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourData",
+  "hero": {
+    "kind": "subject",
+    "value": "17D",
+    "label": "now has an electric A/C bus — K.K. Nagar ↔ Island Ground",
+    "field": "live/notices.json → notices[route=17D, kind=type]"
+  },
+  "stats": [
+    {
+      "value": "K5510",
+      "label": "the A/C bus on 17D today",
+      "sub": "1 of 23 buses tracked on 17D on 29 Dec",
+      "field": "notices[].text → bus K5510"
+    },
+    {
+      "value": "~5 min",
+      "label": "scheduled frequency on 17D",
+      "sub": "first 04:55 · last 23:05",
+      "field": "db/route/17D.json → freq, first, last"
+    },
+    {
+      "value": "17",
+      "unit": "km/h",
+      "label": "typical measured speed on 17D",
+      "sub": "median of hourly speeds, 14 days; range 14.2–23.4 km/h",
+      "field": "db/route/17D.json → speed[]"
+    }
+  ],
+  "lede": "An electric A/C bus is now running on route 17D between K.K. Nagar and Island Ground: bus K5510, caught from GPS with no MTC announcement. The other 17D buses are still non-A/C. An A/C bus had also appeared on some days since 7 Dec, so riders had no reliable announcement to plan around.",
+  "context": [
+    "Route 17D: 1 electric A/C bus now runs between K.K. Nagar and Island Ground (notice 2026-12-29:type:17D:AC(EV)).",
+    "Bus K5510 is the specific vehicle recorded with the new AC(EV) type; 23 buses were tracked on 17D on 29 Dec.",
+    "17D runs ~every 5 min, first 04:55, last 23:05; measured median speed 17 km/h over 14 days.",
+    "The notice runs 29 Dec 2026 → 12 Jan 2027; notices expire two weeks after detection.",
+    "GPS-detected by Reclaim City's MTC open-data map — not an MTC announcement."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/live/notices.json (updated 2026-12-29). GPS-detected by Reclaim City Foundation from MTC's live bus feed — not MTC announcements. UngalSoththu reads the public notices feed and quotes it. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/live/notices.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "வழித்தடக் கண்காணிப்பு",
+    "date_label": "செவ்வாய் 29 டிசம்பர் 2026",
+    "cadence": "தினம் 19:00",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "K.K. Nagar ↔ Island Ground வழித்தடத்தில் இப்போது மின்சார AC பேருந்து"
+    },
+    "facts": [
+      "பேருந்து K5510 தான் AC வாகனம். மற்ற 17D பேருந்துகள் இன்னும் AC அல்ல.",
+      "29 டிசம்பர் அன்று GPS-இல் பிடிபட்டது; MTC அறிவிப்பு இல்லை."
+    ],
+    "stats": [
+      {
+        "label": "இன்று 17D-யில் உள்ள AC பேருந்து",
+        "sub": "29 டிசம்பரில் 17D-யில் கண்காணிக்கப்பட்ட 23 பேருந்துகளில் 1"
+      },
+      {
+        "label": "17D-யின் திட்டமிட்ட இடைவெளி",
+        "sub": "முதல் 04:55 · கடைசி 23:05"
+      },
+      {
+        "label": "17D-யில் வழக்கமான அளந்த வேகம்",
+        "sub": "14 நாட்களின் மணிநேர வேகங்களின் மத்தியியம்; வரம்பு 14.2–23.4 km/h"
+      }
+    ],
+    "lede": "இன்று GPS தரவில் MTC அறிவிக்காத ஒரு வழித்தட மாற்றம் பிடிபட்டது: 17D வழித்தடத்தில் K.K. Nagar முதல் Island Ground வரை ஒரு மின்சார AC பேருந்து ஓடுகிறது. பேருந்து K5510 புதியதாகச் சேர்ந்துள்ளது; மற்ற 17D பேருந்துகள் AC அல்ல. டிசம்பர் 7 முதல் சில நாட்களில் AC பேருந்து ஓடியிருந்தாலும், பயணிகளுக்கு உறுதியான அறிவிப்பு இல்லை.",
+    "context": [
+      "17D வழித்தடம்: K.K. Nagar – Island Ground இடையே ஒரு மின்சார AC பேருந்து ஓடுகிறது (அறிவிப்பு 2026-12-29:type:17D:AC(EV)).",
+      "புதிய AC(EV) வகையாகப் பதிவான வாகனம் பேருந்து K5510; 29 டிசம்பரில் 17D-யில் 23 பேருந்துகள் கண்காணிக்கப்பட்டன.",
+      "17D சுமார் 5 நிமிடத்திற்கு ஒருமுறை ஓடுகிறது; முதல் 04:55, கடைசி 23:05; 14 நாட்களின் மத்தியிய வேகம் 17 km/h.",
+      "இந்த அறிவிப்பு 29 டிசம்பர் 2026 முதல் 12 ஜனவரி 2027 வரை செல்லும்.",
+      "Reclaim City-யின் MTC திறந்த தரவு வரைபடத்தில் GPS-இல் கண்டறியப்பட்டது — MTC அறிவிப்பு அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/live/notices.json (புதுப்பிப்பு 2026-12-29). Reclaim City Foundation MTC-யின் நேரலை GPS-இலிருந்து கண்டறிந்தது — MTC அறிவிப்புகள் அல்ல. UngalSoththu பொதுத் தரவை மேற்கோள் காட்டுகிறது. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2137904875434307885",
+  "facts": [
+    "Bus K5510 is the A/C vehicle. Other 17D buses are still non-A/C.",
+    "GPS-caught on 29 Dec; no MTC announcement."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "series": "mtc-register",
+ "agency": "MTC",
+ "title": "MTC REGISTER",
+ "edition_no": 1,
+ "date_iso": "2026-12-31",
+ "date_label": "THU 31 DEC 2026",
+ "time_label": "13:15 IST",
+ "cadence": "THU 13:15",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "value": "3,988",
+  "label": "is the TOTAL line in MTC's own register — its categories add to 4,975",
+  "field": "db/official.json → services.latest.TOTAL vs sum of 13 category lines"
+ },
+ "facts": [
+  "987 more than the register's own TOTAL line.",
+  "1,712 Ordinary, 1,343 Deluxe, 601 Peak Hour, 355 E/V A/C."
+ ],
+ "stats": [
+  {
+   "value": "4,975",
+   "label": "sum of the register's 13 category lines",
+   "sub": "987 more than TOTAL 3,988",
+   "field": "services.latest: sum of 13 category keys"
+  },
+  {
+   "value": "1,712",
+   "label": "Ordinary services listed",
+   "sub": "Deluxe 1,343 next",
+   "field": "services.latest['Ordinary Services']"
+  },
+  {
+   "value": "48,361",
+   "label": "single trips a day on the schedule",
+   "sub": "MTC's own daily total",
+   "field": "services.latest['Total No of singles per day']"
+  }
+ ],
+ "lede": "MTC's own service register puts its TOTAL at 3,988 scheduled services as of 30 Dec — but the 13 category lines it lists alongside add up to 4,975, 987 more than the TOTAL. The same register puts daily operations at 48,361 single trips. Across 35 depots it records 4,304 buses held and 3,988 on the schedule (92.7%).",
+ "context": [
+  "All counts are db/official.json → services.latest (MTC's register parsed by Reclaim City; built 2026-12-30).",
+  "Category sum 4,975 is our addition of the 13 service keys (Ordinary 1,712, Deluxe 1,343, Peak Hour 601, E/V Deluxe 400, E/V A/C 355, Women & Children 205, Night 161, Small 146, Express 20, Pink 12, Premium 9, Chennai Ula A/C 6, Vintage 5).",
+  "The register's TOTAL line says 3,988. Whether categories overlap, double-count or exclude services is not stated — flagged, unexplained.",
+  "Scheduled services ≠ buses on the road: 3,988 scheduled against 4,304 buses held (fleet.latest.depots sums).",
+  "48,361 single trips/day is MTC's own daily trip total, not a GPS count."
+ ],
+ "method": "Source: https://mtc.reclaimchennai.city/db/official.json → services.latest (parsed by Reclaim City from MTC's own register; built 2026-12-30T05:44+05:30). UngalSoththu quotes the public rollup. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/db/official.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/"
+}
