@@ -1,0 +1,91 @@
+{
+ "series": "service-changes",
+ "agency": "MTC",
+ "title": "SERVICE CHANGES",
+ "edition_no": 1,
+ "date_iso": "2026-12-30",
+ "date_label": "WED 30 DEC 2026",
+ "time_label": "13:00 IST",
+ "cadence": "13:00 DAILY",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "value": "23",
+  "label": "live service changes on MTC routes",
+  "field": "live/notices.json → active count"
+ },
+ "facts": [
+  "New: 17D has 1 electric A/C bus (K5510) between K.K. Nagar and Island Ground.",
+  "23 changes live on the board: 11 stop changes, 9 bus-type changes, 1 new route."
+ ],
+ "stats": [
+  {
+   "value": "1",
+   "label": "new route on the board",
+   "sub": "114AX: Redhills Bus Terminus ↔ Egmore North R.S.",
+   "field": "live/notices.json → kind=route_new"
+  },
+  {
+   "value": "11",
+   "label": "stop changes on MTC routes",
+   "sub": "70N & 14M now also stop at Adambakkam B.T.",
+   "field": "live/notices.json → kind=stops"
+  },
+  {
+   "value": "1",
+   "label": "route gone dark",
+   "sub": "114A: no bus seen since 16 Dec",
+   "field": "live/notices.json → kind=route_gone"
+  }
+ ],
+ "lede": "One new change appeared on MTC's service-changes board today: route 17D now has 1 electric A/C bus (K5510) running between K.K. Nagar and Island Ground. An A/C bus had also appeared on some days since 7 Dec; the other 17D buses are not A/C. In all, 23 changes are live on the board as of 30 Dec: 11 stop changes, 9 bus-type changes, 1 new route, 1 depot swap and 1 route gone dark.",
+ "context": [
+  "New since yesterday's digest: 17D's electric A/C bus, logged 29 Dec and valid until 12 Jan 2027.",
+  "17D: 1 electric A/C bus (K5510); other 17D buses are not A/C. A/C service on some days since 7 Dec is noted in the board text.",
+  "Route 114A is counted as dark: no bus has been seen on it since 16 Dec.",
+  "New route 114AX runs Redhills Bus Terminus to Egmore North R.S., 28 stops, 6 trips on its first day (05:20–19:20).",
+  "Active = notices with until ≥ 2026-12-30. All 23 board notices are active; these are GPS-detected changes, not MTC announcements."
+ ],
+ "method": "Source: MTC service-changes board at https://mtc.reclaimchennai.city/live/notices.json (updated 2026-12-30). GPS-detected board, not MTC announcements. UngalSoththu reads the public board and quotes it. Data CC BY 4.0 (reclaim.city).",
+ "data_url": "https://mtc.reclaimchennai.city/live/notices.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "சேவை மாற்றங்கள்",
+  "date_label": "புதன் 30 டிசம்பர் 2026",
+  "cadence": "தினம் 13:00",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "MTC வழித்தடங்களில் நேரலைச் சேவை மாற்றங்கள்"
+  },
+  "facts": [
+   "புதியது: 17D வழித்தடத்தில் 1 மின்சார AC பேருந்து (K5510) — K.K. Nagar ↔ Island Ground.",
+   "பலகையில் 23 மாற்றங்கள்: 11 நிறுத்த மாற்றங்கள், 9 பேருந்து வகை மாற்றங்கள், 1 புதிய வழித்தடம்."
+  ],
+  "stats": [
+   {
+    "label": "பலகையில் புதிய வழித்தடம்",
+    "sub": "114AX: Redhills Bus Terminus ↔ Egmore North R.S."
+   },
+   {
+    "label": "நிறுத்த மாற்றங்கள்",
+    "sub": "70N & 14M இப்போது Adambakkam B.T.-யிலும் நிற்கும்"
+   },
+   {
+    "label": "இயங்காத வழித்தடம்",
+    "sub": "114A: 16 Dec முதல் பேருந்து தென்படவில்லை"
+   }
+  ],
+  "lede": "இன்று MTC சேவை மாற்றங்கள் பலகையில் ஒரு புதிய மாற்றம் தோன்றியது: 17D வழித்தடத்தில் K.K. Nagar க்கும் Island Ground க்கும் இடையே 1 மின்சார AC பேருந்து (K5510) இயங்குகிறது. 7 Dec முதல் சிலநாள் AC பேருந்து இயங்கியதாகப் பலகை குறிப்பிடுகிறது; மற்ற 17D பேருந்துகள் AC அல்ல. 30 Dec நிலவரப்படி மொத்தம் 23 மாற்றங்கள் நேரலையில் உள்ளன: 11 நிறுத்த மாற்றங்கள், 9 வகை மாற்றங்கள், 1 புதிய வழித்தடம், 1 பணிமனை மாற்றம், 1 இயங்காத வழித்தடம்.",
+  "context": [
+   "நேற்றைய தொகுப்புக்குப் பிறகு புதியது: 17D-யின் மின்சார AC பேருந்து; 29 Dec பதிவு, 12 Jan 2027 வரை செல்லுபடி.",
+   "17D: 1 மின்சார AC பேருந்து (K5510); மற்றவை AC அல்ல. 7 Dec முதல் சிலநாள் AC பேருந்து என்பது பலகைக் குறிப்பு.",
+   "114A வழித்தடம் இயங்காததாகக் கணக்கிடப்பட்டுள்ளது: 16 Dec முதல் பேருந்து தென்படவில்லை.",
+   "புதிய 114AX: Redhills Bus Terminus முதல் Egmore North R.S. வரை, 28 நிறுத்தங்கள், முதல் நாள் 6 பயணங்கள் (05:20–19:20).",
+   "நேரலை = until ≥ 2026-12-30 கொண்ட அறிவிப்புகள்; 23 அறிவிப்புகள் அனைத்தும் நேரலையில் உள்ளன. இவை GPS-அளந்த மாற்றங்கள், MTC அறிவிப்புகளல்ல."
+  ],
+  "method": "மூலம்: https://mtc.reclaimchennai.city/live/notices.json (புதுப்பிப்பு 2026-12-30). GPS-அளந்த பலகை, MTC அறிவிப்புகளல்ல; UngalSoththu பொதுப் பலகையை மேற்கோள் காட்டுகிறது. தரவு CC BY 4.0 (reclaim.city)."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138176284979007547",
+ "tweet_text": "[MTC] 🔔 SERVICE CHANGES, 30 Dec 13:00 — 23 live on the board.\nNew: 17D gets 1 electric A/C bus (K.K. Nagar ↔ Island Ground).\nreclaim.city (CC BY) #MTC #YourData\nReceipt: https://ungalsoththu.github.io/series/service-changes/2026-12-30/"
+}
