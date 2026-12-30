@@ -1,0 +1,87 @@
+{
+  "series": "tender-watch",
+  "agency": "CUMTA · MTC · CMRL · CMDA",
+  "title": "TENDER WATCH",
+  "edition_no": 2,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "18:45 IST",
+  "cadence": "18:45 DAILY",
+  "series_name": "TENDER WATCH SERIES",
+  "hashtags": "#TransitFunds",
+  "hero": {
+    "value": "36.62",
+    "unit": "₹ cr",
+    "label": "biggest new transit tender — Highways: CRIDP TPTA Road",
+    "field": "api.reclaim.city → tenders"
+  },
+  "facts": [
+    "5 new road and traffic-safety tenders in today's scrape; 4 Highways road works close 29 Jan 2027.",
+    "Biggest: ₹36.62 cr CRIDP TPTA Road, Thiruvallur; soonest close: 28 Jan, MAWS Vadavalli road markings."
+  ],
+  "stats": [
+    {
+      "value": "36.62",
+      "unit": "₹ cr",
+      "label": "biggest tender value",
+      "sub": "Highways · CRIDP 2026-27 TPTA Road, Thiruvallur",
+      "field": "tender.value_inr"
+    },
+    {
+      "value": "28 Jan",
+      "label": "closing-soonest tender",
+      "sub": "speed breakers, road marking & caution boards, Vadavalli",
+      "field": "tender.closing_at"
+    },
+    {
+      "value": "4 + 1",
+      "label": "tender split by organisation",
+      "sub": "4 Highways · 1 MAWS · 0 CUMTA/MTC/CMRL/CMDA",
+      "field": "tender.organisation"
+    }
+  ],
+  "lede": "Five new road and traffic-safety tenders appear in the Reclaim City tenders archive today, all closing in late January 2027. Four Highways CRIDP 2026-27 road works total ₹95.58 cr as disclosed — the largest is ₹36.62 cr for TPTA Road in Thiruvallur, closing 29 Jan. The fifth is a ₹0.05 cr MAWS contract for speed breakers, road marking and caution boards in Vadavalli, Coimbatore, closing 28 Jan. CUMTA, MTC, CMRL and CMDA published no new records today.",
+  "context": [
+    "Highways · TN.18/S.No.2/TVL-KPM058/CRIDP 2026-27/ TPTA Road, Thiruvallur — ₹36.62 cr, closes 29 Jan 2027.",
+    "Highways · TN.17/S.No.2/TVL-KPM056/CRIDP 2026-27/ Nediyam Colony Road — ₹28.83 cr, closes 29 Jan 2027.",
+    "Highways · N.17/S.No.1/KPM-KPM055/CRIDP 2026-27/ UK Road — ₹17.26 cr; TN.18/S.No.1/KPM-KPM057/CRIDP 2026-27/ TSN Road — ₹12.70 cr; both close 29 Jan 2027.",
+    "MAWS · speed breakers, road marking and caution boards at Vadavalli ward areas, ward 36 West Zone, Coimbatore — ₹0.05 cr, closes 28 Jan 2027.",
+    "Values are as disclosed in the tender records; no claim is made about the purpose of any work beyond its record title. CUMTA, MTC, CMRL and CMDA had no new records in today's scrape."
+  ],
+  "method": "Source: https://api.reclaim.city/tenders/v1/tenders (records as scraped by reclaim.city, CC BY 4.0), read 30 Dec 2026 at 18:46 IST. Organisations, titles, values and closing dates are quoted from the tender records; values are as disclosed. Data CC BY 4.0.",
+  "data_url": "https://api.reclaim.city/tenders/v1/tenders",
+  "data_label": "reclaim.city (CC BY 4.0)",
+  "ta": {
+    "title": "ஒப்பந்தக் கண்காணிப்பு",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "தினம் 18:45",
+    "series_name": "ஒப்பந்தக் கண்காணிப்புத் தொடர்",
+    "hero": {
+      "label": "புதிய மிகப் பெரிய போக்குவரத்து ஒப்பந்தம் — Highways: CRIDP TPTA Road"
+    },
+    "stats": [
+      {
+        "label": "மிக அதிக ஒப்பந்த மதிப்பு",
+        "sub": "Highways · CRIDP 2026-27 TPTA Road, Thiruvallur"
+      },
+      {
+        "label": "முதலில் மூடும் ஒப்பந்தம்",
+        "sub": "வடவள்ளி · வேகத் தடைகள், சாலைக் குறித்தல்கள்"
+      },
+      {
+        "label": "அமைப்பு வாரியாக ஒப்பந்தங்கள்",
+        "sub": "4 Highways · 1 MAWS · CUMTA/MTC/CMRL/CMDA 0"
+      }
+    ],
+    "lede": "இன்று Reclaim City ஒப்பந்தக் காப்பகத்தில் சாலை மற்றும் போக்குவரத்து பாதுகாப்பு தொடர்பான ஐந்து புதிய ஒப்பந்தங்கள் தோன்றியுள்ளன; அனைத்தும் 2027 ஜனவரி இறுதியில் மூடும். Highways-இன் நான்கு CRIDP 2026-27 சாலைப் பணிகளின் வெளியிடப்பட்ட மதிப்பு மொத்தம் ₹95.58 கோடி; இதில் பெரியது Thiruvallur TPTA Road ₹36.62 கோடி, 29 ஜனவரி மூடும். ஐந்தாவது Coimbatore வடவள்ளியில் வேகத் தடைகள், சாலைக் குறித்தல்கள், எச்சரிக்கைப் பலகைகளுக்கான ₹0.05 கோடி MAWS ஒப்பந்தம், 28 ஜனவரி மூடும். CUMTA, MTC, CMRL, CMDA ஆகியவற்றிலிருந்து இன்று புதிய பதிவு இல்லை.",
+    "context": [
+      "Highways · TN.18/S.No.2/TVL-KPM058/CRIDP 2026-27/ TPTA Road, Thiruvallur — ₹36.62 கோடி, 29 ஜனவரி 2027 வரை.",
+      "Highways · TN.17/S.No.2/TVL-KPM056/CRIDP 2026-27/ Nediyam Colony Road — ₹28.83 கோடி, 29 ஜனவரி 2027 வரை.",
+      "Highways · N.17/S.No.1/KPM-KPM055/CRIDP 2026-27/ UK Road — ₹17.26 கோடி; TN.18/S.No.1/KPM-KPM057/CRIDP 2026-27/ TSN Road — ₹12.70 கோடி; இரண்டும் 29 ஜனவரி 2027 வரை.",
+      "MAWS · Coimbatore மேற்கு மண்டலம் வார்டு 36 வடவள்ளி · வேகத் தடைகள், சாலைக் குறித்தல்கள், எச்சரிக்கைப் பலகைகள் — ₹0.05 கோடி, 28 ஜனவரி 2027 வரை.",
+      "மதிப்புகள் ஒப்பந்தப் பதிவில் வெளியிடப்பட்டவை; பதிவுத் தலைப்பிற்கு அப்பால் பணியின் நோக்கம் கூறப்படவில்லை. இன்றைய தேடலில் CUMTA, MTC, CMRL, CMDA புதிய ஒப்பந்தங்கள் இல்லை."
+    ],
+    "method": "மூலம்: https://api.reclaim.city/tenders/v1/tenders (reclaim.city சேகரித்த பதிவுகள், CC BY 4.0), 30 டிசம்பர் 2026 18:46 IST அன்று படிக்கப்பட்டது. அமைப்பு, தலைப்பு, மதிப்பு, மூடும் தேதி ஆகியவை ஒப்பந்தப் பதிவுகளிலிருந்து எடுக்கப்பட்டவை; மதிப்புகள் வெளியிடப்பட்டவை. Data CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138263329931985154"
+}
