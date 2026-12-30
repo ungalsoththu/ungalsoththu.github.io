@@ -25,7 +25,7 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 - AC PROMISE vs DELIVERY (MTC, FRI 18:30) — Scheduled AC departures vs buses that showed. No edition published yet.
 - BUNCHING CAPITAL (MTC, WED 20:00) — Where MTC buses catch each other — bunched pairs by stop. No edition published yet.
 - DEPOT LEAGUE (MTC, 1st, MONTHLY 13:30) — All 35 depots ranked: scheduled buses vs fleet held. No edition published yet.
-- DEPOT LEDGER (MTC, 12:45 DAILY) — One MTC depot a day, from MTC's own fleet register. No edition published yet.
+- [DEPOT LEDGER](https://ungalsoththu.github.io/series/depot-ledger/) (MTC, 12:45 DAILY) — One MTC depot a day, from MTC's own fleet register. [தமிழ்](https://ungalsoththu.github.io/series/depot-ledger/ta/) Latest edition 2026-12-30: [EN](https://ungalsoththu.github.io/series/depot-ledger/2026-12-30/) · [TA](https://ungalsoththu.github.io/series/depot-ledger/2026-12-30/ta/). Published editions: 2026-12-30 (DEPOT LEDGER).
 - DIVERSIONS (MTC, AS IT HAPPENS) — Police route changes and their MTC service impact. No edition published yet.
 - [FLEET CARD](https://ungalsoththu.github.io/series/fleet-card/) (MTC, 08:15 DAILY) — Buses on the road vs buses claimed — GPS-measured every morning. [தமிழ்](https://ungalsoththu.github.io/series/fleet-card/ta/) Latest edition 2026-12-30: [EN](https://ungalsoththu.github.io/series/fleet-card/2026-12-30/) · [TA](https://ungalsoththu.github.io/series/fleet-card/2026-12-30/ta/). Published editions: 2026-12-30 (FLEET CARD), 2026-12-29 (FLEET CARD).
 - [GHOST FLEET](https://ungalsoththu.github.io/series/ghost-fleet/) (MTC, 20:30 DAILY) — Idle buses at termini — posts when they spike. [தமிழ்](https://ungalsoththu.github.io/series/ghost-fleet/ta/) Latest edition 2026-12-29: [EN](https://ungalsoththu.github.io/series/ghost-fleet/2026-12-29/) · [TA](https://ungalsoththu.github.io/series/ghost-fleet/2026-12-29/ta/). Published editions: 2026-12-29 (GHOST FLEET).
@@ -171,6 +171,7 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 
 ### All series editions
 - DAILY TRANSIT BRIEF 2026-12-30: [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/2026-12-30/) · [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/2026-12-30/ta/)
+- DEPOT LEDGER 2026-12-30: [DEPOT LEDGER](https://ungalsoththu.github.io/series/depot-ledger/2026-12-30/) · [தமிழ்](https://ungalsoththu.github.io/series/depot-ledger/2026-12-30/ta/)
 - FLEET CARD 2026-12-30: [FLEET CARD](https://ungalsoththu.github.io/series/fleet-card/2026-12-30/) · [தமிழ்](https://ungalsoththu.github.io/series/fleet-card/2026-12-30/ta/)
 - FLEET CARD 2026-12-29: [FLEET CARD](https://ungalsoththu.github.io/series/fleet-card/2026-12-29/) · [தமிழ்](https://ungalsoththu.github.io/series/fleet-card/2026-12-29/ta/)
 - GHOST FLEET 2026-12-29: [GHOST FLEET](https://ungalsoththu.github.io/series/ghost-fleet/2026-12-29/) · [தமிழ்](https://ungalsoththu.github.io/series/ghost-fleet/2026-12-29/ta/)

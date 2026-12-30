@@ -1,0 +1,89 @@
+{
+  "series": "depot-ledger",
+  "agency": "MTC",
+  "title": "DEPOT LEDGER",
+  "edition_no": 1,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "12:45 IST",
+  "cadence": "12:45 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "kind": "subject",
+    "value": "AVADI",
+    "label": "holds 196 buses, schedules 168 — a gap of 28",
+    "field": "db/official.json → fleet.latest.depots[AVADI]"
+  },
+  "facts": [
+    "Biggest fleet-vs-schedule gap of MTC's 35 depots.",
+    "Largest other gap: K.K.NAGAR — 203 held, 180 scheduled (23 off)."
+  ],
+  "stats": [
+    {
+      "value": "196",
+      "label": "buses held at AVADI depot",
+      "sub": "MTC's own fleet register",
+      "field": "fleet.latest.depots[depot=AVADI].fleet"
+    },
+    {
+      "value": "168",
+      "label": "buses on the schedule",
+      "sub": "85.7% of the depot's fleet",
+      "field": "fleet.latest.depots[depot=AVADI].scheduled"
+    },
+    {
+      "value": "92.7%",
+      "label": "city-wide: scheduled ÷ held, all 35 depots",
+      "sub": "3,988 scheduled of 4,304 held",
+      "field": "fleet.latest.total / sum of depots"
+    }
+  ],
+  "lede": "AVADI depot holds 196 buses and schedules 168 of them (85.7%) in MTC's own fleet register — a gap of 28, the biggest of MTC's 35 depots. The largest other gap is K.K.NAGAR at 23 (203 held, 180 scheduled). City-wide MTC schedules 3,988 of the 4,304 buses it holds (92.7%). A gap is not proof of idle buses: spares, overhaul and crew shortages also sit outside the schedule.",
+  "context": [
+    "Gap = buses held (fleet register) minus buses MTC schedules.",
+    "The register is a published fleet register, not live GPS; its updated_on field reads 12-10-2026 (date order as printed).",
+    "Depot names with '(EV - …)' are MTC's own annotations in the register.",
+    "Figures as published in MTC's own register, compiled by Reclaim City; not a live count of roadworthy buses."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots and fleet.latest.total, built 2026-12-30T05:44:55+05:30 from https://mtcbus.tn.gov.in/ (daily snapshots and web.archive.org captures). Register updated_on as printed: 12-10-2026 (day-month vs month-day ambiguous). As published in MTC's own register, not GPS-measured. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/official.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "பணிமனைக் கணக்கு",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "தினம் 12:45",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "196 பேருந்துகள் உள்ளன; அட்டவணையில் 168 — 28 வித்தியாசம்"
+    },
+    "facts": [
+      "MTC-யின் 35 பணிமனைகளில் மிகப்பெரிய இருப்பு–அட்டவணை வித்தியாசம்.",
+      "அடுத்த பெரிய வித்தியாசம்: K.K.NAGAR — 203 இருப்பு, 180 அட்டவணை (23 வெளியே)."
+    ],
+    "stats": [
+      {
+        "label": "AVADI பணிமனையில் உள்ள பேருந்துகள்",
+        "sub": "MTC-யின் சொந்த பேருந்து பதிவேடு"
+      },
+      {
+        "label": "அட்டவணையில் உள்ள பேருந்துகள்",
+        "sub": "பணிமனை இருப்பில் 85.7%"
+      },
+      {
+        "label": "நகரம் முழுவதும்: அட்டவணை ÷ இருப்பு, 35 பணிமனைகள்",
+        "sub": "4,304 இருப்பில் 3,988 அட்டவணையில்"
+      }
+    ],
+    "lede": "AVADI பணிமனை MTC-யின் சொந்த பேருந்து பதிவேட்டின்படி 196 பேருந்துகளை வைத்திருக்கிறது; அவற்றில் 168 மட்டும் அட்டவணையில் உள்ளன (85.7%) — 28 வித்தியாசம், 35 பணிமனைகளில் மிகப்பெரியது. அடுத்த பெரிய வித்தியாசம் K.K.NAGAR: 203 இருப்பு, 180 அட்டவணை (23). நகரம் முழுவதும் 4,304 இருப்பில் 3,988 அட்டவணையில் உள்ளன (92.7%). வித்தியாசம் ஓய்வுப் பேருந்துகளுக்குச் சான்றல்ல; உதிரி, பழுது, ஓட்டுநர் பற்றாக்குறையும் அட்டவணைக்கு வெளியே இருக்கும்.",
+    "context": [
+      "வித்தியாசம் = பதிவேட்டில் உள்ள இருப்பு − MTC அட்டவணையில் உள்ள பேருந்துகள்.",
+      "இது நேரடி GPS எண்ணிக்கை அல்ல, வெளியிடப்பட்ட பேருந்து பதிவேடு; updated_on 12-10-2026 என அச்சிடப்பட்டுள்ளது (தேதி வரிசை அப்படியே).",
+      "'(EV - …)' என்ற குறிப்புகள் MTC-யின் சொந்த பதிவேட்டு அன்னோட்டங்கள்.",
+      "எண்கள் MTC-யின் சொந்த பதிவேட்டில் வெளியிடப்பட்டவை; சாலையில் இயங்கும் பேருந்துகளின் நேரடி எண்ணிக்கை அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots / fleet.latest.total (2026-12-30T05:44:55+05:30 கட்டப்பட்டது; https://mtcbus.tn.gov.in/ மற்றும் web.archive.org படிப்புகளிலிருந்து Reclaim City திரட்டியது). பதிவேட்டின் updated_on அச்சிட்டபடி: 12-10-2026. MTC-யின் சொந்த பதிவேட்டில் வெளியிடப்பட்ட எண்கள்; GPS அளவீது அல்ல. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138172593559519283"
+}
