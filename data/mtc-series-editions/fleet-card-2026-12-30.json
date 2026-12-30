@@ -1,0 +1,81 @@
+{
+  "series": "fleet-card",
+  "agency": "MTC",
+  "title": "FLEET CARD",
+  "edition_no": 2,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "07:45 IST",
+  "cadence": "07:45 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#YourCommute #YourData",
+  "hero": {
+    "value": "2,381",
+    "label": "buses reporting at the 7 AM peak",
+    "field": "db/data.json → fleet_by_hour[7][0]"
+  },
+  "stats": [
+    {
+      "value": "483",
+      "label": "buses with no trip right now",
+      "sub": "294 parked at termini",
+      "field": "ghost.now · ghost.now_at_terminus"
+    },
+    {
+      "value": "4,020",
+      "label": "distinct buses seen today",
+      "sub": "tracker coverage so far",
+      "field": "coverage.buses"
+    },
+    {
+      "value": "19.4",
+      "unit": "km/h",
+      "label": "city median bus speed",
+      "sub": "GPS-measured today",
+      "field": "speeds.median"
+    }
+  ],
+  "lede": "At the 7 AM peak this morning, 2,381 MTC buses were reporting GPS. By 07:45, 483 buses had no trip running — 294 of them parked at a terminus. 4,020 distinct buses have been seen by the tracker so far today.",
+  "context": [
+    "Reporting = buses that sent GPS fixes in the 7 AM hour (fleet_by_hour[7][0]); this was the highest morning hour so far today.",
+    "No trip right now = no trip for 15 minutes while within 300 m of a terminus (ghost.rule: now_min 15, terminus_m 300).",
+    "City median bus speed = median of today's measured segment speeds (speeds.median).",
+    "Distinct buses seen today = buses with at least one GPS fix in the tracker's window (coverage.buses)."
+  ],
+  "method": "Source: the public Reclaim City rollup at mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-30T06:37+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "பேருந்து கணக்குச் சீட்டு",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "தினம் 07:45",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "காலை 7 மணி உச்சியில் GPS தெரிவித்த பேருந்துகள்"
+    },
+    "stats": [
+      {
+        "label": "இப்போது பயணம் இல்லாத பேருந்துகள்",
+        "sub": "294 முனையத்தில் நிற்கின்றன"
+      },
+      {
+        "label": "இன்று காணப்பட்ட தனிப்பட்ட பேருந்துகள்",
+        "sub": "ட்ராக்கர் சூழ்வு இதுவரை"
+      },
+      {
+        "label": "நகர சராசரி பேருந்து வேகம்",
+        "sub": "GPS அளவீடு, இன்று"
+      }
+    ],
+    "lede": "காலை 7 மணி உச்சியில் 2,381 MTC பேருந்துகள் GPS-இல் தெரிவித்தன. 07:45 வாக்கில் 483 பேருந்துகளுக்குப் பயணம் இல்லை — அவற்றில் 294 முனையத்தில் நின்றன. இன்று இதுவரை 4,020 தனிப்பட்ட பேருந்துகள் ட்ராக்கரில் பதிவாகியுள்ளன.",
+    "context": [
+      "தெரிவிப்பது = காலை 7 மணி நேரத்தில் GPS சமிக்ஞை அனுப்பிய பேருந்துகள் (fleet_by_hour[7][0]); இன்று காலை இதுவே மிக உயர்ந்த நேரம்.",
+      "இப்போது பயணம் இல்லை = 15 நிமிடம் பயணமின்றி, முனையத்திலிருந்து 300 மீட்டருக்குள் இருப்பது (ghost.rule: now_min 15, terminus_m 300).",
+      "நகர சராசரி வேகம் = இன்றைய அளந்த பிரிவு வேகங்களின் மத்தியியம் (speeds.median).",
+      "இன்று காணப்பட்ட பேருந்துகள் = ட்ராக்கர் சாளரத்தில் குறைந்தது ஒரு GPS பதிவுள்ள பேருந்துகள் (coverage.buses)."
+    ],
+    "method": "மூலம்: mtc.reclaimchennai.city/db/data.json பொதுத் திரட்டல் (2026-12-30T06:37+05:30 அளவுநிலை). Reclaim City Foundation MTC-யின் நேரலை GPS-ஐ அளக்கிறது; UngalSoththu பொதுத் திரட்டலை மேற்கோள் காட்டுகிறது. எண்கள் GPS-அளந்தவை, MTC கூற்றுகளல்ல. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138096986876223512"
+}
