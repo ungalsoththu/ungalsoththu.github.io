@@ -83,34 +83,34 @@ html,body{background:#e9eef5}
   text-shadow:5px 6px 0 var(--skypale)}
 .p-date{font-family:'Share Tech Mono',monospace;font-size:27px;letter-spacing:2px;
   color:var(--orange);margin-top:12px}
-.p-board{flex:1;display:flex;flex-direction:column;justify-content:space-around;
+.p-board{--k:1;flex:1;display:flex;flex-direction:column;justify-content:space-around;
   min-height:0;padding:8px 0 2px}
-.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:250px;line-height:.82;
-  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale)}
-.p-hero-num .u{font-size:96px;color:var(--ink);margin-left:10px;letter-spacing:0}
-.p-hero-label{font-weight:500;font-size:34px;letter-spacing:1.5px;color:var(--ink);
-  margin-top:22px}
+.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(250px*var(--k,1));line-height:.82;
+  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale);white-space:nowrap}
+.p-hero-num .u{font-size:calc(96px*var(--k,1));color:var(--ink);margin-left:10px;letter-spacing:0}
+.p-hero-label{font-weight:500;font-size:calc(34px*var(--k,1));letter-spacing:1.5px;color:var(--ink);
+  margin-top:calc(22px*var(--k,1))}
 /* v2 — subject hero: a route / depot / stop name, auto-fit by JS */
 .p-hero-num.subj{display:block;max-height:190px;overflow:hidden;white-space:nowrap;
   font-size:170px;line-height:.92}
-.p-hero.subj .p-hero-label{font-weight:600;font-size:40px;margin-top:16px;line-height:1.2;
+.p-hero.subj .p-hero-label{font-weight:600;font-size:calc(40px*var(--k,1));margin-top:calc(16px*var(--k,1));line-height:1.2;
   letter-spacing:.5px}
-.p-hero.subj .p-hero-label.ta-f{letter-spacing:0;font-weight:700;font-size:34px;line-height:1.4}
+.p-hero.subj .p-hero-label.ta-f{letter-spacing:0;font-weight:700;font-size:calc(34px*var(--k,1));line-height:1.4}
 /* v2 — public-facing facts straight from the lede */
-.p-facts{display:flex;flex-direction:column;gap:8px;margin-top:16px;padding-left:18px;
+.p-facts{display:flex;flex-direction:column;gap:calc(8px*var(--k,1));margin-top:calc(16px*var(--k,1));padding-left:18px;
   border-left:6px solid var(--orange)}
-.p-facts p{font-weight:500;font-size:28px;line-height:1.25;color:var(--ink);letter-spacing:.2px}
-.p-facts p.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:26px;
+.p-facts p{font-weight:500;font-size:calc(28px*var(--k,1));line-height:1.25;color:var(--ink);letter-spacing:.2px}
+.p-facts p.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:calc(26px*var(--k,1));
   line-height:1.4;letter-spacing:0;font-weight:600}
-.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
-  border-top:2px dashed #b9cfe4;padding-top:18px}
-.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:70px;line-height:1;
+.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(22px*var(--k,1));
+  border-top:2px dashed #b9cfe4;padding-top:calc(18px*var(--k,1))}
+.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(70px*var(--k,1));line-height:1;
   color:var(--royal);letter-spacing:1px}
-.p-stat .v .u{font-size:32px;font-family:'Oswald';font-weight:600;color:var(--steel);
+.p-stat .v .u{font-size:calc(32px*var(--k,1));font-family:'Oswald';font-weight:600;color:var(--steel);
   margin-left:6px;letter-spacing:1px}
-.p-stat .l{font-weight:500;font-size:23px;line-height:1.18;color:var(--ink);margin-top:6px}
-.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:19px;color:#a1520f;
-  margin-top:5px;letter-spacing:.3px;line-height:1.2}
+.p-stat .l{font-weight:500;font-size:calc(23px*var(--k,1));line-height:1.18;color:var(--ink);margin-top:calc(6px*var(--k,1))}
+.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:calc(19px*var(--k,1));color:#a1520f;
+  margin-top:calc(5px*var(--k,1));letter-spacing:.3px;line-height:1.2}
 .p-foot{display:flex;align-items:center;gap:24px;margin-top:14px}
 .p-qr{border:4px solid var(--royal);border-radius:14px;padding:10px;line-height:0;
   flex:0 0 auto;background:#fff}
@@ -148,7 +148,7 @@ html.still .p-anim{animation:none !important}
 .p-ed.ta-f{letter-spacing:0}
 .p-date.ta-f{letter-spacing:0}
 .p-hero-label.ta-f{letter-spacing:0;font-weight:600;line-height:1.35}
-.p-stat .l.ta-f{letter-spacing:0;line-height:1.32}
+.p-stat .l.ta-f{letter-spacing:0;line-height:1.32;font-size:calc(23px*var(--k,1));margin-top:calc(6px*var(--k,1))}
 .p-k.ta-f{letter-spacing:0;font-weight:600;font-size:21px;line-height:1.3}
 .p-tag.ta-f{letter-spacing:0}
 .p-band .src.ta-f{letter-spacing:0}
@@ -273,12 +273,52 @@ FIT_JS = """
         } else { hhi = hmid - 1; }
       }
       hp.style.fontSize = hbest + 'px';
+      hp.dataset.fit = hbest;
+    }
+    /* v2.1 — number hero: keep "~1 lakh" / "1,404 buses" on one line, shrink to fit width */
+    var hn = document.querySelector('.p-hero-num:not(.subj)');
+    if (hn) {
+      var nlo = 60, nhi = 250, nbest = nlo;
+      while (nlo <= nhi) {
+        var nmid = (nlo + nhi) >> 1;
+        hn.style.fontSize = nmid + 'px';
+        if (hn.scrollWidth <= hn.clientWidth + 1) { nbest = nmid; nlo = nmid + 1; }
+        else { nhi = nmid - 1; }
+      }
+      hn.style.fontSize = nbest + 'px';
+    }
+    var board = document.querySelector('.p-board');
+    if (board) {
+      var subj = document.querySelector('.p-hero-num.subj');
+      var hbase = subj ? parseFloat(subj.dataset.fit || '170') : 0;
+      for (var k = 1; k >= 0.68; k = Math.round((k - 0.02) * 100) / 100) {
+        board.style.setProperty('--k', k);
+        if (subj) {
+          subj.style.fontSize = Math.max(40, Math.floor(hbase * Math.min(1, k + 0.1))) + 'px';
+          var hcap2 = (parseInt(getComputedStyle(subj).maxHeight, 10) || 190);
+          if (subj.scrollHeight > hcap2 + 1) subj.style.fontSize = Math.floor(parseFloat(subj.style.fontSize) * hcap2 / subj.scrollHeight) + 'px';
+        }
+        var foot = document.querySelector('.p-foot');
+        var st = document.querySelector('.p-stats');
+        var hf = document.querySelector('.p-hero');
+        var ok = board.scrollHeight <= board.clientHeight + 1;
+        if (ok && foot && st) ok = st.getBoundingClientRect().bottom <= foot.getBoundingClientRect().top + 1;
+        if (ok && hf) ok = hf.getBoundingClientRect().top >= board.getBoundingClientRect().top - 1;
+        if (ok) break;
+      }
     }
     var u = document.querySelector('.p-band .url');
     if (u) {
       for (var fs = 31; fs >= 18; fs--) {
         u.style.fontSize = fs + 'px';
         if (u.scrollWidth <= u.clientWidth + 1) break;
+      }
+    }
+    var tg = document.querySelector('.p-tag');
+    if (tg) {
+      for (var tfs = 17; tfs >= 11; tfs--) {
+        tg.style.fontSize = tfs + 'px';
+        if (tg.scrollWidth <= tg.clientWidth + 1) break;
       }
     }
   }
@@ -324,7 +364,12 @@ def poster_markup(e: dict, lang: str = "en", qr_src: str = "qrcode.png",
                   mascot_src: str = "mascot.png") -> str:
     d = localized(e, lang)
     data_label = esc(d.get("data_label", "reclaim.city · mtc.reclaimchennai.city (CC BY 4.0)"))
-    s = {**POSTER_STRINGS[lang], "band": POSTER_STRINGS[lang]["band"].format(data_label=data_label)}
+    meta = SERIES_META.get(e.get("series", ""), {})
+    tagline = meta.get("tag_ta" if lang == "ta" else "tag_en")
+    base_str = dict(POSTER_STRINGS[lang])
+    if tagline:
+        base_str["measured"] = tagline
+    s = {**base_str, "band": base_str["band"].format(data_label=data_label)}
     taf = " ta-f" if lang == "ta" else ""
     hero = d["hero"]
     unit = f'<span class="u"> {esc(hero["unit"])}</span>' if hero.get("unit") else ""
@@ -793,6 +838,14 @@ SERIES_META = {
                          blurb="All 35 depots ranked: scheduled buses vs fleet held.",
                          ta_title="பணிமனைத் தரவரிசை",
                          ta_blurb="35 பணிமனைகளின் தரவரிசை: பேருந்து இருப்பு vs அட்டவணையில் ஓடுவது."),
+    "daily-brief": dict(agency="CHENNAI TRANSIT", title="DAILY TRANSIT BRIEF", cadence="09:00 DAILY",
+                        blurb="The last 24 hours of Chennai / Tamil Nadu transit news — one sourced round-up, summarised on a poster.",
+                        ta_title="தினசரி போக்குவரத்துச் சுருக்கம்",
+                        ta_blurb="சென்னை / தமிழ்நாடு போக்குவரத்துச் செய்திகள் — கடந்த 24 மணி நேரத்தின் மூல-இணைப்புச் சுருக்கம், ஒரு சுவரொட்டியில்.",
+                        credit="Every item sourced: publication + date + link.",
+                        ta_credit="ஒவ்வொரு செய்தியும் மூலத்துடன்: பத்திரிகை + தேதி + இணைப்பு.",
+                        tag_en='DATA: <b>SOURCED NEWS, NOT CLAIMS</b> — SOURCE + DATE + LINK PER ITEM',
+                        tag_ta='தரவு: <b>மூலச் செய்தி, கூற்றுகளல்ல</b> — ஒவ்வொன்றும்: மூலம் + தேதி + இணைப்பு'),
 }
 
 
@@ -864,7 +917,7 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
     body = f"""<div class="kicker" style="margin-top:26px">UNGALSOTHTHU · RECLAIM CITY SERIES</div>
 <h1 class="head">Chennai transit, measured — the series</h1>
 <div class="hub-mascot"><img src="mascot.png" alt="UngalSoththu bus mascot"></div>
-<p class="lede">Every series runs on Reclaim City's open bus/GPS data (reclaim.city, CC BY 4.0). Each edition is a poster, a page, and a receipt with the field behind every number.</p>
+<p class="lede">Bus and rail series are measured on Reclaim City's open GPS data (reclaim.city, CC BY 4.0); the Daily Transit Brief is the day's sourced news round-up. Each edition is a poster, a page, and a receipt with the source behind every number.</p>
 <div class="hub-list">{''.join(cards)}</div>"""
     (series_root / "index.html").write_text(
         _hub_template("Reclaim City series — archive", body,
@@ -874,7 +927,7 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
     ta_body = f"""<div class="kicker" style="margin-top:26px">உங்கள் சொத்து · RECLAIM CITY தொடர்கள்</div>
 <h1 class="head">சென்னை போக்குவரத்து, அளந்து காட்டப்பட்டது — தொடர்கள்</h1>
 <div class="hub-mascot"><img src="../mascot.png" alt="UngalSoththu bus mascot"></div>
-<p class="lede">ஒவ்வொரு தொடரும் Reclaim City-யின் திறந்த பேருந்து/GPS தரவில் ஓடுகிறது (reclaim.city, CC BY 4.0). ஒவ்வொரு பதிப்பும் ஒரு சுவரொட்டி, ஒரு பக்கம், ஒவ்வொரு எண்ணுக்கும் பின்னணிக் களத்துடன் ஒரு ரசீது.</p>
+<p class="lede">பேருந்து, ரயில் தொடர்கள் Reclaim City-யின் திறந்த GPS தரவில் அளக்கப்படுகின்றன (reclaim.city, CC BY 4.0); தினசரி போக்குவரத்துச் சுருக்கம் அன்றைய மூல-இணைப்புச் செய்திச் சுருக்கம். ஒவ்வொரு பதிப்பும் ஒரு சுவரொட்டி, ஒரு பக்கம், ஒவ்வொரு எண்ணுக்கும் மூலத்துடன் ஒரு ரசீது.</p>
 <div class="hub-list">{''.join(ta_cards)}</div>"""
     ta_root = series_root / "ta"
     ta_root.mkdir(parents=True, exist_ok=True)
@@ -904,7 +957,7 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
 <p class="lede">{esc(meta.get("blurb", ""))}</p>
 <h2 class="sec">Editions — newest first</h2>
 <ul class="editions">{''.join(rows)}</ul>
-<p class="method">Every edition is built from <a href="{esc(latest["data_url"])}">{esc(latest.get("data_label", "reclaim.city"))}</a>. Credit: reclaim.city (CC BY 4.0).</p>"""
+<p class="method">Every edition is built from <a href="{esc(latest["data_url"])}">{esc(latest.get("data_label", "reclaim.city"))}</a>. {esc(meta.get("credit", "Credit: reclaim.city (CC BY 4.0)."))}</p>"""
         d = series_root / slug
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(
@@ -916,7 +969,7 @@ def build_indexes(editions_dir: Path, series_root: Path) -> None:
 <p class="lede">{esc(meta.get("ta_blurb", ""))}</p>
 <h2 class="sec">பதிப்புகள் — புதியது முதலில்</h2>
 <ul class="editions">{''.join(ta_rows)}</ul>
-<p class="method">ஒவ்வொரு பதிப்பும் <a href="{esc(latest["data_url"])}">{esc(latest.get("data_label", "reclaim.city"))}</a> தரவிலிருந்து உருவாக்கப்படுகிறது. மூலம்: reclaim.city (CC BY 4.0).</p>"""
+<p class="method">ஒவ்வொரு பதிப்பும் <a href="{esc(latest["data_url"])}">{esc(latest.get("data_label", "reclaim.city"))}</a> தரவிலிருந்து உருவாக்கப்படுகிறது. {esc(meta.get("ta_credit", "மூலம்: reclaim.city (CC BY 4.0)."))}</p>"""
         ta_d = d / "ta"
         ta_d.mkdir(parents=True, exist_ok=True)
         (ta_d / "index.html").write_text(

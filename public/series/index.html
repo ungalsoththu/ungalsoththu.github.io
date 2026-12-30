@@ -37,22 +37,34 @@ html,body{background:#e9eef5}
   text-shadow:5px 6px 0 var(--skypale)}
 .p-date{font-family:'Share Tech Mono',monospace;font-size:27px;letter-spacing:2px;
   color:var(--orange);margin-top:12px}
-.p-board{flex:1;display:flex;flex-direction:column;justify-content:space-around;
+.p-board{--k:1;flex:1;display:flex;flex-direction:column;justify-content:space-around;
   min-height:0;padding:8px 0 2px}
-.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:250px;line-height:.82;
-  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale)}
-.p-hero-num .u{font-size:96px;color:var(--ink);margin-left:10px;letter-spacing:0}
-.p-hero-label{font-weight:500;font-size:34px;letter-spacing:1.5px;color:var(--ink);
-  margin-top:22px}
-.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
-  border-top:2px dashed #b9cfe4;padding-top:18px}
-.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:70px;line-height:1;
+.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(250px*var(--k,1));line-height:.82;
+  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale);white-space:nowrap}
+.p-hero-num .u{font-size:calc(96px*var(--k,1));color:var(--ink);margin-left:10px;letter-spacing:0}
+.p-hero-label{font-weight:500;font-size:calc(34px*var(--k,1));letter-spacing:1.5px;color:var(--ink);
+  margin-top:calc(22px*var(--k,1))}
+/* v2 — subject hero: a route / depot / stop name, auto-fit by JS */
+.p-hero-num.subj{display:block;max-height:190px;overflow:hidden;white-space:nowrap;
+  font-size:170px;line-height:.92}
+.p-hero.subj .p-hero-label{font-weight:600;font-size:calc(40px*var(--k,1));margin-top:calc(16px*var(--k,1));line-height:1.2;
+  letter-spacing:.5px}
+.p-hero.subj .p-hero-label.ta-f{letter-spacing:0;font-weight:700;font-size:calc(34px*var(--k,1));line-height:1.4}
+/* v2 — public-facing facts straight from the lede */
+.p-facts{display:flex;flex-direction:column;gap:calc(8px*var(--k,1));margin-top:calc(16px*var(--k,1));padding-left:18px;
+  border-left:6px solid var(--orange)}
+.p-facts p{font-weight:500;font-size:calc(28px*var(--k,1));line-height:1.25;color:var(--ink);letter-spacing:.2px}
+.p-facts p.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:calc(26px*var(--k,1));
+  line-height:1.4;letter-spacing:0;font-weight:600}
+.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(22px*var(--k,1));
+  border-top:2px dashed #b9cfe4;padding-top:calc(18px*var(--k,1))}
+.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(70px*var(--k,1));line-height:1;
   color:var(--royal);letter-spacing:1px}
-.p-stat .v .u{font-size:32px;font-family:'Oswald';font-weight:600;color:var(--steel);
+.p-stat .v .u{font-size:calc(32px*var(--k,1));font-family:'Oswald';font-weight:600;color:var(--steel);
   margin-left:6px;letter-spacing:1px}
-.p-stat .l{font-weight:500;font-size:23px;line-height:1.18;color:var(--ink);margin-top:6px}
-.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:17px;color:var(--orange);
-  margin-top:4px;letter-spacing:.5px}
+.p-stat .l{font-weight:500;font-size:calc(23px*var(--k,1));line-height:1.18;color:var(--ink);margin-top:calc(6px*var(--k,1))}
+.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:calc(19px*var(--k,1));color:#a1520f;
+  margin-top:calc(5px*var(--k,1));letter-spacing:.3px;line-height:1.2}
 .p-foot{display:flex;align-items:center;gap:24px;margin-top:14px}
 .p-qr{border:4px solid var(--royal);border-radius:14px;padding:10px;line-height:0;
   flex:0 0 auto;background:#fff}
@@ -90,7 +102,7 @@ html.still .p-anim{animation:none !important}
 .p-ed.ta-f{letter-spacing:0}
 .p-date.ta-f{letter-spacing:0}
 .p-hero-label.ta-f{letter-spacing:0;font-weight:600;line-height:1.35}
-.p-stat .l.ta-f{letter-spacing:0;line-height:1.32}
+.p-stat .l.ta-f{letter-spacing:0;line-height:1.32;font-size:calc(23px*var(--k,1));margin-top:calc(6px*var(--k,1))}
 .p-k.ta-f{letter-spacing:0;font-weight:600;font-size:21px;line-height:1.3}
 .p-tag.ta-f{letter-spacing:0}
 .p-band .src.ta-f{letter-spacing:0}
@@ -125,6 +137,8 @@ h1.head{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:4
   line-height:1.05;color:var(--royal);margin:10px 0 14px;letter-spacing:.5px;
   text-shadow:3px 4px 0 var(--skypale)}
 .lede{font-size:22px;font-weight:500;color:var(--ink);margin:0 0 8px}
+.lede-fact{font-size:19px;font-weight:600;color:var(--ink);margin:0 0 8px;
+  border-left:4px solid var(--orange);padding-left:12px}
 h2.sec{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
   text-transform:uppercase;color:var(--orange);margin:36px 0 10px;
   border-top:1px solid var(--line);padding-top:16px}
@@ -188,12 +202,37 @@ footer.site .ta-line{color:var(--sky);font-weight:700;margin-top:6px}
 <div class="kicker" style="margin-top:26px">UNGALSOTHTHU · RECLAIM CITY SERIES</div>
 <h1 class="head">Chennai transit, measured — the series</h1>
 <div class="hub-mascot"><img src="mascot.png" alt="UngalSoththu bus mascot"></div>
-<p class="lede">Every series runs on Reclaim City's open bus/GPS data (reclaim.city, CC BY 4.0). Each edition is a poster, a page, and a receipt with the field behind every number.</p>
-<div class="hub-list"><a class="hub-card" href="https://ungalsoththu.github.io/series/fleet-card/">
+<p class="lede">Bus and rail series are measured on Reclaim City's open GPS data (reclaim.city, CC BY 4.0); the Daily Transit Brief is the day's sourced news round-up. Each edition is a poster, a page, and a receipt with the source behind every number.</p>
+<div class="hub-list"><a class="hub-card" href="https://ungalsoththu.github.io/series/daily-brief/">
+  <span class="tag">[CHENNAI TRANSIT] · 09:00 DAILY</span>
+  <h3>DAILY TRANSIT BRIEF</h3>
+  <p>The last 24 hours of Chennai / Tamil Nadu transit news — one sourced round-up, summarised on a poster.</p>
+  <div class="meta">LATEST WED 30 DEC 2026 · 1 EDITION</div>
+</a><a class="hub-card" href="https://ungalsoththu.github.io/series/fleet-card/">
   <span class="tag">[MTC] · 07:45 DAILY</span>
   <h3>FLEET CARD</h3>
   <p>Buses on the road vs buses claimed — GPS-measured every morning.</p>
-  <div class="meta">LATEST MON 29 DEC 2026 · 1 EDITION</div>
+  <div class="meta">LATEST WED 30 DEC 2026 · 2 EDITIONS</div>
+</a><a class="hub-card" href="https://ungalsoththu.github.io/series/ghost-fleet/">
+  <span class="tag">[MTC] · 20:30 DAILY</span>
+  <h3>GHOST FLEET</h3>
+  <p>Idle buses at termini — posts when they spike.</p>
+  <div class="meta">LATEST TUE 29 DEC 2026 · 1 EDITION</div>
+</a><a class="hub-card" href="https://ungalsoththu.github.io/series/rail-reach/">
+  <span class="tag">[CMRL · SR] · WED 08:30</span>
+  <h3>RAIL REACH</h3>
+  <p>How much of Chennai reaches a metro / MRTS / suburban departure in 15 min.</p>
+  <div class="meta">LATEST WED 30 DEC 2026 · 1 EDITION</div>
+</a><a class="hub-card" href="https://ungalsoththu.github.io/series/route-watch/">
+  <span class="tag">[MTC] · 19:00 DAILY</span>
+  <h3>ROUTE WATCH</h3>
+  <p>Route changes MTC didn&#x27;t announce, caught from GPS.</p>
+  <div class="meta">LATEST TUE 29 DEC 2026 · 1 EDITION</div>
+</a><a class="hub-card" href="https://ungalsoththu.github.io/series/tender-watch/">
+  <span class="tag">[CUMTA · MTC · CMRL · CMDA] · 18:45 DAILY</span>
+  <h3>TENDER WATCH</h3>
+  <p>New tenders from the four Chennai transport agencies.</p>
+  <div class="meta">LATEST TUE 29 DEC 2026 · 1 EDITION</div>
 </a></div>
 <footer class="site">
   <div>Part of the <a href="https://ungalsoththu.github.io/">UngalSoththu desk</a> · Monitoring, not endorsement. Every number sourced. No rider personal data.</div><div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>
