@@ -1,0 +1,89 @@
+{
+  "series": "ghost-fleet",
+  "agency": "MTC",
+  "title": "GHOST FLEET",
+  "edition_no": 2,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "20:30 IST",
+  "cadence": "20:30 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "value": "646",
+    "label": "buses with no trip right now",
+    "field": "db/data.json → ghost.now"
+  },
+  "facts": [
+    "336 of them are parked at termini; Poonamallee Terminus holds 16, M.G.R. Koyambedu 15.",
+    "A bus counts as a ghost when it has no trip for 15 min within 300 m of a terminus."
+  ],
+  "stats": [
+    {
+      "value": "336",
+      "label": "ghost buses parked at termini",
+      "sub": "of 646 with no trip right now",
+      "field": "db/data.json → ghost.now_at_terminus"
+    },
+    {
+      "value": "16",
+      "label": "idle buses at Poonamallee Terminus",
+      "sub": "top idle spot; M.G.R. Koyambedu 15",
+      "field": "db/data.json → ghost.now_places[0]"
+    },
+    {
+      "value": "90",
+      "label": "hours logged by K5551 (acev)",
+      "sub": "most ghost-hours; 76 separate fixes",
+      "field": "db/data.json → ghost.most_hours[0]"
+    }
+  ],
+  "lede": "At 20:30 IST on 30 Dec 2026, 646 MTC buses are showing up on the GPS map with no trip in MTC's system, including 336 parked at termini (ghost.now, ghost.now_at_terminus). Poonamallee Terminus has 16 idle buses and M.G.R. Koyambedu 15. Bus K5551 tops the ghost-hours list with 90 hours recorded across 76 separate fixes. These are GPS-measured positions, not MTC claims.",
+  "context": [
+    "Ghost rule: a bus reporting GPS with no trip for 15 minutes within 300 m of a terminus (ghost.rule: now_min 15, terminus_m 300).",
+    "A ghost bus is on the live GPS map but has no active trip in MTC's system at that moment; it is not a count of buses off the road or scrapped.",
+    "Terminus-parked is a subset of the 646, not an additional set of buses.",
+    "ghost.most_hours is a trailing-window tally of hours and fix events, not a count of buses idle at 20:30.",
+    "Compared with the single prior tracked day (29 Dec: 681 ghosts, 384 at termini); the 1.2× threshold uses a 3-day baseline once available."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/data.json (generated 2026-12-30T19:59+05:30) → ghost.now, ghost.now_at_terminus, ghost.now_places, ghost.most_hours. GPS-measured, not MTC claims. Data CC BY 4.0 (reclaim.city).",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "ஆவி கூட்டம்",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "தினம் 20:30",
+    "series_name": "MTC கணக்கத் தொடர்",
+    "hero": {
+      "label": "இப்போது பயணம் இல்லாத பேருந்துகள்"
+    },
+    "facts": [
+      "336 முனையங்களில்; Poonamallee 16, Koyambedu 15."
+    ],
+    "stats": [
+      {
+        "label": "முனையங்களில் ஆவிப் பேருந்துகள்",
+        "sub": "646-இல்"
+      },
+      {
+        "label": "Poonamallee-இல் ஓய்வு",
+        "sub": "Koyambedu 15"
+      },
+      {
+        "label": "K5551 ஆவி நேரம்",
+        "sub": "90 மணி, 76 திருத்தங்கள்"
+      }
+    ],
+    "lede": "30 டிச 2026, 20:30 IST: 646 MTC பேருந்துகள் GPS-இல் உள்ளன; அமைப்பில் பயணம் இல்லை. 336 முனையங்களில்; Poonamallee 16, Koyambedu 15. K5551 90 மணி. GPS-அளக்கை; MTC கூற்று அல்ல.",
+    "context": [
+      "விதி: முனையத்தில் 300 மீ உள்ளே 15 நிமிடம் பயணம் இல்லாத பேருந்து.",
+      "ஆவி = வரைபடத்தில் உள்ளது, அமைப்பில் சுற்று இல்லை.",
+      "முனையத்தில் உள்ளவை 646-இன் பகுதி; தனி எண் அல்ல.",
+      "most_hours = கடந்த காலப் பதிவு; 20:30 நிலை அல்ல.",
+      "29 டிச: 681 ஆவி, 384 முனையத்தில்."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/db/data.json (2026-12-30T19:59+05:30). GPS-அளக்கை, MTC கூற்று அல்ல. CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138290227538018746"
+}
