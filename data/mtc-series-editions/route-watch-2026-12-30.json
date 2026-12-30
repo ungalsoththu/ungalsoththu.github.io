@@ -1,0 +1,92 @@
+{
+  "series": "route-watch",
+  "agency": "MTC",
+  "title": "ROUTE WATCH",
+  "edition_no": 2,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "19:00 IST",
+  "cadence": "19:00 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourData",
+  "hero": {
+    "kind": "subject",
+    "value": "597A",
+    "label": "now has 2 electric A/C buses — Poonamallee Terminus ↔ Thiruvallur B.T.",
+    "field": "live/notices.json → notices[id=2026-12-30:type:597A:AC(EV), kind=type]"
+  },
+  "facts": [
+    "Buses L1116 and L1118 are the electric A/C vehicles; none had run on 597A in the two weeks before.",
+    "The same buses also ran on 2B, 72, 50 and 29A in the last week."
+  ],
+  "stats": [
+    {
+      "value": "L1116, L1118",
+      "label": "electric A/C buses now on 597A",
+      "sub": "0 in the two weeks before 30 Dec",
+      "field": "notices[2026-12-30:type:597A:AC(EV)].text, more[0]"
+    },
+    {
+      "value": "~5 min",
+      "label": "scheduled frequency on 597A",
+      "sub": "first 05:05 · last 21:05",
+      "field": "db/route/597A.json → freq, first, last"
+    },
+    {
+      "value": "27.3",
+      "unit": "km/h",
+      "label": "typical measured speed on 597A",
+      "sub": "median of 21 hourly speeds; range 22.4–38.8 km/h",
+      "field": "db/route/597A.json → speed[]"
+    }
+  ],
+  "lede": "Two electric A/C buses, L1116 and L1118, are now running on route 597A between Poonamallee Terminus and Thiruvallur B.T., caught from GPS with no MTC announcement. None had run on 597A in the two weeks before. The same two buses also appeared on 2B, 72, 50 and 29A in the last week, so riders on 597A had no reliable notice of the change.",
+  "context": [
+    "Route 597A: 2 electric A/C buses now run on it; none had in the two weeks before (notice 2026-12-30:type:597A:AC(EV)).",
+    "Buses L1116 and L1118 are the vehicles recorded with the new AC(EV) type; both also ran 2B, 72, 50 and 29A in the last week.",
+    "597A runs ~every 5 min, first 05:05, last 21:05; measured median speed 27.3 km/h across 21 hourly values (22.4–38.8 km/h).",
+    "The notice runs 30 Dec 2026 → 13 Jan 2027; notices expire two weeks after detection.",
+    "GPS-detected by Reclaim City's MTC open-data map — not an MTC announcement."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/live/notices.json (updated 2026-12-30) and https://mtc.reclaimchennai.city/db/route/597A.json (generated 2026-12-30T18:03+05:30). GPS-detected by Reclaim City Foundation from MTC's live bus feed — not MTC announcements. UngalSoththu reads the public notices feed and quotes it. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/live/notices.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "வழித்தடக் கண்காணிப்பு",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "தினம் 19:00",
+    "series_name": "MTC கணக்கத் தொடர்",
+    "hero": {
+      "label": "Poonamallee Terminus ↔ Thiruvallur B.T. வழித்தடத்தில் இப்போது 2 மின்சார AC பேருந்துகள்"
+    },
+    "facts": [
+      "L1116, L1118 ஆகியவை மின்சார AC பேருந்துகள்; இதற்கு முந்தைய இரு வாரங்களில் 597A-யில் எதுவும் இருக்கவில்லை.",
+      "இதே பேருந்துகள் கடந்த வாரம் 2B, 72, 50, 29A வழித்தடங்களிலும் ஓடின."
+    ],
+    "stats": [
+      {
+        "label": "597A-யில் இப்போது உள்ள மின்சார AC பேருந்துகள்",
+        "sub": "30 டிசம்பருக்கு முந்தைய இரு வாரங்களில் 0"
+      },
+      {
+        "label": "597A-யின் திட்டமிட்ட இடைவெளி",
+        "sub": "முதல் 05:05 · கடைசி 21:05"
+      },
+      {
+        "label": "597A-யில் வழக்கமான அளந்த வேகம்",
+        "sub": "21 மணிநேர வேகங்களின் மத்தியியம்; வரம்பு 22.4–38.8 km/h"
+      }
+    ],
+    "lede": "GPS தரவில் MTC அறிவிக்காத ஒரு மாற்றம் பிடிபட்டது: 597A வழித்தடத்தில் Poonamallee Terminus முதல் Thiruvallur B.T. வரை L1116, L1118 என்ற இரு மின்சார AC பேருந்துகள் இப்போது ஓடுகின்றன. இதற்கு முந்தைய இரு வாரங்களில் 597A-யில் AC பேருந்து ஏதும் ஓடியதில்லை. இதே இரு பேருந்துகள் கடந்த வாரம் 2B, 72, 50, 29A வழித்தடங்களிலும் தெரிந்தன; பயணிகளுக்கு உறுதியான அறிவிப்பு இல்லை.",
+    "context": [
+      "597A வழித்தடம்: 2 மின்சார AC பேருந்துகள் இப்போது ஓடுகின்றன; முந்தைய இரு வாரங்களில் ஒன்றும் இல்லை (அறிவிப்பு 2026-12-30:type:597A:AC(EV)).",
+      "புதிய AC(EV) வகையாகப் பதிவான வாகனங்கள் L1116, L1118; இவை கடந்த வாரம் 2B, 72, 50, 29A-யிலும் ஓடின.",
+      "597A சுமார் 5 நிமிடத்திற்கு ஒருமுறை ஓடுகிறது; முதல் 05:05, கடைசி 21:05; 21 மணிநேர வேகங்களின் மத்தியியம் 27.3 km/h.",
+      "இந்த அறிவிப்பு 30 டிசம்பர் 2026 முதல் 13 ஜனவரி 2027 வரை செல்லும்.",
+      "Reclaim City-யின் MTC திறந்த தரவு வரைபடத்தில் GPS-இல் கண்டறியப்பட்டது — MTC அறிவிப்பு அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/live/notices.json (புதுப்பிப்பு 2026-12-30), https://mtc.reclaimchennai.city/db/route/597A.json (உருவாக்கம் 2026-12-30T18:03+05:30). Reclaim City Foundation MTC-யின் நேரலை GPS-இலிருந்து கண்டறிந்தது — MTC அறிவிப்புகள் அல்ல. UngalSoththu பொதுத் தரவை மேற்கோள் காட்டுகிறது. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138267232593412504"
+}
