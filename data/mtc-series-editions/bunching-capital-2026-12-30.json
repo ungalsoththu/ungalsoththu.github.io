@@ -1,0 +1,89 @@
+{
+  "series": "bunching-capital",
+  "agency": "MTC",
+  "title": "BUNCHING CAPITAL",
+  "edition_no": 1,
+  "date_iso": "2026-12-30",
+  "date_label": "WED 30 DEC 2026",
+  "time_label": "20:00 IST",
+  "cadence": "WED 20:00",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "kind": "subject",
+    "value": "Vandalur Zoo",
+    "label": "1009 bunched bus pairs in 8 days — the city's worst stop",
+    "field": "db/data.json → bunching.hotspots[0]"
+  },
+  "facts": [
+    "104C, 104CC, 104CX, 104K, 118, 170TXCT are the routes that bunch there.",
+    "Tambaram West Bus Stand 869, High Court 742 follow it."
+  ],
+  "stats": [
+    {
+      "value": "869",
+      "label": "bunched pairs at the #2 stop",
+      "sub": "Tambaram West Bus Stand",
+      "field": "bunching.hotspots[1]"
+    },
+    {
+      "value": "742",
+      "label": "bunched pairs at the #3 stop",
+      "sub": "High Court",
+      "field": "bunching.hotspots[2]"
+    },
+    {
+      "value": "6.4%",
+      "label": "of tracked bus pairs arrived bunched",
+      "sub": "95,311 of 1,477,792, 8 days",
+      "field": "bunching.total_bunched / total_pairs"
+    }
+  ],
+  "lede": "Vandalur Zoo is where MTC buses catch each other most: 1009 bunched pairs in 8 days (2026-12-23–2026-12-30) across 6 routes (104C, 104CC, 104CX, 104K, 118, 170TXCT). Tambaram West Bus Stand follows with 869 bunched pairs and High Court with 742. City-wide, 95,311 of 1,477,792 tracked bus pairs (6.4%) arrived bunched.",
+  "context": [
+    "A bunched pair = two buses on the same route arriving within 250 m at a stop (bunching.rule: bunch_m 250, near_m 500, terminus_m 400, min_headway 6); near-terminus layovers and short headways are excluded.",
+    "Hotspots are ranked by bunched pairs over the rollup's trailing window 2026-12-23–2026-12-30 (8 days).",
+    "This measures where buses clump, not why they clump — no cause is inferred from the rollup.",
+    "GPS-measured from MTC's live bus feed by Reclaim City Foundation, not MTC claims."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/data.json → bunching (rollup generated 2026-12-30T19:59+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu quotes the public rollup. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "குவியும் பேருந்துகள்",
+    "date_label": "புதன் 30 டிசம்பர் 2026",
+    "cadence": "புதன் 20:00",
+    "series_name": "MTC கணக்கத் தொடர்",
+    "hero": {
+      "label": "8 நாட்களில் 1009 குவிந்த பேருந்து ஜோடிகள் — நகரத்தின் மோசமான நிறுத்தம்"
+    },
+    "facts": [
+      "104C, 104CC, 104CX, 104K, 118, 170TXCT வழித்தடங்கள் இங்கு குவிகின்றன.",
+      "அடுத்தவை: Tambaram West Bus Stand 869, High Court 742."
+    ],
+    "stats": [
+      {
+        "label": "2-ஆம் இடத்தில் குவிந்த ஜோடிகள்",
+        "sub": "Tambaram West Bus Stand"
+      },
+      {
+        "label": "3-ஆம் இடத்தில் குவிந்த ஜோடிகள்",
+        "sub": "High Court"
+      },
+      {
+        "label": "குவிந்ததாக வந்த பேருந்து ஜோடிகள்",
+        "sub": "95,311 / 1,477,792, 8 நாட்கள்"
+      }
+    ],
+    "lede": "MTC பேருந்துகள் அடிக்கடி ஒன்றை ஒன்று பிடிக்கும் இடம் Vandalur Zoo: 2026-12-23–2026-12-30 வரையிலான 8 நாட்களில் 1009 குவிந்த ஜோடிகள், 6 வழித்தடங்களில் (104C, 104CC, 104CX, 104K, 118, 170TXCT). அடுத்து Tambaram West Bus Stand 869 ஜோடிகளுடனும், High Court 742 ஜோடிகளுடனும் உள்ளன. நகரம் முழுவதும் 1,477,792 கண்காணிக்கப்பட்ட ஜோடிகளில் 95,311 (6.4%) குவிந்து வந்துள்ளன.",
+    "context": [
+      "குவிந்த ஜோடி என்பது ஒரே வழித்தடத்தில் ஒரு நிறுத்தத்தில் 250 மீட்டருக்குள் வந்த இரு பேருந்துகள் (bunching.rule: bunch_m 250, near_m 500, terminus_m 400, min_headway 6); முனையத்தருகே நிற்பதும் குறைந்த இடைவெளியும் நீக்கப்பட்டுள்ளன.",
+      "நிறுத்தங்கள் 2026-12-23–2026-12-30 (8 நாட்கள்) பின்னோக்கிய சாளரத்தில் குவிந்த ஜோடிகளின் எண்ணிக்கையால் வரிசைப்படுத்தப்பட்டுள்ளன.",
+      "இது பேருந்துகள் எங்கு குவிகின்றன என்று மட்டுமே காட்டுகிறது; ஏன் குவிகின்றன என்பதை இந்தத் தரவு கூறுவதில்லை.",
+      "Reclaim City Foundation MTC-யின் நேரலை GPS தரவில் அளந்தது — MTC கூற்று அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/db/data.json → bunching (உருவாக்கம் 2026-12-30T19:59+05:30). Reclaim City Foundation MTC-யின் நேரலை GPS-இலிருந்து அளந்தது; UngalSoththu பொதுத் தரவை மேற்கோள் காட்டுகிறது. இவை GPS-இல் அளந்த எண்ணிக்கை, MTC கூற்று அல்ல. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138282429605466449"
+}
