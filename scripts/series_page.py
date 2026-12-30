@@ -90,6 +90,18 @@ html,body{background:#e9eef5}
 .p-hero-num .u{font-size:96px;color:var(--ink);margin-left:10px;letter-spacing:0}
 .p-hero-label{font-weight:500;font-size:34px;letter-spacing:1.5px;color:var(--ink);
   margin-top:22px}
+/* v2 — subject hero: a route / depot / stop name, auto-fit by JS */
+.p-hero-num.subj{display:block;max-height:190px;overflow:hidden;white-space:nowrap;
+  font-size:170px;line-height:.92}
+.p-hero.subj .p-hero-label{font-weight:600;font-size:40px;margin-top:16px;line-height:1.2;
+  letter-spacing:.5px}
+.p-hero.subj .p-hero-label.ta-f{letter-spacing:0;font-weight:700;font-size:34px;line-height:1.4}
+/* v2 — public-facing facts straight from the lede */
+.p-facts{display:flex;flex-direction:column;gap:8px;margin-top:16px;padding-left:18px;
+  border-left:6px solid var(--orange)}
+.p-facts p{font-weight:500;font-size:28px;line-height:1.25;color:var(--ink);letter-spacing:.2px}
+.p-facts p.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:26px;
+  line-height:1.4;letter-spacing:0;font-weight:600}
 .p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
   border-top:2px dashed #b9cfe4;padding-top:18px}
 .p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:70px;line-height:1;
@@ -97,8 +109,8 @@ html,body{background:#e9eef5}
 .p-stat .v .u{font-size:32px;font-family:'Oswald';font-weight:600;color:var(--steel);
   margin-left:6px;letter-spacing:1px}
 .p-stat .l{font-weight:500;font-size:23px;line-height:1.18;color:var(--ink);margin-top:6px}
-.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:17px;color:var(--orange);
-  margin-top:4px;letter-spacing:.5px}
+.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:19px;color:#a1520f;
+  margin-top:5px;letter-spacing:.3px;line-height:1.2}
 .p-foot{display:flex;align-items:center;gap:24px;margin-top:14px}
 .p-qr{border:4px solid var(--royal);border-radius:14px;padding:10px;line-height:0;
   flex:0 0 auto;background:#fff}
@@ -172,6 +184,8 @@ h1.head{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:4
   line-height:1.05;color:var(--royal);margin:10px 0 14px;letter-spacing:.5px;
   text-shadow:3px 4px 0 var(--skypale)}
 .lede{font-size:22px;font-weight:500;color:var(--ink);margin:0 0 8px}
+.lede-fact{font-size:19px;font-weight:600;color:var(--ink);margin:0 0 8px;
+  border-left:4px solid var(--orange);padding-left:12px}
 h2.sec{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
   text-transform:uppercase;color:var(--orange);margin:36px 0 10px;
   border-top:1px solid var(--line);padding-top:16px}
@@ -247,6 +261,19 @@ FIT_JS = """
       }
       t.style.fontSize = best + 'px';
     }
+    var hp = document.querySelector('.p-hero-num.subj');
+    if (hp) {
+      var hcap = parseInt(getComputedStyle(hp).maxHeight, 10) || 190;
+      var hlo = 48, hhi = 230, hbest = hlo;
+      while (hlo <= hhi) {
+        var hmid = (hlo + hhi) >> 1;
+        hp.style.fontSize = hmid + 'px';
+        if (hp.scrollWidth <= hp.clientWidth + 1 && hp.scrollHeight <= hcap + 1) {
+          hbest = hmid; hlo = hmid + 1;
+        } else { hhi = hmid - 1; }
+      }
+      hp.style.fontSize = hbest + 'px';
+    }
     var u = document.querySelector('.p-band .url');
     if (u) {
       for (var fs = 31; fs >= 18; fs--) {
@@ -301,6 +328,13 @@ def poster_markup(e: dict, lang: str = "en", qr_src: str = "qrcode.png",
     taf = " ta-f" if lang == "ta" else ""
     hero = d["hero"]
     unit = f'<span class="u"> {esc(hero["unit"])}</span>' if hero.get("unit") else ""
+    subj = hero.get("kind") == "subject"
+    hero_cls = "p-hero p-anim p-d4 subj" if subj else "p-hero p-anim p-d4"
+    num_cls = "p-hero-num subj" if subj else "p-hero-num"
+    facts = []
+    for fx in (d.get("facts") or []):
+        facts.append(f'<p class="{taf.strip()}">{esc(fx)}</p>')
+    facts_html = f'<div class="p-facts">{"" .join(facts)}</div>' if facts else ""
     stats = []
     for st in d["stats"]:
         su = f'<span class="u"> {esc(st["unit"])}</span>' if st.get("unit") else ""
@@ -331,9 +365,10 @@ def poster_markup(e: dict, lang: str = "en", qr_src: str = "qrcode.png",
     <div class="p-mascot p-anim p-d3"><div class="plate"><img src="{esc(mascot_src)}" alt="UngalSoththu bus mascot"></div></div>
   </div>
   <div class="p-board">
-    <div class="p-hero p-anim p-d4">
-      <div class="p-hero-num">{esc(hero["value"])}{unit}</div>
+    <div class="{hero_cls}">
+      <div class="{num_cls}">{esc(hero["value"])}{unit}</div>
       <div class="p-hero-label{taf}">{esc(hero["label"])}</div>
+      {facts_html}
     </div>
     <div class="p-stats p-anim p-d5">
       {''.join(stats)}
@@ -481,6 +516,7 @@ def build_edition(e: dict, outdir: Path) -> None:
 <article class="receipt">
   <div class="kicker">[{esc(e["agency"])}] · {esc(e["title"])} · {esc(e["date_label"])} · {esc(e["time_label"])}</div>
   <h1 class="head">{esc(title_full)}</h1>
+  {''.join(f'<p class="lede-fact">{esc(x)}</p>' for x in (e.get("facts") or []))}
   <p class="lede">{esc(e["lede"])}</p>
 
   <h2 class="sec">The receipt — where every number comes from</h2>
@@ -626,6 +662,7 @@ def ta_edition_page(e: dict, dta: dict) -> str:
 <article class="receipt">
   <div class="kicker">[{esc(e["agency"])}] · {esc(dta.get("title", e["title"]))} · {esc(dta.get("date_label", e["date_label"]))} · {esc(e["time_label"])}</div>
   <h1 class="head">{esc(ta_title_full)}</h1>
+  {''.join(f'<p class="lede-fact">{esc(x)}</p>' for x in (dta.get("facts") or []))}
   <p class="lede">{esc(ta_lede)}</p>
 
   <h2 class="sec">ரசீது — ஒவ்வொரு எண்ணும் எங்கிருந்து வருகிறது</h2>
@@ -688,7 +725,7 @@ def render_poster(outdir: Path) -> None:
 # ---------------------------------------------------------------------- indexes
 
 SERIES_META = {
-    "fleet-card": dict(agency="MTC", title="FLEET CARD", cadence="07:45 DAILY",
+    "fleet-card": dict(agency="MTC", title="FLEET CARD", cadence="08:15 DAILY",
                        blurb="Buses on the road vs buses claimed — GPS-measured every morning.",
                        ta_title="பேருந்து கணக்குச் சீட்டு",
                        ta_blurb="சாலையில் ஓடும் பேருந்துகள் vs கூறப்படும் பேருந்துகள் — தினமும் காலை GPS அளவீடு."),
@@ -696,7 +733,7 @@ SERIES_META = {
                         blurb="Route changes MTC didn't announce, caught from GPS.",
                         ta_title="வழித்தடக் கண்காணிப்பு",
                         ta_blurb="MTC அறிவிக்காத வழித்தட மாற்றங்கள் — GPS-இல் பிடிபட்டவை."),
-    "slowest-corridor": dict(agency="MTC", title="SLOWEST CORRIDOR", cadence="MON 09:30",
+    "slowest-corridor": dict(agency="MTC", title="SLOWEST CORRIDOR", cadence="MON 09:15",
                              blurb="Worst stretch and bunching of the week.",
                              ta_title="மிக மெதுவான பாதை",
                              ta_blurb="இந்த வாரத்தின் மோசமான பிரிவும், பேருந்துகள் ஒன்றுசேரும் நிலையும்."),
@@ -724,10 +761,38 @@ SERIES_META = {
                          blurb="New tenders from the four Chennai transport agencies.",
                          ta_title="ஒப்பந்தக் கண்காணிப்பு",
                          ta_blurb="சென்னையின் நான்கு போக்குவரத்து நிறுவனங்களின் புதிய ஒப்பந்தங்கள்."),
-    "service-changes": dict(agency="MTC", title="SERVICE CHANGES", cadence="16:00 DAILY",
+    "service-changes": dict(agency="MTC", title="SERVICE CHANGES", cadence="12:45 DAILY",
                             blurb="MTC's service-change board: new routes, stop changes, depot swaps, routes gone dark.",
                             ta_title="சேவை மாற்றங்கள்",
                             ta_blurb="புதிய வழித்தடங்கள், நிறுத்த மாற்றங்கள், கேஜ் மாற்றங்கள் — MTC-யின் தினசரி சேவை மாற்றப் பலகை."),
+    "route-roll-call": dict(agency="MTC", title="ROUTE ROLL CALL", cadence="09:15 DAILY",
+                            blurb="One MTC route a day — span, frequency, measured reliability.",
+                            ta_title="இன்றைய வழித்தடம்",
+                            ta_blurb="தினமும் ஒரு MTC வழித்தடம் — நேரம், இடைவெளி, அளந்த நம்பகத்தன்மை."),
+    "depot-ledger": dict(agency="MTC", title="DEPOT LEDGER", cadence="12:45 DAILY",
+                         blurb="One MTC depot a day, from MTC's own fleet register.",
+                         ta_title="பணிமனைக் கணக்கு",
+                         ta_blurb="தினமும் ஒரு MTC பணிமனை — MTC-யின் சொந்த பேருந்து பதிவேட்டிலிருந்து."),
+    "timetable-truth": dict(agency="MTC", title="TIMETABLE TRUTH", cadence="MON 20:00",
+                            blurb="How many MTC buses actually ran on time — GPS vs the timetable.",
+                            ta_title="அட்டவணை உண்மை",
+                            ta_blurb="எத்தனை MTC பேருந்துகள் சரியான நேரத்தில் ஓடின — GPS vs அட்டவணை."),
+    "one-way-street": dict(agency="MTC", title="ONE-WAY STREET", cadence="SUN 19:30",
+                           blurb="The week's lopsided route — buses one way while the timetable promised both.",
+                           ta_title="ஒருவழிப் பாதை",
+                           ta_blurb="வாரத்தின் ஒருதிசை வழித்தடம் — அட்டவணை இருபுறமும் கூறியும் பேருந்துகள் ஒரே பக்கம்."),
+    "bunching-capital": dict(agency="MTC", title="BUNCHING CAPITAL", cadence="WED 20:00",
+                             blurb="Where MTC buses catch each other — bunched pairs by stop.",
+                             ta_title="குவியும் பேருந்துகள்",
+                             ta_blurb="MTC பேருந்துகள் ஒன்றை ஒன்று முந்தும் இடங்கள் — நிறுத்தங்கள் வாரியாக ஜோடிக் குவியல்."),
+    "mtc-register": dict(agency="MTC", title="MTC REGISTER", cadence="THU 12:45",
+                         blurb="One number from MTC's own service register.",
+                         ta_title="MTC பதிவேடு",
+                         ta_blurb="MTC-யின் சொந்த சேவைப் பதிவேட்டிலிருந்து ஒரு எண்."),
+    "depot-league": dict(agency="MTC", title="DEPOT LEAGUE", cadence="1st, MONTHLY 12:45",
+                         blurb="All 35 depots ranked: scheduled buses vs fleet held.",
+                         ta_title="பணிமனைத் தரவரிசை",
+                         ta_blurb="35 பணிமனைகளின் தரவரிசை: பேருந்து இருப்பு vs அட்டவணையில் ஓடுவது."),
 }
 
 
