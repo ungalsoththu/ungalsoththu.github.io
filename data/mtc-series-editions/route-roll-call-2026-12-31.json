@@ -1,0 +1,91 @@
+{
+  "series": "route-roll-call",
+  "agency": "MTC",
+  "title": "ROUTE ROLL CALL",
+  "edition_no": 1,
+  "date_iso": "2026-12-31",
+  "date_label": "THU 31 DEC 2026",
+  "time_label": "09:15 IST",
+  "cadence": "09:15 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "kind": "subject",
+    "value": "29A",
+    "label": "runs every ~7 min — Anna Square B.T. ↔ Perambur B.T.",
+    "field": "db/route/29A.json → freq, ends"
+  },
+  "facts": [
+    "First bus 05:22, last 21:55. 931 GPS-followed trips: 43.5% ran 20+ min late.",
+    "Motcham Aysha Hospital Or Motcham Theatre: 1 day with no stop record in 14 days."
+  ],
+  "stats": [
+    {
+      "value": "931",
+      "label": "timetable trips followed by GPS, 8 days",
+      "sub": "median +10 min off · 127 ran against the timetable",
+      "field": "directions.routes[29A].trips"
+    },
+    {
+      "value": "43.5%",
+      "label": "ran 20+ min late",
+      "sub": "11.1% ran 20+ min early · 55 10-min slots",
+      "field": "directions.routes[29A].late / .early"
+    },
+    {
+      "value": "1",
+      "label": "days with no stop record at Motcham Aysha Hospital Or Motcham Theatre",
+      "sub": "14 days to 2026-12-31 — tracker gap or a skipped stop",
+      "field": "db/route/29A.json → skipped"
+    }
+  ],
+  "lede": "Route 29A runs between Anna Square B.T. and Perambur B.T. every ~7 min, first bus 05:22, last 21:55. Over 24 12–31 12, GPS followed 931 timetable trips on 29A: 43.5% ran 20+ minutes late (median +10 min), 11.1% ran 20+ minutes early, and 127 ran against the timetable direction. Motcham Aysha Hospital Or Motcham Theatre had 1 day with no stop record in the 14-day route file.",
+  "context": [
+    "Ends: Anna Square B.T. ↔ Perambur B.T.; scheduled frequency every ~7 min; first 05:22, last 21:55 (db/route/29A.json).",
+    "Late/early = 20+ min off MTC's own timetable (directions.rule.early_min 20); 931 trips across 8 days with 55 10-min slots, 24 12–31 12.",
+    "127 trips ran against the timetable direction; median offset +10 min.",
+    "Stop records missing at Motcham Aysha Hospital Or Motcham Theatre on 1 of 14 days (skipped[]); may be a GPS/tracker gap, not a proven skipped stop.",
+    "GPS-measured by Reclaim City's MTC open-data map (CC BY 4.0) — not MTC claims."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/route/29A.json (generated 2026-12-31T09:01+05:30) and https://mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-31T08:37+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "இன்றைய வழித்தடம்",
+    "date_label": "வியாழன் 31 டிசம்பர் 2026",
+    "cadence": "தினம் 09:15",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "ஒவ்வொரு ~7 நிமிடத்திற்கும் — Anna Square B.T. ↔ Perambur B.T."
+    },
+    "facts": [
+      "முதல் பேருந்து 05:22; கடைசி 21:55. 24 12–31 12 931 GPS பயணங்களில் 43.5% 20+ நிமிடம் தாமதம்.",
+      "Motcham Aysha Hospital Or Motcham Theatre: 14 நாட்களில் 1 நாள் நிறுத்தப் பதிவு இல்லை."
+    ],
+    "stats": [
+      {
+        "label": "GPS பின்தொடர்ந்த அட்டவணைப் பயணங்கள், 8 நாட்கள்",
+        "sub": "மத்தியியம் +10 நிமிடம் · 127 அட்டவணை திசைக்கு எதிராக"
+      },
+      {
+        "label": "20+ நிமிடம் தாமதமாக ஓடியவை",
+        "sub": "11.1% 20+ நிமிடம் முன்னதாக · 55 10-நிமிட நேரவரிசை"
+      },
+      {
+        "label": "Motcham Aysha Hospital Or Motcham Theatre-இல் நிறுத்தப் பதிவு இல்லாத நாட்கள்",
+        "sub": "2026-12-31 வரை 14 நாட்களில் — ட்ராக்கர் இடைவெளியோ விட்ட நிறுத்தமோ"
+      }
+    ],
+    "lede": "29A வழித்தடம் Anna Square B.T. – Perambur B.T. இடையே every ~7 min, முதல் பேருந்து 05:22, கடைசி 21:55. 24 12–31 12 GPS 29A-வின் 931 அட்டவணைப் பயணங்களைப் பின்தொடர்ந்தது: 43.5% 20+ நிமிடம் தாமதம் (மத்தியியம் +10 நிமிடம்), 11.1% 20+ நிமிடம் முன்னதாக, 127 அட்டவணை திசைக்கு எதிராக. 14 நாள் பதிவில் Motcham Aysha Hospital Or Motcham Theatre-இல் 1 நாள் நிறுத்தப் பதிவு இல்லை.",
+    "context": [
+      "முனையங்கள்: Anna Square B.T. ↔ Perambur B.T.; இடைவெளி every ~7 min; முதல் 05:22, கடைசி 21:55 (db/route/29A.json).",
+      "தாமதம்/முன்னதாக = MTC அட்டவணையிலிருந்து 20+ நிமிடம் வேறுபாடு (early_min 20); 24 12–31 12 8 நாட்களில் 931 பயணங்கள், 55 10-நிமிட நேரவரிசை.",
+      "127 பயணங்கள் அட்டவணை திசைக்கு எதிராக ஓடின; மத்தியிய வேறுபாடு +10 நிமிடம்.",
+      "Motcham Aysha Hospital Or Motcham Theatre-இல் 14 நாட்களில் 1 நாள் நிறுத்தப் பதிவு இல்லை (skipped[]); GPS இடைவெளியாகவும் இருக்கலாம் — விட்ட நிறுத்தம் என உறுதி செய்யவில்லை.",
+      "Reclaim City-யின் MTC திறந்த தரவு வரைபடத்தில் GPS-இல் அளந்தது (CC BY 4.0) — MTC கூற்று அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/db/route/29A.json (2026-12-31T09:01+05:30 திரட்டல்) மற்றும் https://mtc.reclaimchennai.city/db/data.json (2026-12-31T08:37+05:30 திரட்டல்). Reclaim City Foundation MTC-யின் நேரலை GPS-ஐ அளக்கிறது; UngalSoththu பொதுத் திரட்டலை மேற்கோள் காட்டுகிறது. எண்கள் GPS-அளந்தவை, MTC கூற்றுகளல்ல. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138482471935135813"
+}
