@@ -1,0 +1,91 @@
+{
+ "series": "service-changes",
+ "agency": "MTC",
+ "title": "SERVICE CHANGES",
+ "edition_no": 2,
+ "date_iso": "2026-12-31",
+ "date_label": "THU 31 DEC 2026",
+ "time_label": "13:00 IST",
+ "cadence": "13:00 DAILY",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "value": "12",
+  "label": "live service changes on MTC routes",
+  "field": "live/notices.json → active count"
+ },
+ "facts": [
+  "5 new: 4 routes (29T, 162, 133, S65; 13 buses), 597A gets 7 electric A/C, 99 drops to ~13/day.",
+  "12 changes live: 7 bus-type, 2 route_new, 2 buses, 1 route gone dark."
+ ],
+ "stats": [
+  {
+   "value": "2",
+   "label": "new-route entries on the board",
+   "sub": "4 routes 29T, 162, 133, S65 plus 114AX",
+   "field": "live/notices.json → kind=route_new"
+  },
+  {
+   "value": "7",
+   "label": "bus-type changes on MTC routes",
+   "sub": "597A: 7 electric A/C buses since 28 Dec",
+   "field": "live/notices.json → kind=type"
+  },
+  {
+   "value": "1",
+   "label": "route gone dark",
+   "sub": "114A: dark since 16 Dec",
+   "field": "live/notices.json → kind=route_gone"
+  }
+ ],
+ "lede": "Five new notices appeared on MTC's service-changes board since yesterday's digest: four new routes (29T, 162, 133, S65) with 13 buses, 7 electric A/C buses on 597A, 1 electric A/C bus on 5C, more buses on 580 and fewer on 99. In all, 12 changes are live as of 31 Dec: 7 bus-type changes, 2 new-route entries, 2 bus-frequency changes and 1 route gone dark.",
+ "context": [
+  "New routes: 29T Kaviarasu Kannadasan Nagar–Thiruvanmiyur (5 electric Deluxe), 162 Kaviarasu Kannadasan Nagar–Pattabiram (5 electric Deluxe), 133 Kaviarasu Kannadasan Nagar–Island Ground (2 Ordinary), S65 Moolakadai–MKB Nagar (1 small bus).",
+  "597A: 7 electric A/C buses since 28 Dec; 5C: 1 electric A/C bus (K5542) since 24 Dec.",
+  "Bus-frequency changes: 580 up to about 5 a day on weekdays from 3; 99 down to about 13 a day from 20.",
+  "Route 114A is counted dark: no bus seen since 16 Dec. New route 114AX (Redhills Bus Terminus ↔ Egmore North R.S.) remains live until 31 Dec.",
+  "Active = notices with until ≥ 2026-12-31; all 12 notices on the board are active. These are GPS-detected changes, not MTC announcements."
+ ],
+ "method": "Source: MTC service-changes board at https://mtc.reclaimchennai.city/live/notices.json (updated 2026-12-31). GPS-detected board, not MTC announcements. UngalSoththu reads the public board and quotes it. Data CC BY 4.0 (reclaim.city).",
+ "data_url": "https://mtc.reclaimchennai.city/live/notices.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "சேவை மாற்றங்கள்",
+  "date_label": "வியாழன் 31 டிசம்பர் 2026",
+  "cadence": "தினம் 13:00",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "MTC வழித்தடங்களில் நேரலைச் சேவை மாற்றங்கள்"
+  },
+  "facts": [
+   "புதியவை 5: 4 புதிய வழித்தடங்கள் (29T, 162, 133, S65; 13 பேருந்துகள்), 597A-யில் 7 மின்சார AC, 99-ல் தினம் ~13ஆகக் குறைப்பு.",
+   "பலகையில் 12 மாற்றங்கள்: 7 பேருந்து வகை, 2 புதிய வழித்தடம், 2 அளவு மாற்றம், 1 இயங்காத வழித்தடம்."
+  ],
+  "stats": [
+   {
+    "label": "பலகையில் புதிய வழித்தடப் பதிவுகள்",
+    "sub": "29T, 162, 133, S65 மற்றும் 114AX"
+   },
+   {
+    "label": "பேருந்து வகை மாற்றங்கள்",
+    "sub": "597A: 28 Dec முதல் 7 மின்சார AC பேருந்துகள்"
+   },
+   {
+    "label": "இயங்காத வழித்தடம்",
+    "sub": "114A: 16 Dec முதல் பேருந்து தென்படவில்லை"
+   }
+  ],
+  "lede": "நேற்றைய தொகுப்புக்குப் பிறகு MTC சேவை மாற்றங்கள் பலகையில் ஐந்து புதிய அறிவிப்புகள் தோன்றின: 4 புதிய வழித்தடங்கள் (29T, 162, 133, S65; 13 பேருந்துகள்), 597A-யில் 7 மின்சார AC பேருந்துகள், 5C-யில் 1 மின்சார AC பேருந்து, 580-ல் அதிக பேருந்துகள், 99-ல் குறைவு. 31 Dec நிலவரப்படி மொத்தம் 12 மாற்றங்கள் நேரலையில் உள்ளன: 7 வகை மாற்றங்கள், 2 புதிய வழித்தடப் பதிவுகள், 2 பேருந்து எண்ணிக்கை மாற்றங்கள், 1 இயங்காத வழித்தடம்.",
+  "context": [
+   "புதிய வழித்தடங்கள்: 29T Kaviarasu Kannadasan Nagar–Thiruvanmiyur (5 மின்சார Deluxe), 162 Kaviarasu Kannadasan Nagar–Pattabiram (5 மின்சார Deluxe), 133 Kaviarasu Kannadasan Nagar–Island Ground (2 Ordinary), S65 Moolakadai–MKB Nagar (1 சிறிய பேருந்து).",
+   "597A: 28 Dec முதல் 7 மின்சார AC பேருந்துகள்; 5C: 24 Dec முதல் 1 மின்சார AC பேருந்து (K5542).",
+   "எண்ணிக்கை மாற்றங்கள்: 580 வாரநாட்களில் தினம் 3-லிருந்து ~5ஆக உயர்வு; 99 தினம் 20-லிருந்து ~13ஆகக் குறைவு.",
+   "114A இயங்காததாகக் கணக்கிடப்பட்டுள்ளது: 16 Dec முதல் பேருந்து தென்படவில்லை. 114AX (Redhills Bus Terminus ↔ Egmore North R.S.) 31 Dec வரை நேரலையில் உள்ளது.",
+   "நேரலை = until ≥ 2026-12-31 கொண்ட அறிவிப்புகள்; 12 அறிவிப்புகள் அனைத்தும் நேரலையில் உள்ளன. இவை GPS-அளந்த மாற்றங்கள், MTC அறிவிப்புகளல்ல."
+  ],
+  "method": "மூலம்: https://mtc.reclaimchennai.city/live/notices.json (புதுப்பிப்பு 2026-12-31). GPS-அளந்த பலகை, MTC அறிவிப்புகளல்ல; UngalSoththu பொதுப் பலகையை மேற்கோள் காட்டுகிறது. தரவு CC BY 4.0 (reclaim.city)."
+ },
+ "tweet_text": "[MTC] 🔔 SERVICE CHANGES, 31 Dec 13:00 — 12 live on the board.\nNew: 4 routes (29T, 162, 133, S65; 13 buses); 597A 7 electric A/C; 580 up to ~5/day; 99 down to ~13/day.\nreclaim.city (CC BY) #MTC #YourData\nReceipt: https://ungalsoththu.github.io/series/service-changes/2026-12-31/",
+ "tweet_url": "https://x.com/ungalsoththu/status/2138538948670468243"
+}
