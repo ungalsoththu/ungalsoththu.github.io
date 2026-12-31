@@ -1,0 +1,85 @@
+{
+  "series": "tender-watch",
+  "agency": "CUMTA · MTC · CMRL · CMDA",
+  "title": "TENDER WATCH",
+  "edition_no": 3,
+  "date_iso": "2026-12-31",
+  "date_label": "THU 31 DEC 2026",
+  "time_label": "18:45 IST",
+  "cadence": "18:45 DAILY",
+  "series_name": "TENDER WATCH SERIES",
+  "hashtags": "#TransitFunds",
+  "hero": {
+    "value": "5",
+    "label": "new transit and road tenders in today's scrape",
+    "field": "api.reclaim.city → tenders"
+  },
+  "facts": [
+    "3 Tamil Nadu State Highway Authority four-lane highway packages, all closing 24 Feb 2027; values not disclosed.",
+    "2 TNSTC bus-advertisement tenders (420 Coimbatore, 570 Tiruppur buses), closing 1 Feb 2027."
+  ],
+  "stats": [
+    {
+      "value": "Not disclosed",
+      "label": "biggest disclosed tender value",
+      "sub": "none of the 5 records publishes a value",
+      "field": "tender.value_inr"
+    },
+    {
+      "value": "1 Feb",
+      "label": "closing-soonest tender",
+      "sub": "TNSTC bus advertising, Coimbatore & Tiruppur",
+      "field": "tender.closing_at"
+    },
+    {
+      "value": "3 + 2",
+      "label": "tender split by organisation",
+      "sub": "3 State Highway Authority · 2 TNSTC · 0 core agencies",
+      "field": "tender.organisation"
+    }
+  ],
+  "lede": "Five new transit and road-related tenders appear in the Reclaim City tenders archive today, and none publishes a value. Three are Tamil Nadu State Highway Authority packages for four-lane highways on the Oragadam–Cheyyar Industrial Corridor in Kancheepuram, all closing 24 Feb 2027. Two are TNSTC bus-advertisement contracts covering 420 buses in Coimbatore Region and 570 buses in Tiruppur Region, both closing 1 Feb 2027. CUMTA, MTC, CMRL and CMDA published no new records today.",
+  "context": [
+    "Tamil Nadu State Highway Authority · Four Lane Highway Pulivoy to Manampathy (15.30 km, Package 3, HAM), Kancheepuram — value not disclosed, closes 24 Feb 2027.",
+    "Tamil Nadu State Highway Authority · Four Lane Highway Pazhaveri to Pulivoy (13.40 km, Package 2, HAM), Kancheepuram — value not disclosed, closes 24 Feb 2027.",
+    "Tamil Nadu State Highway Authority · Four Lane Highway Valayakkaranai to Pazhaveri (Package 1, HAM), Kancheepuram — value not disclosed, closes 24 Feb 2027.",
+    "Tamilnadu State Transport Corporation · Advertisement on 420 buses in Coimbatore Region and 570 buses in Tiruppur Region — value not disclosed, both close 1 Feb 2027.",
+    "Values are as disclosed in the tender records; all five publish no value. No claim is made about the purpose of any work beyond its record title. CUMTA, MTC, CMRL and CMDA had no new records in today's scrape."
+  ],
+  "method": "Source: https://api.reclaim.city/tenders/v1/tenders (records as scraped by reclaim.city, CC BY 4.0), read 31 Dec 2026 at 18:47 IST. Organisations, titles, values and closing dates are quoted from the tender records; values are as disclosed and all five records publish no value. Data CC BY 4.0.",
+  "data_url": "https://api.reclaim.city/tenders/v1/tenders",
+  "data_label": "reclaim.city (CC BY 4.0)",
+  "ta": {
+    "title": "ஒப்பந்தக் கண்காணிப்பு",
+    "date_label": "வியாழன் 31 டிசம்பர் 2026",
+    "cadence": "தினம் 18:45",
+    "series_name": "ஒப்பந்தக் கண்காணிப்புத் தொடர்",
+    "hero": {
+      "label": "இன்றைய தேடலில் புதிய போக்குவரத்து மற்றும் சாலை ஒப்பந்தங்கள்"
+    },
+    "stats": [
+      {
+        "label": "வெளியிடப்பட்ட மிக அதிக மதிப்பு",
+        "sub": "ஐந்து பதிவுகளிலும் மதிப்பு வெளியிடப்படவில்லை"
+      },
+      {
+        "label": "முதலில் மூடும் ஒப்பந்தம்",
+        "sub": "TNSTC பேருந்து விளம்பரம் · கோயம்புத்தூர், திருப்பூர்"
+      },
+      {
+        "label": "அமைப்பு வாரியாக ஒப்பந்தங்கள்",
+        "sub": "3 State Highway Authority · 2 TNSTC · மைய 0"
+      }
+    ],
+    "lede": "இன்று Reclaim City ஒப்பந்தக் காப்பகத்தில் போக்குவரத்து மற்றும் சாலை தொடர்பான ஐந்து புதிய ஒப்பந்தங்கள் தோன்றியுள்ளன; ஐந்திலும் மதிப்பு வெளியிடப்படவில்லை. காஞ்சிபுரத்தில் Oragadam–Cheyyar தொழில்துறை வழித்தடத்தின் நான்கு வழிச் சாலைத் திட்டங்களுக்கான மூன்று Tamil Nadu State Highway Authority பொதிகள் அனைத்தும் 24 பிப்ரவரி 2027 அன்று மூடும். TNSTC-இன் கோயம்புத்தூர் பகுதி 420 பேருந்துகள், திருப்பூர் பகுதி 570 பேருந்துகளுக்கான விளம்பர ஒப்பந்தங்கள் 1 பிப்ரவரி அன்று மூடும். CUMTA, MTC, CMRL, CMDA ஆகியவற்றிலிருந்து இன்று புதிய பதிவு இல்லை.",
+    "context": [
+      "Tamil Nadu State Highway Authority · Pulivoy–Manampathy நான்கு வழிச் சாலை (15.30 km, Package 3, HAM), காஞ்சிபுரம் — மதிப்பு வெளியிடப்படவில்லை, 24 பிப்ரவரி 2027 வரை.",
+      "Tamil Nadu State Highway Authority · Pazhaveri–Pulivoy நான்கு வழிச் சாலை (13.40 km, Package 2, HAM), காஞ்சிபுரம் — மதிப்பு வெளியிடப்படவில்லை, 24 பிப்ரவரி 2027 வரை.",
+      "Tamil Nadu State Highway Authority · Valayakkaranai–Pazhaveri நான்கு வழிச் சாலை (Package 1, HAM), காஞ்சிபுரம் — மதிப்பு வெளியிடப்படவில்லை, 24 பிப்ரவரி 2027 வரை.",
+      "Tamilnadu State Transport Corporation · கோயம்புத்தூர் பகுதி 420 பேருந்துகள் மற்றும் திருப்பூர் பகுதி 570 பேருந்துகளில் விளம்பரம் — மதிப்பு வெளியிடப்படவில்லை, இரண்டும் 1 பிப்ரவரி 2027 வரை.",
+      "மதிப்புகள் ஒப்பந்தப் பதிவுகளில் வெளியிடப்பட்டவை; ஐந்திலும் மதிப்பு இல்லை. பதிவுத் தலைப்பிற்கு அப்பால் பணியின் நோக்கம் கூறப்படவில்லை. இன்றைய தேடலில் CUMTA, MTC, CMRL, CMDA புதிய ஒப்பந்தங்கள் இல்லை."
+    ],
+    "method": "மூலம்: https://api.reclaim.city/tenders/v1/tenders (reclaim.city சேகரித்த பதிவுகள், CC BY 4.0), 31 டிசம்பர் 2026 18:47 IST அன்று படிக்கப்பட்டது. அமைப்பு, தலைப்பு, மதிப்பு, மூடும் தேதி ஆகியவை ஒப்பந்தப் பதிவுகளிலிருந்து எடுக்கப்பட்டவை; ஐந்து பதிவுகளிலும் மதிப்பு வெளியிடப்படவில்லை. Data CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138625739154997266"
+}
