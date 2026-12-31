@@ -1,0 +1,91 @@
+{
+  "series": "route-watch",
+  "agency": "MTC",
+  "title": "ROUTE WATCH",
+  "edition_no": 3,
+  "date_iso": "2026-12-31",
+  "date_label": "THU 31 DEC 2026",
+  "time_label": "19:00 IST",
+  "cadence": "19:00 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourData",
+  "hero": {
+    "kind": "subject",
+    "value": "29T, 162, 133, S65",
+    "label": "4 new routes, 13 buses — from GPS, with no MTC announcement",
+    "field": "live/notices.json → notices[id=2026-12-31:route_new:perambur:, kind=route_new]"
+  },
+  "facts": [
+    "29T, 162 and 133 start at Kaviarasu Kannadasan Nagar; S65 runs Moolakadai ↔ MKB Nagar.",
+    "13 buses: 10 electric Deluxe across 29T and 162, 2 Ordinary on 133, 1 small bus on S65."
+  ],
+  "stats": [
+    {
+      "value": "13",
+      "label": "buses on the 4 new routes",
+      "sub": "5 on 29T · 5 on 162 · 2 on 133 · 1 on S65",
+      "field": "notices[2026-12-31:route_new:perambur:].text, more[]"
+    },
+    {
+      "value": "4",
+      "label": "new kinds of change in this batch",
+      "sub": "1 route_new · 1 type · 2 buses",
+      "field": "live/notices.json → new notices with until >= 2026-12-31"
+    },
+    {
+      "value": "~10 min",
+      "label": "scheduled frequency on 5C",
+      "sub": "Taramani Bus Terminus ↔ Royapuram B.T.; first 05:00 · last 21:10",
+      "field": "db/route/5C.json → freq, ends, first, last"
+    }
+  ],
+  "lede": "Four routes MTC never announced are running in Chennai, caught from GPS: 29T, 162, 133 and S65, with 13 buses between them. 29T, 162 and 133 start from Kaviarasu Kannadasan Nagar; S65 runs Moolakadai to MKB Nagar. The same batch shows an electric A/C bus on 5C since 24 Dec, more buses on 580 and fewer on 99.",
+  "context": [
+    "New routes: 29T (Kaviarasu Kannadasan Nagar – Thiruvanmiyur, 5 electric Deluxe), 162 (Kaviarasu Kannadasan Nagar – Pattabiram, 5 electric Deluxe), 133 (Kaviarasu Kannadasan Nagar – Island Ground, 2 Ordinary), S65 (Moolakadai – MKB Nagar, 1 small bus) — notice 2026-12-31:route_new:perambur:.",
+    "Route 5C: 1 electric A/C bus, K5542, since 24 Dec; 5C is scheduled ~every 10 min, first 05:00, last 21:10 (notice 2026-12-30:type:5C:AC(EV); db/route/5C.json).",
+    "Route 580: about 5 buses a day on weekdays, up from 3 (notice 2026-12-25:buses:580:more). Route 99: about 13 a day on weekdays, down from 20 (notice 2026-12-18:buses:99:fewer).",
+    "Notices run 18–31 Dec 2026 → 1–14 Jan 2027; notices expire two weeks after detection. No frequency details are published for the 4 new routes yet.",
+    "GPS-detected by Reclaim City's MTC open-data map — not MTC announcements."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/live/notices.json (updated 2026-12-31) and https://mtc.reclaimchennai.city/db/route/5C.json (generated 2026-12-31T18:02+05:30). GPS-detected by Reclaim City Foundation from MTC's live bus feed — not MTC announcements. UngalSoththu reads the public notices feed and quotes it. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/live/notices.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "வழித்தடக் கண்காணிப்பு",
+    "date_label": "வியாழன் 31 டிசம்பர் 2026",
+    "cadence": "தினம் 19:00",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "4 புதிய வழித்தடங்கள், 13 பேருந்துகள் — MTC அறிவிப்பு இல்லை, GPS-இல் பிடிபட்டது"
+    },
+    "facts": [
+      "29T, 162, 133 ஆகியவை Kaviarasu Kannadasan Nagar-லிருந்து தொடங்குகின்றன; S65 Moolakadai ↔ MKB Nagar.",
+      "13 பேருந்துகள்: 29T-யில் 5, 162-யில் 5, 133-யில் 2, S65-யில் 1."
+    ],
+    "stats": [
+      {
+        "label": "புதிய 4 வழித்தடங்களில் உள்ள பேருந்துகள்",
+        "sub": "29T 5 · 162 5 · 133 2 · S65 1"
+      },
+      {
+        "label": "இத்தொகுதியில் கண்டறியப்பட்ட மாற்ற வகைகள்",
+        "sub": "1 புதிய வழித்தடம் · 1 வகை மாற்றம் · 2 பேருந்து எண்ணிக்கை மாற்றம்"
+      },
+      {
+        "label": "5C-யின் திட்டமிட்ட இடைவெளி",
+        "sub": "Taramani Bus Terminus ↔ Royapuram B.T.; முதல் 05:00 · கடைசி 21:10"
+      }
+    ],
+    "lede": "MTC அறிவிக்காத நான்கு புதிய வழித்தடங்கள் GPS தரவில் தெரிந்தன: 29T, 162, 133, S65; இவற்றில் மொத்தம் 13 பேருந்துகள் ஓடுகின்றன. 29T, 162, 133 ஆகியவை Kaviarasu Kannadasan Nagar-லிருந்து தொடங்குகின்றன; S65 Moolakadai முதல் MKB Nagar வரை இயங்குகிறது. இதே தொகுதியில் 5C-யில் ஒரு மின்சார AC பேருந்து டிசம்பர் 24 முதல் ஓடுவதும், 580-யில் பேருந்துகள் அதிகரிப்பதும், 99-யில் குறைவதும் பிடிபட்டன.",
+    "context": [
+      "புதிய வழித்தடங்கள்: 29T (Kaviarasu Kannadasan Nagar – Thiruvanmiyur, 5 மின்சார Deluxe), 162 (Kaviarasu Kannadasan Nagar – Pattabiram, 5 மின்சார Deluxe), 133 (Kaviarasu Kannadasan Nagar – Island Ground, 2 Ordinary), S65 (Moolakadai – MKB Nagar, 1 சிறிய பேருந்து) — அறிவிப்பு 2026-12-31:route_new:perambur:.",
+      "5C வழித்தடம்: டிசம்பர் 24 முதல் 1 மின்சார AC பேருந்து (K5542); சுமார் 10 நிமிடங்களுக்கு ஒருமுறை, முதல் 05:00, கடைசி 21:10 (அறிவிப்பு 2026-12-30:type:5C:AC(EV); db/route/5C.json).",
+      "580: வாரநாட்களில் தினம் சுமார் 5 பேருந்துகள், முன்பு 3 (அறிவிப்பு 2026-12-25:buses:580:more). 99: தினம் சுமார் 13, முன்பு 20 (அறிவிப்பு 2026-12-18:buses:99:fewer).",
+      "இந்த அறிவிப்புகள் 18–31 டிசம்பர் 2026 முதல் 1–14 ஜனவரி 2027 வரை செல்லும்; கண்டறிந்ததிலிருந்து இரு வாரங்களுக்குப் பிறகு காலாவதியாகும். புதிய 4 வழித்தடங்களுக்கான இடைவெளி விவரம் இன்னும் வெளியிடப்படவில்லை.",
+      "Reclaim City-யின் MTC திறந்த தரவு வரைபடத்தில் GPS-இல் கண்டறியப்பட்டது — MTC அறிவிப்பு அல்ல."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/live/notices.json (புதுப்பிப்பு 2026-12-31), https://mtc.reclaimchennai.city/db/route/5C.json (உருவாக்கம் 2026-12-31T18:02+05:30). Reclaim City Foundation MTC-யின் நேரலை GPS-இலிருந்து கண்டறிந்தது — MTC அறிவிப்புகள் அல்ல. UngalSoththu பொதுத் தரவை மேற்கோள் காட்டுகிறது. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138629742194495927"
+}
