@@ -1,0 +1,98 @@
+{
+  "series": "daily-brief",
+  "agency": "CHENNAI TRANSIT",
+  "title": "DAILY TRANSIT BRIEF",
+  "edition_no": 2,
+  "date_iso": "2026-12-31",
+  "date_label": "THU 31 DEC 2026",
+  "time_label": "09:00 IST",
+  "cadence": "09:00 DAILY",
+  "series_name": "CHENNAI TRANSIT DAILY",
+  "hashtags": "#ChennaiTransit",
+  "hero": {
+    "value": "54.62",
+    "unit": "%",
+    "label": "Chennai Metro Phase 2 physical progress across 118.9 km"
+  },
+  "facts": [
+    "TNSTC runs 56,466 special buses over the 4-day New Year holiday; 1,305 on Jan 3.",
+    "MTC ticket backs now carry private ads from a Rs 9-cr paper tender; rates undisclosed."
+  ],
+  "stats": [
+    {
+      "value": "3,300",
+      "unit": "cr",
+      "label": "New Centre disbursement for Metro Phase 2",
+      "sub": "[CMRL] BuildWatch News, 30 Dec",
+      "field": "https://buildwatchnews.com/chennai-metro-phase-2-centre-releases-3300-crore-funding"
+    },
+    {
+      "value": "10,809",
+      "label": "Lost articles on Chennai Metro in 2026; 6,863 claimed",
+      "sub": "[CMRL] LiveChennai, 30 Dec",
+      "field": "https://www.livechennai.com/detailnews.asp?newsid=86037"
+    },
+    {
+      "value": "13.55",
+      "unit": "cr",
+      "label": "Ranipet terminus built, yet Muthu Kadai stop shut",
+      "sub": "[TNSTC] The Hindu, 30 Dec",
+      "field": "https://www.thehindu.com/news/national/tamil-nadu/closure-of-muthu-kadai-bus-stop-in-ranipet-town-irks-travellers/article71872919.ece"
+    }
+  ],
+  "lede": "Chennai Metro Phase 2 has reached 54.62% physical construction progress with an additional ₹3,300 crore from the Centre, taking cumulative funding to ₹14,545.91 crore; full commissioning is targeted for 2028–29. Tamil Nadu has lined up 56,466 special buses for the New Year holiday, while MTC ticket backs now carry private advertisements under a ₹9-crore ticket-paper tender with no public revenue detail. CMRL logged 10,809 lost articles in 2026 and opened a centralised desk at Central, and a ₹13.55-crore Ranipet terminus sits empty as the old Muthu Kadai stop is sealed.",
+  "context": [
+    "[CMRL] Phase 2 physical progress 54.62% (up from 44.33% in Aug 2025); Centre released ₹3,300 cr since Aug 2025, cumulative ₹14,545.91 cr; project cost ₹63,246 cr, 118.9 km across 3 corridors; full commissioning targeted 2028–29. — BuildWatch News, 30 Dec 2026 https://buildwatchnews.com/chennai-metro-phase-2-centre-releases-3300-crore-funding",
+    "[TNSTC] 56,466 special buses for 4 days (Dec 31–Jan 3); 865 from Kilambakkam on Dec 31, 575/day Jan 1–2; 1,305 on Jan 3 for return travel; bookings via tnstc.in, app, 9444018889. — Zee News Tamil, 30 Dec 2026 https://zeenews.india.com/tamil/tamil-nadu/article-new-year-2027-tn-govt-operates-special-buses-for-3-days-holidays-check-the-bus-routes-26927",
+    "[MTC] Private ads printed on reverse of bus tickets; tender for ~₹9 cr of electronic ticket paper rolls for 6 months, supplied free by vendors; no published ad rates or revenue figures; first seen on a Dec 28 ticket. — TNC News Plus, 30 Dec 2026 https://www.tncnewsplus.com/bus-tickets-as-advertising-space-is-public-transport-becoming-a-revenue-platform",
+    "[CMRL] 10,809 lost articles reported in 2026, 6,863 claimed (~63.5%); centralised Lost and Found office opened at Central Metro Station; 2025 had 7,131 reports, 4,846 claimed. — LiveChennai, 30 Dec 2026 https://www.livechennai.com/detailnews.asp?newsid=86037",
+    "[MTC] New Year traffic restrictions: Kamarajar Salai closed 8 pm Dec 31–6 am Jan 1; MTC northbound buses from Greenways Point diverted via R.K. Mutt Rd and southbound via Anna Salai, Cathedral Rd, V.M. St, Luz Church Rd and Mandaveli. — The Hindu, 31 Dec 2026 https://www.thehindu.com/news/cities/chennai/new-year-2027-celebrations-traffic-diversions-parking-restrictions-in-chennai/article71873133.ece",
+    "[TNSTC] Ranipet municipality sealed British-era Muthu Kadai bus stop with steel sheets to push commuters to the ₹13.55 cr terminus 1 km away; terminus used only by town buses, no public consultation. — The Hindu, 30 Dec 2026 https://www.thehindu.com/news/national/tamil-nadu/closure-of-muthu-kadai-bus-stop-in-ranipet-town-irks-travellers/article71872919.ece",
+    "[CUMTA] Guindy multimodal hub integrating suburban rail, Metro and MTC coordinated by CUMTA, targeted before 2030; ~1 lakh passengers/day at Guindy suburban station; only the rail–Metro pedestrian link is complete. — Deccan Chronicle, 30 Dec 2026 https://www.deccanchronicle.com/southern-states/tamil-nadu/guindy-multimodal-hub-to-provide-seamless-public-transport-connectivity-2018602"
+  ],
+  "method": "Compiled from published news reports for the 24 hours to 31 Dec 2026; every item carries publication + date + link. Reported claims are attributed to the publisher. No rider personal data. UngalSoththu monitors, does not endorse.",
+  "data_url": "https://ungalsoththu.github.io/daily-briefs/",
+  "data_label": "daily transit brief archive — every item sourced",
+  "ta": {
+    "title": "தினசரி போக்குவரத்து",
+    "date_label": "வியாழன் 31 டிசம்பர் 2026",
+    "cadence": "தினம் 09:00",
+    "series_name": "சென்னை போக்குவரத்து தினசரி",
+    "hero": {
+      "label": "சென்னை மெட்ரோ கட்டம் II இயற்பியல் முன்னேற்றம், 118.9 கி.மீ."
+    },
+    "facts": [
+      "புத்தாண்டுக்கு TNSTC 56,466 சிறப்புப் பேருந்துகள்; ஜன. 3-ல் 1,305.",
+      "MTC டிக்கெட் பின்புறம் தனியார் விளம்பரம்; ₹9 கோடி ஒப்பந்தம், வருமானம் அறிவிக்கப்படவில்லை."
+    ],
+    "stats": [
+      {
+        "label": "மெட்ரோ கட்டம் II-க்கு மத்திய அரசு புதிய நிதி",
+        "sub": "[CMRL] BuildWatch News, 30 Dec"
+      },
+      {
+        "label": "2026-ல் மெட்ரோவில் தொலைந்த பொருட்கள்; 6,863 மீட்பு",
+        "sub": "[CMRL] LiveChennai, 30 Dec"
+      },
+      {
+        "label": "ராணிப்பேட்டை முனையம் காலியாக; முத்துக்கடை நிறுத்தம் மூடல்",
+        "sub": "[TNSTC] The Hindu, 30 Dec"
+      }
+    ],
+    "lede": "சென்னை மெட்ரோ கட்டம் II இயற்பியல் முன்னேற்றம் 54.62% ஆக உயர்ந்துள்ளது; மத்திய அரசு மேலும் ₹3,300 கோடி வழங்கியதில் மொத்த நிதி ₹14,545.91 கோடி ஆனது. முழு இயக்கம் 2028–29 இலக்காக உள்ளது. புத்தாண்டுக்கு TNSTC 56,466 சிறப்புப் பேருந்துகளை இயக்குகிறது; MTC டிக்கெட் பின்புறத்தில் ₹9 கோடி ஒப்பந்தத்தின் கீழ் தனியார் விளம்பரங்கள் தோன்றியுள்ளன. CMRL-க்கு 2026-ல் 10,809 தொலைந்த பொருட்கள் புகார் செய்யப்பட்டன; ₹13.55 கோடி ராணிப்பேட்டை முனையம் காலியாக இருக்கையில் முத்துக்கடை நிறுத்தம் அடைக்கப்பட்டுள்ளது.",
+    "context": [
+      "[CMRL] கட்டம் II 54.62% இயற்பியல் முன்னேற்றம் (ஆக. 2025-ல் 44.33%); ₹3,300 கோடி புதிய நிதி, மொத்தம் ₹14,545.91 கோடி; ₹63,246 கோடி திட்டம், 118.9 கி.மீ., 3 காரிடார்கள்; 2028–29 முழு இயக்க இலக்கு. — BuildWatch News, 30 Dec 2026 https://buildwatchnews.com/chennai-metro-phase-2-centre-releases-3300-crore-funding",
+      "[TNSTC] 4 நாள் புத்தாண்டுக்கு 56,466 சிறப்புப் பேருந்துகள்; டிச. 31 கிளம்பாக்கம் 865, ஜன. 1–2 தினம் 575; ஜன. 3 திரும்புதலுக்கு 1,305; tnstc.in, ஆப், 9444018889 வழி முன்பதிவு. — Zee News Tamil, 30 Dec 2026 https://zeenews.india.com/tamil/tamil-nadu/article-new-year-2027-tn-govt-operates-special-buses-for-3-days-holidays-check-the-bus-routes-26927",
+      "[MTC] பேருந்து டிக்கெட் பின்புறத்தில் தனியார் விளம்பரம்; 6 மாதங்களுக்கு ~₹9 கோடி மின்னணு டிக்கெட் தாள் ஒப்பந்தம், வருங்கால வழங்குநர் இலவசமாக வழங்குகிறார்; விளம்பரக் கட்டணம் அல்லது வருமானம் வெளியிடப்படவில்லை. — TNC News Plus, 30 Dec 2026 https://www.tncnewsplus.com/bus-tickets-as-advertising-space-is-public-transport-becoming-a-revenue-platform",
+      "[CMRL] 2026-ல் 10,809 தொலைந்த பொருட்கள், 6,863 மீட்கப்பட்டன (~63.5%); Central மெட்ரோ நிலையத்தில் புதிய ஒருங்கிணைந்த Lost & Found அலுவலகம்; 2025-ல் 7,131 புகார், 4,846 மீட்பு. — LiveChennai, 30 Dec 2026 https://www.livechennai.com/detailnews.asp?newsid=86037",
+      "[MTC] புத்தாண்டு போக்குவரத்து: காமராசர் சாலை டிச. 31 இரவு 8 மணி–ஜன. 1 காலை 6 மணி வரை மூடல்; Greenways Point-லிருந்து வடக்கு நோக்கும் பேருந்துகள் R.K. Mutt Rd வழியாகவும், தெற்கு நோக்கும் பேருந்துகள் Anna Salai, Cathedral Rd, V.M. St, Luz Church Rd, Mandaveli வழியாகவும் திருப்பம். — The Hindu, 31 Dec 2026 https://www.thehindu.com/news/cities/chennai/new-year-2027-celebrations-traffic-diversions-parking-restrictions-in-chennai/article71873133.ece",
+      "[TNSTC] ராணிப்பேட்டை நகராட்சி பிரிட்டிஷ் கால முத்துக்கடை பேருந்து நிறுத்தத்தை எஃகுத் தகடுகளால் அடைத்து, 1 கி.மீ. தொலைவில் ₹13.55 கோடியில் கட்டிய புதிய முனையத்திற்கு பயணிகளை அனுப்ப முயற்சி; புதிய முனையத்தில் நகரப் பேருந்துகள் மட்டுமே; பொது கருத்துக் கேட்கவில்லை. — The Hindu, 30 Dec 2026 https://www.thehindu.com/news/national/tamil-nadu/closure-of-muthu-kadai-bus-stop-in-ranipet-town-irks-travellers/article71872919.ece",
+      "[CUMTA] கிண்டி பல்வழி மையம்: புறநகர் ரயில், மெட்ரோ, MTC இணைப்பு; CUMTA ஒருங்கிணைப்பு, 2030-க்கு முன் இலக்கு; கிண்டி புறநகர் நிலையத்தில் தினம் ~1 லட்சம் பயணிகள்; ரயில்–மெட்ரோ நடைபாதை இணைப்பு மட்டுமே முடிந்துள்ளது. — Deccan Chronicle, 30 Dec 2026 https://www.deccanchronicle.com/southern-states/tamil-nadu/guindy-multimodal-hub-to-provide-seamless-public-transport-connectivity-2018602"
+    ],
+    "method": "31 டிசம்பர் 2026 வரையிலான 24 மணி நேரத்தில் வெளியான செய்திகளிலிருந்து தொகுக்கப்பட்டது; ஒவ்வொரு செய்தியும் பத்திரிகை + தேதி + இணைப்புடன். செய்திகளின் கூற்றுகள் அந்தப் பத்திரிகையின் பெயரிலேயே கொடுக்கப்பட்டுள்ளன. பயணிகளின் தனிப்பட்ட தரவு இல்லை. UngalSoththu கண்காணிக்கிறது, ஆதரிக்கவில்லை.",
+    "data_label": "தினசரி போக்குவரத்துச் செய்திக் காப்பகம் — ஒவ்வொரு செய்தியும் மூலத்துடன்",
+    "edition_url": "https://ungalsoththu.github.io/series/daily-brief/2026-12-31/ta/"
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138479562845528461",
+  "edition_url": "https://ungalsoththu.github.io/series/daily-brief/2026-12-31/"
+}
