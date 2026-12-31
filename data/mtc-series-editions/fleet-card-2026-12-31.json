@@ -1,0 +1,91 @@
+{
+ "series": "fleet-card",
+ "agency": "MTC",
+ "title": "FLEET CARD",
+ "edition_no": 3,
+ "date_iso": "2026-12-31",
+ "date_label": "THU 31 DEC 2026",
+ "time_label": "08:15 IST",
+ "cadence": "08:15 DAILY",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourCommute",
+ "hero": {
+  "value": "620",
+  "label": "buses with no trip this morning — 378 parked at termini",
+  "field": "db/data.json → ghost.now · ghost.now_at_terminus"
+ },
+ "facts": [
+  "Most idle buses: Island Ground (23), Avadi B.T. (13), Tambaram West Bus Stand (13).",
+  "2,578 buses were reporting GPS at the 8 AM peak."
+ ],
+ "stats": [
+  {
+   "value": "23",
+   "label": "idle buses at Island Ground",
+   "sub": "biggest layover spot in this morning's rollup",
+   "field": "ghost.now_places[0]"
+  },
+  {
+   "value": "2,578",
+   "label": "buses GPS-reporting at the 8 AM peak",
+   "sub": "fleet_by_hour[8][0]",
+   "field": "fleet_by_hour[8][0]"
+  },
+  {
+   "value": "15.3",
+   "unit": "km/h",
+   "label": "city median speed at 19:00, slowest hour",
+   "sub": "19.6 km/h was the overall city median",
+   "field": "speeds.city_by_hour[19] · speeds.median"
+  }
+ ],
+ "lede": "By 08:15, 620 MTC buses had no trip running — 378 of them parked at a terminus, most at Island Ground (23), Avadi B.T. (13) and Tambaram West Bus Stand (13). At the 8 AM peak, 2,578 buses were reporting GPS, and 4,017 distinct buses have been seen by the tracker today. The city's median bus speed drops to 15.3 km/h at 19:00, the slowest hour of the day.",
+ "context": [
+  "No trip right now = no trip for 15 minutes while within 300 m of a terminus (ghost.rule: now_min 15, terminus_m 300).",
+  "Island Ground 23, Avadi B.T. 13, Tambaram West Bus Stand 13 are the top ghost.now_places rows in the rollup.",
+  "Reporting = buses that sent GPS fixes in the 8 AM hour (fleet_by_hour[8][0]); 8 AM is the morning peak so far (hours 4–8).",
+  "4,017 distinct buses appear in coverage.buses for the 8-day rollup window ending 2026-12-31.",
+  "City median speed by hour = speeds.city_by_hour; 19:00 is the slowest hour in the average; overall median 19.6 km/h."
+ ],
+ "method": "Source: the public Reclaim City rollup at mtc.reclaimchennai.city/db/data.json (rollup generated 2026-12-31T07:44+05:30). Reclaim City Foundation measures MTC's live GPS feed; UngalSoththu reads the public rollup and quotes it. Figures are GPS-measured, not MTC claims. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/db/data.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "பேருந்து கணக்குச் சீட்டு",
+  "date_label": "வியாழன் 31 டிசம்பர் 2026",
+  "cadence": "தினம் 08:15",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "இன்று காலை பயணம் இல்லாத பேருந்துகள் — 378 முனையத்தில்"
+  },
+  "facts": [
+   "ஓய்வு: Island Ground (23), Avadi B.T. (13), Tambaram West (13).",
+   "8 AM உச்சியில் 2,578 பேருந்துகள் GPS தெரிவித்தன."
+  ],
+  "stats": [
+   {
+    "label": "Island Ground ஓய்வுப் பேருந்துகள்",
+    "sub": "பெரிய ஓய்விடம்"
+   },
+   {
+    "label": "8 AM GPS தெரிவிப்பவை",
+    "sub": "fleet_by_hour[8][0]"
+   },
+   {
+    "label": "19:00 நகர வேகம்",
+    "sub": "மத்தியியம் 19.6 km/h"
+   }
+  ],
+  "lede": "08:15-ல் 620 MTC பேருந்துகளுக்குப் பயணம் இல்லை — 378 முனையத்தில்; அதிகம் Island Ground (23), Avadi B.T. (13), Tambaram West (13). 8 AM உச்சியில் 2,578 பேருந்துகள் GPS தெரிவித்தன; இன்று 4,017 பேருந்துகள் தென்பட்டன. 19:00-ல் வேகம் 15.3 km/h.",
+  "context": [
+   "பயணம் இல்லை = 15 நிமிடம், முனையத்திலிருந்து 300 மீக்குள் (ghost.rule).",
+   "ஓய்விடங்கள்: Island Ground 23, Avadi B.T. 13, Tambaram West 13.",
+   "4–8 மணியில் 8 AM உச்சி (fleet_by_hour[8][0] = 2,578).",
+   "4,017 = 8 நாள் திரட்டலில் coverage.buses (2026-12-31 வரை).",
+   "19:00 மெதுவான மணி (15.3 km/h); மொத்த மத்தியியம் 19.6 km/h."
+  ],
+  "method": "மூலம்: mtc.reclaimchennai.city/db/data.json (2026-12-31T07:44+05:30). Reclaim City GPS-ஐ அளக்கிறது; UngalSoththu பொதுத் திரட்டலை மேற்கோள் காட்டுகிறது. எண்கள் GPS-அளந்தவை, MTC கூற்றுகளல்ல. தரவு CC BY 4.0."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138467154697540068"
+}
