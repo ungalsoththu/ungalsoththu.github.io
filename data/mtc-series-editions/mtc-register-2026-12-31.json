@@ -1,0 +1,90 @@
+{
+ "series": "mtc-register",
+ "agency": "MTC",
+ "title": "MTC REGISTER",
+ "edition_no": 1,
+ "date_iso": "2026-12-31",
+ "date_label": "THU 31 DEC 2026",
+ "time_label": "13:15 IST",
+ "cadence": "THU 13:15",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "value": "3,988",
+  "label": "is the TOTAL line in MTC's own register — its categories add to 4,975",
+  "field": "db/official.json → services.latest.TOTAL vs sum of category lines"
+ },
+ "facts": [
+  "987 more than the register's own TOTAL line.",
+  "1,712 Ordinary, 1,343 Deluxe, 601 Peak Hour, 355 E/V A/C."
+ ],
+ "stats": [
+  {
+   "value": "4,975",
+   "label": "sum of the register's category lines",
+   "sub": "987 more than TOTAL 3,988",
+   "field": "services.latest: sum of category keys"
+  },
+  {
+   "value": "1,712",
+   "label": "Ordinary services listed",
+   "sub": "biggest line; Deluxe 1,343 next",
+   "field": "services.latest['Ordinary Services']"
+  },
+  {
+   "value": "48,361",
+   "label": "single trips a day on the schedule",
+   "sub": "MTC's own daily total — trips, not buses",
+   "field": "services.latest['Total No of singles per day']"
+  }
+ ],
+ "lede": "MTC's own service register puts its TOTAL at 3,988 scheduled services, but the 13 category lines listed alongside add up to 4,975 — 987 more than the TOTAL. The same register snapshot, dated 13 Nov 2026 in the archive history, records 48,361 single trips a day. Across 35 depots it lists 4,304 buses held and 3,988 scheduled.",
+ "context": [
+  "Source: MTC's own service register as parsed by Reclaim City from mtcbus.tn.gov.in (db/official.json → services.latest; built 2026-12-31T05:45:39+05:30).",
+  "The category sum of 4,975 is our addition of the 13 named service lines: Ordinary 1,712, Deluxe 1,343, Peak Hour 601, E/V Deluxe 400, E/V A/C 355, Women & Children 205, Night 161, Small 146, Express 20, Pink 12, Premium 9, Chennai Ula A/C 6, Vintage 5.",
+  "The register's TOTAL line says 3,988. Whether categories overlap, double-count or exclude services is not stated — flagged, unexplained.",
+  "Scheduled services ≠ buses on the road: 3,988 scheduled against 4,304 buses held across 35 depots (fleet.latest.total).",
+  "48,361 single trips/day is MTC's own daily trip total as published in the register, not a GPS count."
+ ],
+ "method": "Source: https://mtc.reclaimchennai.city/db/official.json → services.latest (register snapshot 2026-11-13, rollup built 2026-12-31T05:45:39+05:30), parsed by Reclaim City from mtcbus.tn.gov.in. Category sum is our addition of the 13 named category lines, as published in MTC's own register. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/db/official.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "MTC பதிவேடு",
+  "date_label": "வியாழன் 31 டிசம்பர் 2026",
+  "cadence": "வியாழன் 13:15",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "MTC பதிவேட்டில் TOTAL 3,988; பிரிவுகள் 4,975"
+  },
+  "facts": [
+   "TOTAL-ஐ விட 987 அதிகம்.",
+   "Ordinary 1,712, Deluxe 1,343, Peak Hour 601."
+  ],
+  "stats": [
+   {
+    "label": "13 பிரிவுகளின் கூட்டுத்தொகை",
+    "sub": "TOTAL 3,988-ஐ விட 987 அதிகம்"
+   },
+   {
+    "label": "Ordinary சேவைகள்",
+    "sub": "பெரிய பிரிவு; Deluxe 1,343"
+   },
+   {
+    "label": "ஒரு நாள் ஒற்றைப் பயணங்கள்",
+    "sub": "MTC மொத்தம்; பேருந்துகள் அல்ல"
+   }
+  ],
+  "lede": "MTC-ன் பதிவேட்டில் TOTAL 3,988; 13 பிரிவுகளின் கூட்டுத்தொகை 4,975 — 987 அதிகம். அதே பதிவில் 48,361 ஒற்றைப் பயணங்கள். 35 பணிமனைகளில் 4,304 பேருந்துகள், 3,988 சேவைகள்.",
+  "context": [
+   "ஆதாரம்: mtcbus.tn.gov.in-லிருந்து Reclaim City பிரித்த MTC பதிவேடு (services.latest; 2026-12-31T05:45+05:30).",
+   "4,975 = 13 பிரிவுகளின் நமது கூட்டுத்தொகை: Ordinary 1,712, Deluxe 1,343, Peak Hour 601, E/V Deluxe 400, E/V A/C 355, Women & Children 205, Night 161, Small 146, Express 20, Pink 12, Premium 9, Ula A/C 6, Vintage 5.",
+   "TOTAL 3,988. பிரிவுகள் மேலொத்துள்ளனவா என்பது குறிப்பிடப்படவில்லை — flagged, unexplained.",
+   "அட்டவணைச் சேவைகள் ≠ சாலையிலுள்ள பேருந்துகள் (4,304 பேருந்துகள், 3,988 சேவைகள்).",
+   "48,361 ஒற்றைப் பயணங்கள்: MTC பதிவேட்டின் மொத்தம், GPS அளவீடு அல்ல."
+  ],
+  "method": "ஆதாரம்: https://mtc.reclaimchennai.city/db/official.json → services.latest (பதிவேடு 2026-11-13, தொகுப்பு 2026-12-31T05:45:39+05:30). MTC-ன் சொந்தப் பதிவேட்டில் உள்ள 13 பிரிவுகளின் கூட்டுத்தொகை நமது கணக்கு. தரவு CC BY 4.0."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138542785158381676"
+}
