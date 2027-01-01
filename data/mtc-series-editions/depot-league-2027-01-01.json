@@ -1,0 +1,91 @@
+{
+ "series": "depot-league",
+ "agency": "MTC",
+ "title": "DEPOT LEAGUE",
+ "edition_no": 1,
+ "date_iso": "2027-01-01",
+ "date_label": "FRI 1 JAN 2027",
+ "time_label": "13:30 IST",
+ "cadence": "1st, MONTHLY 13:30",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "kind": "subject",
+  "value": "100.0%",
+  "label": "ALANDUR runs the smallest share of its fleet on the schedule — 80 of 80",
+  "field": "db/official.json → fleet.latest.depots[depot=ALANDUR]"
+ },
+ "facts": [
+  "ALANDUR 80 scheduled of 80 held; CENTRAL-I 100.0%%; CENTRAL-II 100.0%%.",
+  "City-wide 3,988 scheduled of 4,304 held — 92.7% across 35 depots."
+ ],
+ "stats": [
+  {
+   "value": "100.0%",
+   "label": "CENTRAL-I: 98 scheduled of 98 held",
+   "sub": "second lowest in the register",
+   "field": "fleet.latest.depots[CENTRAL-I]"
+  },
+  {
+   "value": "100.0%",
+   "label": "CENTRAL-II: 50 scheduled of 50 held",
+   "sub": "third lowest",
+   "field": "fleet.latest.depots[CENTRAL-II]"
+  },
+  {
+   "value": "92.7%",
+   "label": "all 35 depots: scheduled ÷ held",
+   "sub": "3,988 of 4,304 buses",
+   "field": "fleet.latest.depots[*] sums"
+  }
+ ],
+ "lede": "MTC's own fleet register ranks its 35 depots by how much of the fleet they put on the schedule. ALANDUR is lowest at 100.0% (80 of 80 buses), followed by CENTRAL-I 100.0% (98/98) and CENTRAL-II 100.0% (50/50). City-wide the register schedules 3,988 of 4,304 buses held (92.7%), leaving a gap of 316 buses.",
+ "context": [
+  "Ranked by scheduled ÷ fleet from db/official.json → fleet.latest.depots (built 2027-01-01T05:45:27+05:30).",
+  "35 depots, 4,304 fleet, 3,988 scheduled; register updated_on reads 12-10-2026 (date order ambiguous).",
+  "Held but unscheduled ≠ idle: spares, repairs and crew shortages sit outside the schedule.",
+  "Biggest depots by fleet (held/scheduled): TAMBARAM 209/193, ANNANAGAR 206/191, K.K.NAGAR 203/180, ADYAR 196/184.",
+  "Ratio is arithmetic on the published register, not an allegation."
+ ],
+ "method": "Source: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots (parsed by Reclaim City from MTC's own register; built 2027-01-01T05:45:27+05:30, register updated_on 12-10-2026). UngalSoththu quotes the ratios as published in MTC's register. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/db/official.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "பணிமனைத் தரவரிசை",
+  "date_label": "வெள்ளி 1 ஜனவரி 2027",
+  "cadence": "மாதம் ஒருமுறை, 1-ஆம் தேதி 13:30",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "ALANDUR பணிமனை தனது பேருந்துகளில் அட்டவணையில் இயக்கும் பங்கு மிகக் குறைவு — 80-ல் 80"
+  },
+  "facts": [
+   "ALANDUR 80-ல் 80 அட்டவணையில்; CENTRAL-I 100.0%%; CENTRAL-II 100.0%%.",
+   "நகரம் முழுவதும் 4,304-ல் 3,988 பேருந்துகள் அட்டவணையில் — 35 பணிமனைகளில் 92.7%."
+  ],
+  "stats": [
+   {
+    "label": "CENTRAL-I: 98-ல் 98 அட்டவணையில்",
+    "sub": "பதிவேட்டில் இரண்டாவது குறைவு"
+   },
+   {
+    "label": "CENTRAL-II: 50-ல் 50 அட்டவணையில்",
+    "sub": "மூன்றாவது குறைவு"
+   },
+   {
+    "label": "அனைத்து 35 பணிமனைகள்: அட்டவணை ÷ வைத்திருப்பு",
+    "sub": "4,304-ல் 3,988 பேருந்துகள்"
+   }
+  ],
+  "lede": "MTC-யின் சொந்தக் கூட்டப் பதிவேடு 35 பணிமனைகளை அவை வைத்திருக்கும் பேருந்துகளில் அட்டவணையில் இயக்கும் விகிதத்தின்படி வரிசைப்படுத்துகிறது. மிகக் குறைவாக ALANDUR 100.0% (80-ல் 80), அடுத்து CENTRAL-I 100.0% (98-ல் 98) மற்றும் CENTRAL-II 100.0% (50-ல் 50) உள்ளன. நகரம் முழுவதும் 4,304-ல் 3,988 பேருந்துகள் அட்டவணையில் உள்ளன (92.7%); 316 பேருந்துகள் அட்டவணைக்கு வெளியே உள்ளன.",
+  "context": [
+   "db/official.json → fleet.latest.depots-ல் உள்ள அட்டவணை ÷ கூட்டம் என்ற விகிதத்தின்படி வரிசைப்படுத்தப்பட்டது (உருவாக்கம் 2027-01-01T05:45:27+05:30).",
+   "35 பணிமனைகள், 4,304 பேருந்துகள், 3,988 அட்டவணையில்; பதிவேட்டின் updated_on 12-10-2026 (தேதி வரிசை தெளிவற்றது).",
+   "வைத்திருந்து அட்டவணையில் இல்லாதது ≠ வேலையில்லாமல் இருப்பது: உதிரி, பழுது மற்றும் ஓட்டுநர் பற்றாக்குறை அட்டவணைக்கு வெளியே இருக்கும்.",
+   "மிகப் பெரிய பணிமனைகள் (வைத்திருப்பு/அட்டவணை): TAMBARAM 209/193, ANNANAGAR 206/191, K.K.NAGAR 203/180, ADYAR 196/184.",
+   "இந்த விகிதம் வெளியிடப்பட்ட பதிவேட்டின் எண்கணிதம்; இது ஒரு குற்றச்சாட்டு அல்ல."
+  ],
+  "method": "மூலம்: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots (Reclaim City MTC-யின் சொந்தப் பதிவேட்டிலிருந்து பிரித்தெடுத்தது; உருவாக்கம் 2027-01-01T05:45:27+05:30, பதிவேடு updated_on 12-10-2026). MTC-யின் பதிவேட்டில் வெளியிடப்பட்டபடி UngalSoththu இந்த விகிதங்களை மேற்கோள் காட்டுகிறது. தரவு CC BY 4.0."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138909043292795329"
+}
