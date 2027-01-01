@@ -1,0 +1,91 @@
+{
+ "series": "diversions",
+ "agency": "MTC",
+ "title": "DIVERSIONS",
+ "edition_no": 2,
+ "date_iso": "2027-01-01",
+ "date_label": "FRI 01 JAN 2027",
+ "time_label": "06:02 IST",
+ "cadence": "AS IT HAPPENS",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #Chennai",
+ "hero": {
+  "value": "2",
+  "label": "new GCTP diversion advisories — Lake View Road, Vanuvampet",
+  "field": "api.reclaim.city → alerts"
+ },
+ "facts": [
+  "Anna Main Road – Nesapakkam Link Road junction sewer repair: diversions 01.01.2027–05.01.2027, 5 days, K.K. Nagar.",
+  "Medavakkam Main Road gantry removal Pillar 555 to 503: diversions 01.01.2027–07.01.2027, Vanuvampet–Keelkattalai."
+ ],
+ "stats": [
+  {
+   "value": "5",
+   "label": "days of K.K. Nagar diversions",
+   "sub": "01.01.2027 to 05.01.2027",
+   "field": "api.reclaim.city → alerts[].properties.text"
+  },
+  {
+   "value": "7",
+   "label": "days of Medavakkam diversions",
+   "sub": "01.01.2027 to 07.01.2027",
+   "field": "api.reclaim.city → alerts[].properties.text"
+  },
+  {
+   "value": "555–503",
+   "label": "gantry removal pillars",
+   "sub": "separate routes for heavy and light vehicles",
+   "field": "api.reclaim.city → alerts[].properties.text"
+  }
+ ],
+ "lede": "Greater Chennai Traffic Police issued two active diversion advisories. At the Anna Main Road – Nesapakkam Link Road junction in K.K. Nagar, sewer pipeline repair means diversions for 5 days from 01.01.2027 to 05.01.2027. On Medavakkam Main Road, gantry removal between Pillar Nos. 555 and 503 means diversions from 01.01.2027 to 07.01.2027 for vehicles on the Vanuvampet–Keelkattalai routes.",
+ "context": [
+  "Source: active GCTP traffic-police advisories carried in Reclaim City's Chennai traffic API, captured 01 Jan 2027.",
+  "The K.K. Nagar advisory cites main sewer pipeline repair work; the Medavakkam advisory cites gantry removal/dismantling work and announces separate alternative routes for heavy and light vehicles.",
+  "Dates are kept as written in the police text (DD.MM.YYYY): 01.01.2027 to 05.01.2027 and 01.01.2027 to 07.01.2027.",
+  "Neither advisory states MTC route-level service impact; no bus route diversion is inferred or claimed here.",
+  "Data attribution: GCTP advisory text via reclaim.city, CC BY 4.0."
+ ],
+ "method": "Source: https://api.reclaim.city/traffic/v1/chennai/alerts (active alerts chennai_x:2138555738108899827, chennai_x:2138561971427721299; sources https://x.com/ChennaiTraffic/status/2138555738108899827 and https://x.com/ChennaiTraffic/status/2138561971427721299). GCTP advisory text via reclaim.city, CC BY 4.0. Captured 01 Jan 2027.",
+ "data_url": "https://api.reclaim.city/traffic/v1/chennai/alerts",
+ "data_label": "api.reclaim.city → alerts (reclaim.city, CC BY 4.0)",
+ "map_url": "https://ungalsoththu.github.io/series/diversions/2027-01-01/",
+ "ta": {
+  "title": "திருப்புதல்கள்",
+  "date_label": "வெள்ளி 01 ஜனவரி 2027",
+  "cadence": "நிகழும்போது",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "புதிய GCTP வழித் திருப்பு அறிவிப்புகள் — Lake View Road, Vanuvampet"
+  },
+  "facts": [
+   "Anna Main Road – Nesapakkam Link Road சந்திப்பில் கழிவுநீர் குழாய் பழுதுபணி காரணமாக 01.01.2027–05.01.2027 வரை 5 நாட்கள் K.K. Nagar-இல் வழித் திருப்பு.",
+   "Medavakkam Main Road-இல் தூண் 555 முதல் 503 வரை கேன்ட்ரி அகற்றும் பணிக்காக 01.01.2027–07.01.2027 வரை Vanuvampet–Keelkattalai வழித் திருப்பு."
+  ],
+  "stats": [
+   {
+    "label": "நாட்கள் வழித் திருப்பு",
+    "sub": "01.01.2027 முதல் 05.01.2027 வரை"
+   },
+   {
+    "label": "நாட்கள் வழித் திருப்பு",
+    "sub": "01.01.2027 முதல் 07.01.2027 வரை"
+   },
+   {
+    "label": "கேன்ட்ரி அகற்றும் தூண்கள்",
+    "sub": "கனரக மற்றும் இலகுரக வாகனங்களுக்குத் தனித் தடங்கள்"
+   }
+  ],
+  "lede": "பெருநகர சென்னை காவல்துறை இரண்டு வழித் திருப்பு அறிவிப்புகளை வெளியிட்டுள்ளது. K.K. Nagar-இல் Anna Main Road – Nesapakkam Link Road சந்திப்பில் கழிவுநீர் குழாய் பழுதுபணிக்காக 01.01.2027 முதல் 05.01.2027 வரை 5 நாட்களுக்கு வழித் திருப்பு நடைமுறையில் இருக்கும். Medavakkam Main Road-இல் தூண் எண் 555 முதல் 503 வரை கேன்ட்ரி அகற்றும் பணிக்காக 01.01.2027 முதல் 07.01.2027 வரை Vanuvampet–Keelkattalai வாகனங்களுக்கு வழித் திருப்பு அறிவிக்கப்பட்டுள்ளது.",
+  "context": [
+   "மூலம்: 01 Jan 2027 அன்று Reclaim City-யின் சென்னை போக்குவரத்து API-இல் இருந்த செயலில் உள்ள GCTP காவல்துறை அறிவிப்புகள்.",
+   "K.K. Nagar அறிவிப்பு பிரதான கழிவுநீர் குழாய் சீரமைப்பையும், Medavakkam அறிவிப்பு கேன்ட்ரி அகற்றும் பணியையும் காரணமாகக் கூறுகிறது; கனரக மற்றும் இலகுரக வாகனங்களுக்குத் தனித் தடங்கள் அறிவிக்கப்பட்டுள்ளன.",
+   "காவல்துறை எழுத்திலுள்ள தேதிகள் (DD.MM.YYYY) அப்படியே தரப்பட்டுள்ளன: 01.01.2027–05.01.2027 மற்றும் 01.01.2027–07.01.2027.",
+   "இந்த அறிவிப்புகள் MTC வழித்தடங்களின் சேவைத் தாக்கத்தைக் கூறவில்லை; எந்தப் பேருந்து வழித்தடத் தாக்கமும் ஊகிக்கப்படவில்லை.",
+   "தரவு மூலம்: GCTP அறிவிப்பு உரை reclaim.city வழியாக, CC BY 4.0."
+  ],
+  "method": "மூலம்: https://api.reclaim.city/traffic/v1/chennai/alerts (செயலில் உள்ள அறிவிப்புகள் chennai_x:2138555738108899827, chennai_x:2138561971427721299). GCTP அறிவிப்பு உரை reclaim.city வழியாக, CC BY 4.0. 01 Jan 2027 பதிவு."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138795788314525708",
+ "tweet_text": "[MTC] 🚧 DIVERSION — Lake View Road. Sewer pipeline repair at Anna Main Road – Nesapakkam Link Road junction; diversions 01.01.2027–05.01.2027 (5 days), K.K. Nagar. GCTP advisory, via reclaim.city (CC BY) #MTC #Chennai\nReceipt: https://ungalsoththu.github.io/series/diversions/2027-01-01/"
+}
