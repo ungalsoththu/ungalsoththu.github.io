@@ -1,0 +1,91 @@
+{
+  "series": "depot-ledger",
+  "agency": "MTC",
+  "title": "DEPOT LEDGER",
+  "edition_no": 3,
+  "date_iso": "2027-01-01",
+  "date_label": "FRI 01 JAN 2027",
+  "time_label": "12:45 IST",
+  "cadence": "12:45 DAILY",
+  "series_name": "MTC ACCOUNTABILITY SERIES",
+  "hashtags": "#MTC #YourCommute",
+  "hero": {
+    "kind": "subject",
+    "value": "PADIYANALLUR",
+    "label": "holds 129 buses, schedules 109 — a gap of 20",
+    "field": "db/official.json → fleet.latest.depots[PADIYANALLUR]"
+  },
+  "facts": [
+    "3rd-biggest gap of MTC's 35 depots: 20 of 129 buses off the schedule.",
+    "Largest other gap: AVADI — 196 held, 168 scheduled (28 off)."
+  ],
+  "stats": [
+    {
+      "value": "129",
+      "label": "buses held at PADIYANALLUR depot",
+      "sub": "MTC's own fleet register",
+      "field": "fleet.latest.depots[depot=PADIYANALLUR].fleet"
+    },
+    {
+      "value": "109",
+      "label": "buses on the schedule",
+      "sub": "84.5% of the depot's fleet",
+      "field": "fleet.latest.depots[depot=PADIYANALLUR].scheduled"
+    },
+    {
+      "value": "92.7%",
+      "label": "city-wide: scheduled ÷ held, all 35 depots",
+      "sub": "3,988 scheduled of 4,304 held",
+      "field": "fleet.latest.total / sum of depots"
+    }
+  ],
+  "lede": "PADIYANALLUR depot holds 129 buses and schedules 109 of them (84.5%) in MTC's own fleet register — a gap of 20, the third-biggest of the 35 depots. AVADI has the largest gap at 28 (196 held, 168 scheduled). City-wide MTC schedules 3,988 of 4,304 buses it holds (92.7%). A gap is not proof of idle buses: spares, repairs and crew shortages also sit outside the schedule.",
+  "context": [
+    "Gap = buses held in MTC's fleet register minus buses MTC schedules; 20 = 129 − 109 at PADIYANALLUR.",
+    "The register is a published fleet register, not live GPS; its updated_on field reads 12-10-2026 (date order as printed, so no exact date is asserted).",
+    "Depot names carrying '(EV - …)' are MTC's own annotations in the register; display names here strip that suffix.",
+    "Figures are as published in MTC's own register, compiled by Reclaim City in db/official.json.",
+    "Under the schedule ≠ idle: spares, overhaul and crew shortages are all outside the scheduled count."
+  ],
+  "method": "Source: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots, built 2027-01-01T05:45:27+05:30. Original source mtcbus.tn.gov.in (Reclaim City compilation). Register updated_on reads 12-10-2026 as printed; figures as published in MTC's own register, not live GPS. Data CC BY 4.0.",
+  "data_url": "https://mtc.reclaimchennai.city/db/official.json",
+  "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+  "map_url": "https://mtc.reclaimchennai.city/",
+  "ta": {
+    "title": "பணிமனைக் கணக்கு",
+    "date_label": "வெள்ளி 01 ஜனவரி 2027",
+    "cadence": "தினம் 12:45",
+    "series_name": "MTC கணக்குத் தொடர்",
+    "hero": {
+      "label": "129 பேருந்துகள் உள்ளன; அட்டவணையில் 109 — 20 வித்தியாசம்"
+    },
+    "facts": [
+      "MTC-யின் 35 பணிமனைகளில் மூன்றாவது பெரிய இருப்பு–அட்டவணை வித்தியாசம்: 129-ல் 20 வெளியே.",
+      "மிகப்பெரிய வேறு வித்தியாசம்: AVADI — 196 இருப்பு, 168 அட்டவணை (28 வெளியே)."
+    ],
+    "stats": [
+      {
+        "label": "PADIYANALLUR பணிமனையில் உள்ள பேருந்துகள்",
+        "sub": "MTC-யின் சொந்த பேருந்து பதிவேடு"
+      },
+      {
+        "label": "அட்டவணையில் உள்ள பேருந்துகள்",
+        "sub": "பணிமனை இருப்பில் 84.5%"
+      },
+      {
+        "label": "நகரம் முழுவதும்: அட்டவணை ÷ இருப்பு, 35 பணிமனைகள்",
+        "sub": "4,304 இருப்பில் 3,988 அட்டவணையில்"
+      }
+    ],
+    "lede": "PADIYANALLUR பணிமனை MTC-யின் சொந்த பேருந்து பதிவேட்டின்படி 129 பேருந்துகளை வைத்திருக்கிறது; அவற்றில் 109 மட்டும் அட்டவணையில் உள்ளன (84.5%) — 20 வித்தியாசம், 35 பணிமனைகளில் மூன்றாவது பெரியது. மிகப்பெரிய வித்தியாசம் AVADI-யில் 28 (196 இருப்பு, 168 அட்டவணை). நகரம் முழுவதும் 4,304 இருப்பில் 3,988 அட்டவணையில் உள்ளன (92.7%). வித்தியாசம் ஓய்வுப் பேருந்துகளுக்குச் சான்றல்ல; உதிரி, பழுது, ஓட்டுநர் பற்றாக்குறையும் அட்டவணைக்கு வெளியே இருக்கும்.",
+    "context": [
+      "வித்தியாசம் = பதிவேட்டில் உள்ள இருப்பு − MTC அட்டவணை; PADIYANALLUR-ல் 20 = 129 − 109.",
+      "இது நேரடி GPS தரவல்ல, வெளியிடப்பட்ட பேருந்து பதிவேடு; updated_on 12-10-2026 என அச்சில் உள்ளது (தேதி வரிசை தெளிவில்லை).",
+      "'(EV - …)' என்ற குறிப்புகள் MTC-யின் சொந்த பதிவேட்டில் உள்ளவை; இங்கு அவை நீக்கப்பட்டன.",
+      "எண்கள் MTC-யின் சொந்த பதிவேட்டில் வெளியிடப்பட்டவை; Reclaim City db/official.json-ல் தொகுத்தது.",
+      "அட்டவணையில் இல்லாதது ஓய்வு என்று அர்த்தமல்ல: உதிரி, மேற்பார்வை, ஓட்டுநர் பற்றாக்குறை அனைத்தும் அட்டவணைக்கு வெளியே."
+    ],
+    "method": "மூலம்: https://mtc.reclaimchennai.city/db/official.json → fleet.latest.depots (2027-01-01T05:45:27+05:30 கட்டப்பட்டது). அசல் மூலம் mtcbus.tn.gov.in. பதிவேட்டின் updated_on 12-10-2026 என அச்சில் உள்ளது; நேரடி GPS அல்ல, MTC-யின் சொந்த பதிவேட்டில் உள்ளவை. தரவு CC BY 4.0."
+  },
+  "tweet_url": "https://x.com/ungalsoththu/status/2138897427310522720"
+}
