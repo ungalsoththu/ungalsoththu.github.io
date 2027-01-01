@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ta"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC உறுதி vs நிறைவேற்றம் — தொடர் காப்பகம் · UngalSoththu — உங்கள் சொத்து</title>
+<meta name="description" content="AC உறுதி vs நிறைவேற்றம் தொடரின் காப்பகம் — உங்கள் சொத்து.">
+<link rel="alternate" type="text/markdown" href="https://ungalsoththu.github.io/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "AC உறுதி vs நிறைவேற்றம் — தொடர் காப்பகம்", "description": "AC உறுதி vs நிறைவேற்றம் தொடரின் காப்பகம் — உங்கள் சொத்து.", "inLanguage": "ta", "isPartOf": {"@type": "WebSite", "name": "UngalSoththu", "url": "https://ungalsoththu.github.io"}, "publisher": {"@type": "Organization", "name": "UngalSoththu", "url": "https://ungalsoththu.github.io", "logo": {"@type": "ImageObject", "url": "https://ungalsoththu.github.io/mascot.png"}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Share+Tech+Mono&family=Noto+Sans+Tamil:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ffffff;--ink:#1f2c4e;--royal:#2f4d95;--sky:#58b7d8;--skypale:#d9ecf6;
+  --orange:#d9772b;--steel:#5f6e8f;--line:#d5e0ee;--deep:#1c2a4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e9eef5}
+.canvas{width:1080px;height:1350px;position:relative;overflow:hidden;
+  background:var(--paper);color:var(--ink);font-family:'Oswald','DejaVu Sans',sans-serif;
+  outline:3px solid var(--royal);outline-offset:-14px}
+.p-grain{position:absolute;inset:0;pointer-events:none;z-index:60;opacity:.5;
+  background-image:radial-gradient(rgba(47,77,149,.05) 1px,transparent 1px);
+  background-size:4px 4px}
+.p-inner{position:absolute;inset:0 0 122px 0;padding:44px 54px 0;display:flex;flex-direction:column}
+.p-top{display:flex;justify-content:space-between;align-items:baseline;
+  font-family:'Share Tech Mono',monospace;font-size:22px;letter-spacing:5px;color:var(--steel)}
+.p-top b{color:var(--royal);font-weight:400}
+.p-sched{color:var(--royal);letter-spacing:3px;font-size:22px}
+.p-sched .dot{color:var(--orange)}
+.p-rule{height:3px;background:var(--royal);margin-top:14px}
+.p-head{margin-top:20px;display:flex;gap:26px;align-items:flex-start}
+.p-head-main{flex:1;min-width:0}
+.p-mascot{flex:0 0 auto;width:236px;position:relative;z-index:5;margin-top:-6px}
+.p-mascot img{display:block;width:236px;height:236px}
+.p-mascot .plate{border:4px solid var(--sky);border-radius:30px;background:#fff;
+  padding:6px;box-shadow:8px 10px 0 var(--skypale)}
+.p-chips{display:flex;justify-content:space-between;align-items:center}
+.p-chip{font-weight:700;font-size:24px;letter-spacing:3px;color:#fff;
+  background:var(--royal);padding:3px 16px;border-radius:6px}
+.p-ed{font-family:'Share Tech Mono',monospace;font-size:21px;letter-spacing:3px;color:var(--steel)}
+.p-title{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;line-height:.87;
+  letter-spacing:1px;color:var(--royal);margin-top:8px;max-height:330px;overflow:hidden;
+  text-shadow:5px 6px 0 var(--skypale)}
+.p-date{font-family:'Share Tech Mono',monospace;font-size:27px;letter-spacing:2px;
+  color:var(--orange);margin-top:12px}
+.p-board{--k:1;flex:1;display:flex;flex-direction:column;justify-content:space-around;
+  min-height:0;padding:8px 0 2px}
+.p-hero-num{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(250px*var(--k,1));line-height:.82;
+  color:var(--royal);letter-spacing:1px;text-shadow:8px 10px 0 var(--skypale);white-space:nowrap}
+.p-hero-num .u{font-size:calc(96px*var(--k,1));color:var(--ink);margin-left:10px;letter-spacing:0}
+.p-hero-label{font-weight:500;font-size:calc(34px*var(--k,1));letter-spacing:1.5px;color:var(--ink);
+  margin-top:calc(22px*var(--k,1))}
+/* v2 — subject hero: a route / depot / stop name, auto-fit by JS */
+.p-hero-num.subj{display:block;max-height:190px;overflow:hidden;white-space:nowrap;
+  font-size:170px;line-height:.92}
+.p-hero.subj .p-hero-label{font-weight:600;font-size:calc(40px*var(--k,1));margin-top:calc(16px*var(--k,1));line-height:1.2;
+  letter-spacing:.5px}
+.p-hero.subj .p-hero-label.ta-f{letter-spacing:0;font-weight:700;font-size:calc(34px*var(--k,1));line-height:1.4}
+/* v2 — public-facing facts straight from the lede */
+.p-facts{display:flex;flex-direction:column;gap:calc(8px*var(--k,1));margin-top:calc(16px*var(--k,1));padding-left:18px;
+  border-left:6px solid var(--orange)}
+.p-facts p{font-weight:500;font-size:calc(28px*var(--k,1));line-height:1.25;color:var(--ink);letter-spacing:.2px}
+.p-facts p.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:calc(26px*var(--k,1));
+  line-height:1.4;letter-spacing:0;font-weight:600}
+.p-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(22px*var(--k,1));
+  border-top:2px dashed #b9cfe4;padding-top:calc(18px*var(--k,1))}
+.p-stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:calc(70px*var(--k,1));line-height:1;
+  color:var(--royal);letter-spacing:1px}
+.p-stat .v .u{font-size:calc(32px*var(--k,1));font-family:'Oswald';font-weight:600;color:var(--steel);
+  margin-left:6px;letter-spacing:1px}
+.p-stat .l{font-weight:500;font-size:calc(23px*var(--k,1));line-height:1.18;color:var(--ink);margin-top:calc(6px*var(--k,1))}
+.p-stat .s{font-family:'Share Tech Mono',monospace;font-size:calc(19px*var(--k,1));color:#a1520f;
+  margin-top:calc(5px*var(--k,1));letter-spacing:.3px;line-height:1.2}
+.p-foot{display:flex;align-items:center;gap:24px;margin-top:14px}
+.p-qr{border:4px solid var(--royal);border-radius:14px;padding:10px;line-height:0;
+  flex:0 0 auto;background:#fff}
+.p-qr img{width:182px;height:182px;display:block;image-rendering:pixelated}
+.p-links{flex:1;min-width:0}
+.p-k{font-family:'Share Tech Mono',monospace;font-size:19px;letter-spacing:3px;color:var(--steel)}
+.p-hash{font-family:'Share Tech Mono',monospace;font-size:26px;letter-spacing:2px;
+  color:var(--royal);margin-top:8px}
+.p-tag{font-family:'Share Tech Mono',monospace;font-size:17px;letter-spacing:2px;
+  color:var(--steel);margin-top:10px}
+.p-tag b{color:var(--orange);font-weight:400}
+.p-band{position:absolute;left:0;right:0;bottom:0;height:118px;background:var(--deep);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;
+  z-index:20;text-align:center;padding:0 30px}
+.p-band .url{font-weight:600;font-size:31px;line-height:1;color:#fff;letter-spacing:.5px;
+  word-break:break-all;white-space:nowrap}
+.p-band .src{font-family:'Share Tech Mono',monospace;font-size:18px;letter-spacing:.6px;
+  color:#9fc3e8;white-space:nowrap}
+.p-band .src b{color:#fff;font-weight:400}
+.p-band .src .ta{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:19px;
+  color:var(--sky);font-weight:700;margin-left:14px}
+.p-anim{animation:p-rise .55s cubic-bezier(.2,.7,.2,1) both}
+.p-d1{animation-delay:.04s}.p-d2{animation-delay:.10s}.p-d3{animation-delay:.16s}
+.p-d4{animation-delay:.24s}.p-d5{animation-delay:.32s}
+@keyframes p-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+html.still .p-anim{animation:none !important}
+@media (prefers-reduced-motion:reduce){.p-anim{animation:none !important}}
+/* --- Tamil edition (poster-ta / ta pages): Anton has no Tamil glyphs -> Noto Sans Tamil --- */
+.p-title.ta-t{font-family:'Noto Sans Tamil','Lohit Tamil','DejaVu Sans',sans-serif;
+  font-weight:900;line-height:1.3;letter-spacing:0;text-shadow:4px 5px 0 var(--skypale);
+  max-height:348px}
+.ta-f{font-family:'Noto Sans Tamil','Lohit Tamil','DejaVu Sans',sans-serif}
+.p-top .ta-ser{font-family:'Noto Sans Tamil','Lohit Tamil',sans-serif;font-size:20px;
+  letter-spacing:0;font-weight:700}
+.p-ed.ta-f{letter-spacing:0}
+.p-date.ta-f{letter-spacing:0}
+.p-hero-label.ta-f{letter-spacing:0;font-weight:600;line-height:1.35}
+.p-stat .l.ta-f{letter-spacing:0;line-height:1.32;font-size:calc(23px*var(--k,1));margin-top:calc(6px*var(--k,1))}
+.p-k.ta-f{letter-spacing:0;font-weight:600;font-size:21px;line-height:1.3}
+.p-tag.ta-f{letter-spacing:0}
+.p-band .src.ta-f{letter-spacing:0}
+</style>
+<style>
+:root{--paper:#ffffff;--ink:#1f2c4e;--royal:#2f4d95;--sky:#58b7d8;--skypale:#d9ecf6;
+  --orange:#d9772b;--steel:#5f6e8f;--line:#d5e0ee;--deep:#1c2a4a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#eef3f9;color:var(--ink);
+  font-family:'Oswald','DejaVu Sans',sans-serif;line-height:1.55}
+a{color:var(--royal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
+nav.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:20px 0 16px;border-bottom:2px solid var(--royal);flex-wrap:wrap;
+  font-family:'Share Tech Mono',monospace;font-size:15px;letter-spacing:2px}
+nav.top .brand{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:12px}
+nav.top .brand img{width:44px;height:44px;border-radius:10px;border:2px solid var(--sky);
+  background:#fff;display:block}
+nav.top .brand b{color:var(--royal);font-weight:400}
+nav.top .links{display:flex;gap:18px;flex-wrap:wrap}
+nav.top .links a{text-decoration:none}
+nav.top .links a:hover{text-decoration:underline}
+.stage{width:100%;max-width:1080px;margin:26px auto 0;position:relative;overflow:hidden;filter:drop-shadow(0 14px 30px rgba(31,44,78,.18))}
+.stage .canvas{transform-origin:top left}
+.stage-note{max-width:1080px;margin:12px auto 0;font-family:'Share Tech Mono',monospace;
+  font-size:13px;letter-spacing:1px;color:var(--steel);text-align:center}
+article.receipt{max-width:820px;margin:46px auto 0;background:var(--paper);
+  border:1px solid var(--line);border-radius:14px;padding:30px 34px 34px}
+.kicker{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
+  color:var(--orange);text-transform:uppercase}
+h1.head{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:46px;
+  line-height:1.05;color:var(--royal);margin:10px 0 14px;letter-spacing:.5px;
+  text-shadow:3px 4px 0 var(--skypale)}
+.lede{font-size:22px;font-weight:500;color:var(--ink);margin:0 0 8px}
+.lede-fact{font-size:19px;font-weight:600;color:var(--ink);margin:0 0 8px;
+  border-left:4px solid var(--orange);padding-left:12px}
+h2.sec{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
+  text-transform:uppercase;color:var(--orange);margin:36px 0 10px;
+  border-top:1px solid var(--line);padding-top:16px}
+table.fig{width:100%;border-collapse:collapse;margin-top:6px;font-size:17px}
+table.fig th{text-align:left;font-family:'Share Tech Mono',monospace;font-size:12px;
+  letter-spacing:1.5px;color:var(--steel);font-weight:400;text-transform:uppercase;
+  padding:6px 10px 6px 0;border-bottom:2px solid var(--sky)}
+table.fig td{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);
+  vertical-align:top;font-weight:500}
+table.fig td.v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:30px;color:var(--royal);
+  white-space:nowrap;letter-spacing:.5px}
+table.fig td.v .u{font-family:'Oswald';font-size:15px;color:var(--steel);margin-left:4px}
+table.fig td.f{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--steel);
+  word-break:break-word}
+ul.ctx{padding-left:20px;margin:8px 0 0;font-weight:500;font-size:17px}
+ul.ctx li{padding:4px 0}
+p.method{font-size:16px;color:var(--steel);font-weight:400;max-width:70ch}
+ul.links{list-style:none;margin:8px 0 0;padding:0}
+ul.links li{padding:7px 0;border-bottom:1px solid var(--line);font-size:17px}
+ul.links li a{word-break:break-all}
+ul.links .tag{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:1.5px;
+  color:var(--steel);display:inline-block;min-width:120px;text-transform:uppercase}
+ul.links code{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--steel);
+  word-break:break-all}
+ul.editions{list-style:none;margin:8px 0 0;padding:0}
+ul.editions li{padding:8px 0;border-bottom:1px solid var(--line);font-size:17px;
+  display:flex;gap:14px;align-items:baseline}
+ul.editions .d{font-family:'Share Tech Mono',monospace;color:var(--steel);font-size:14px;
+  min-width:120px}
+ul.editions a{text-decoration:none}
+ul.editions a:hover{text-decoration:underline}
+ul.editions .cur{color:var(--ink);font-weight:600}
+footer.site{margin-top:56px;background:var(--deep);border-radius:14px;padding:22px 26px;
+  font-size:14px;color:#9fc3e8;font-weight:400}
+footer.site a{color:#fff}
+footer.site .ta-line{color:var(--sky);font-weight:700;margin-top:6px}
+/* --- hub / series index pages --- */
+.hub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;
+  margin-top:26px}
+.hub-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;display:block;border-top:5px solid var(--sky)}
+.hub-card:hover{border-color:var(--royal)}
+.hub-card .tag{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:2px;
+  color:var(--orange)}
+.hub-card h3{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:28px;
+  color:var(--royal);letter-spacing:.5px;margin:6px 0 4px;text-shadow:2px 3px 0 var(--skypale)}
+.hub-card p{font-size:14px;color:var(--steel);margin:0}
+.hub-card .meta{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--steel);
+  margin-top:10px;letter-spacing:1px}
+.hub-mascot{display:flex;justify-content:flex-end;margin-top:-8px}
+.hub-mascot img{width:120px;height:120px;border-radius:24px;border:3px solid var(--sky);
+  background:#fff;box-shadow:6px 8px 0 var(--skypale)}
+</style>
+<style>body,h1.head,h2.sec,.lede,article.receipt,nav.top,footer.site,ul.ctx,ul.links,ul.editions,p.method,table.fig td,.stage-note{font-family:'Noto Sans Tamil','Oswald','DejaVu Sans',sans-serif}
+h1.head{font-weight:900}
+table.fig td.v{font-family:'Anton','DejaVu Sans',sans-serif}
+nav.top .brand{font-family:'Share Tech Mono',monospace}</style>
+</head><body><div class="wrap">
+<nav class="top">
+  <a class="brand" href="/"><img src="../../mascot.png" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
+  <div class="links"><a href="../"><b>English →</b></a><a href="https://ungalsoththu.github.io/series/ta/">எல்லாத் தொடர்கள்</a><a href="https://ungalsoththu.github.io/daily-briefs/">தினசரி சுருக்கம்</a>
+  <a href="https://x.com/UngalSoththu">@UngalSoththu ↗</a></div>
+</nav>
+<div class="kicker" style="margin-top:26px">[MTC] · FRI 18:30</div>
+<h1 class="head">AC உறுதி vs நிறைவேற்றம்</h1>
+<p class="lede">அட்டவணையில் இருந்த AC பேருந்துகள் vs உண்மையில் வந்தவை.</p>
+<h2 class="sec">பதிப்புகள் — புதியது முதலில்</h2>
+<ul class="editions"><li><span class="d">2027-01-01 · 18:30 IST</span><a href="https://ungalsoththu.github.io/series/ac-promise/2027-01-01/ta/">AC உறுதி vs நிறைவேற்றம் — 711 GPS-இல் AC பேருந்து தென்படாத அட்டவணைப் புறப்பாடுகள்</a></li></ul>
+<p class="method">ஒவ்வொரு பதிப்பும் <a href="https://mtc.reclaimchennai.city/data/mtc_ac_official.json">mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)</a> தரவிலிருந்து உருவாக்கப்படுகிறது. மூலம்: reclaim.city (CC BY 4.0).</p>
+<footer class="site">
+  <div>Part of the <a href="https://ungalsoththu.github.io/">UngalSoththu desk</a> (உங்கள் சொத்து) · கண்காணிப்பு, ஆதரவல்ல. ஒவ்வொரு எண்ணும் மூலத்துடன். பயணிகளின் தனிப்பட்ட தரவு இல்லை.</div><div class="ta-line">பொதுப் போக்குவரத்து ஒரு பொதுச் சொத்து. இது உங்கள் சொத்து.</div>
+</footer></div></body></html>

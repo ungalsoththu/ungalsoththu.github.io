@@ -1,0 +1,90 @@
+{
+ "series": "ac-promise",
+ "agency": "MTC",
+ "title": "AC PROMISE vs DELIVERY",
+ "edition_no": 1,
+ "date_iso": "2027-01-01",
+ "date_label": "FRI 01 JAN 2027",
+ "time_label": "18:30 IST",
+ "cadence": "FRI 18:30",
+ "series_name": "MTC ACCOUNTABILITY SERIES",
+ "hashtags": "#MTC #YourData",
+ "hero": {
+  "value": "711",
+  "label": "promised AC departures with no AC bus seen on GPS",
+  "field": "data/mtc_ac_official.json → summary[*].unmatched"
+ },
+ "facts": [
+  "2,693 AC departures promised; 1,272 seen running as timetabled.",
+  "26.4% had no AC bus seen on GPS; 101E promised 80, matched 0."
+ ],
+ "stats": [
+  {
+   "value": "2,693",
+   "label": "official AC departures",
+   "sub": "timetable edition 2026-09-28",
+   "field": "data/mtc_ac_official.json → departures; summary[*].official sum"
+  },
+  {
+   "value": "1,272",
+   "label": "matched AC departures",
+   "sub": "seen running as timetabled",
+   "field": "data/mtc_ac_official.json → summary[*].matched sum"
+  },
+  {
+   "value": "101E",
+   "label": "worst route (≥10 promised)",
+   "sub": "80 promised, 0 matched",
+   "field": "data/mtc_ac_official.json → summary['101E'].official / .matched / .unmatched"
+  }
+ ],
+ "lede": "MTC's own AC timetable (edition 28 Sep 2026) lists 2,693 AC departures. GPS matching found 1,272 running as timetabled and 711 with no AC bus seen on the scheduled run — 26.4%. Among routes with at least 10 promised departures, 101E was worst: 80 promised, 0 matched.",
+ "context": [
+  "\"Matched\" means an AC bus was seen by GPS on that route, ends and scheduled slot; 1,272 of 2,693 departures met that test.",
+  "\"Unmatched\" (711) means no AC bus was seen on GPS for that promised departure — it does not prove the bus never ran.",
+  "GPS matching can miss buses with no working tracker, so unmatched is a lower bound on non-delivery, not a headcount of cancelled trips.",
+  "The timetable edition is 28 Sep 2026, parsed by Reclaim City from mtcbus.tn.gov.in/acservice.pdf; other categories (moved, retiered, other ends/routes) are counted separately.",
+  "Measured, not alleged: this compares MTC's published AC timetable against GPS observations, with no claim about intent."
+ ],
+ "method": "Source: https://mtc.reclaimchennai.city/data/mtc_ac_official.json (parsed by Reclaim City from MTC's AC timetable edition 2026-09-28, https://mtcbus.tn.gov.in/uploads/pdfs/acservice.pdf). GPS-matched, not MTC claims. Data CC BY 4.0.",
+ "data_url": "https://mtc.reclaimchennai.city/data/mtc_ac_official.json",
+ "data_label": "mtc.reclaimchennai.city (reclaim.city, CC BY 4.0)",
+ "map_url": "https://mtc.reclaimchennai.city/",
+ "ta": {
+  "title": "AC உறுதி vs நிறைவேற்றம்",
+  "date_label": "வெள்ளி 01 ஜனவரி 2027",
+  "cadence": "வெள்ளி 18:30",
+  "series_name": "MTC கணக்கத் தொடர்",
+  "hero": {
+   "label": "GPS-இல் AC பேருந்து தென்படாத அட்டவணைப் புறப்பாடுகள்"
+  },
+  "facts": [
+   "2,693 AC புறப்பாடுகள் அட்டவணையில்; 1,272 அப்படியே GPS-இல் காணப்பட்டன.",
+   "26.4%-க்கு AC பேருந்து தென்படவில்லை; 101E: 80 உறுதி, 0 பொருத்தம்."
+  ],
+  "stats": [
+   {
+    "label": "அதிகாரபூர்வ AC புறப்பாடுகள்",
+    "sub": "அட்டவணை 2026-09-28"
+   },
+   {
+    "label": "பொருத்தமான புறப்பாடுகள்",
+    "sub": "அட்டவணைப்படி GPS-இல் காணப்பட்டவை"
+   },
+   {
+    "label": "மோசமான வழித்தடம் (≥10)",
+    "sub": "80 உறுதி, 0 பொருத்தம்"
+   }
+  ],
+  "lede": "MTC-யின் சொந்த AC அட்டவணை (28 Sep 2026) 2,693 AC புறப்பாடுகளைப் பட்டியலிடுகிறது. GPS பொருத்தத்தில் 1,272 அட்டவணைப்படி ஓடுவது காணப்பட்டது; 711 புறப்பாடுகளில் AC பேருந்து தென்படவில்லை — 26.4%. குறைந்தது 10 புறப்பாடுகள் உள்ள வழித்தடங்களில் 101E மோசமானது: 80 உறுதி, 0 பொருத்தம்.",
+  "context": [
+   "\"பொருத்தம்\" என்பது அந்த வழித்தடம், முனையங்கள் மற்றும் நேரத்தில் AC பேருந்து GPS-இல் காணப்பட்டதைக் குறிக்கிறது; 2,693-இல் 1,272 பொருந்தின.",
+   "\"பொருத்தமற்றது\" (711) என்பது GPS-இல் AC பேருந்து தென்படவில்லை என்பதே; பேருந்து ஓடவில்லை என நிரூபிக்கிறதல்ல.",
+   "GPS-இல் பொருத்துதல் தவறவிடலாம் (டிராக்கர் இல்லாத பேருந்துகள்); எனவே 711 என்பது குறைந்த அளவு மதிப்பீடு.",
+   "அட்டவணைப் பதிப்பு 28 Sep 2026; mtcbus.tn.gov.in/acservice.pdf-ஐ Reclaim City பார்ச் செய்தது. மாற்றப்பட்ட/வேறு முனைப் புறப்பாடுகள் தனியே கணக்கிடப்பட்டன.",
+   "அளந்தது, குற்றம் சாட்டவில்லை: MTC அட்டவணையும் GPS அவதானிப்பும் ஒப்பிடப்பட்டுள்ளன; நோக்கம் பற்றி கூறப்படவில்லை."
+  ],
+  "method": "மூலம்: https://mtc.reclaimchennai.city/data/mtc_ac_official.json (Reclaim City பார்ச் செய்த MTC AC அட்டவணை, பதிப்பு 2026-09-28; https://mtcbus.tn.gov.in/uploads/pdfs/acservice.pdf). GPS-அளவீடு, MTC கூற்று அல்ல. தரவு CC BY 4.0."
+ },
+ "tweet_url": "https://x.com/ungalsoththu/status/2138984737674789246"
+}

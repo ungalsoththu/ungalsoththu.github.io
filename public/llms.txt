@@ -22,7 +22,7 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 - [llms.txt](https://ungalsoththu.github.io/llms.txt): this machine-readable index (also at /llms.txt).
 
 ## Data series (Reclaim City)
-- AC PROMISE vs DELIVERY (MTC, FRI 18:30) — Scheduled AC departures vs buses that showed. No edition published yet.
+- [AC PROMISE vs DELIVERY](https://ungalsoththu.github.io/series/ac-promise/) (MTC, FRI 18:30) — Scheduled AC departures vs buses that showed. [தமிழ்](https://ungalsoththu.github.io/series/ac-promise/ta/) Latest edition 2027-01-01: [EN](https://ungalsoththu.github.io/series/ac-promise/2027-01-01/) · [TA](https://ungalsoththu.github.io/series/ac-promise/2027-01-01/ta/). Published editions: 2027-01-01 (AC PROMISE vs DELIVERY).
 - [BUNCHING CAPITAL](https://ungalsoththu.github.io/series/bunching-capital/) (MTC, WED 20:00) — Where MTC buses catch each other — bunched pairs by stop. [தமிழ்](https://ungalsoththu.github.io/series/bunching-capital/ta/) Latest edition 2026-12-30: [EN](https://ungalsoththu.github.io/series/bunching-capital/2026-12-30/) · [TA](https://ungalsoththu.github.io/series/bunching-capital/2026-12-30/ta/). Published editions: 2026-12-30 (BUNCHING CAPITAL).
 - [DEPOT LEAGUE](https://ungalsoththu.github.io/series/depot-league/) (MTC, 1st, MONTHLY 13:30) — All 35 depots ranked: scheduled buses vs fleet held. [தமிழ்](https://ungalsoththu.github.io/series/depot-league/ta/) Latest edition 2027-01-01: [EN](https://ungalsoththu.github.io/series/depot-league/2027-01-01/) · [TA](https://ungalsoththu.github.io/series/depot-league/2027-01-01/ta/). Published editions: 2027-01-01 (DEPOT LEAGUE).
 - [DEPOT LEDGER](https://ungalsoththu.github.io/series/depot-ledger/) (MTC, 12:45 DAILY) — One MTC depot a day, from MTC's own fleet register. [தமிழ்](https://ungalsoththu.github.io/series/depot-ledger/ta/) Latest edition 2027-01-01: [EN](https://ungalsoththu.github.io/series/depot-ledger/2027-01-01/) · [TA](https://ungalsoththu.github.io/series/depot-ledger/2027-01-01/ta/). Published editions: 2027-01-01 (DEPOT LEDGER), 2026-12-31 (DEPOT LEDGER), 2026-12-30 (DEPOT LEDGER).
@@ -172,6 +172,7 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 - [2026-09-09](https://ungalsoththu.github.io/daily-briefs/2026-09-09-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-09-09-daily-transit-brief.html)
 
 ### All series editions
+- AC PROMISE vs DELIVERY 2027-01-01: [AC PROMISE vs DELIVERY](https://ungalsoththu.github.io/series/ac-promise/2027-01-01/) · [தமிழ்](https://ungalsoththu.github.io/series/ac-promise/2027-01-01/ta/)
 - BUNCHING CAPITAL 2026-12-30: [BUNCHING CAPITAL](https://ungalsoththu.github.io/series/bunching-capital/2026-12-30/) · [தமிழ்](https://ungalsoththu.github.io/series/bunching-capital/2026-12-30/ta/)
 - DAILY TRANSIT BRIEF 2027-01-01: [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/2027-01-01/) · [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/2027-01-01/ta/)
 - DAILY TRANSIT BRIEF 2026-12-31: [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/2026-12-31/) · [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/2026-12-31/ta/)
