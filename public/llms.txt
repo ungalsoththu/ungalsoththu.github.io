@@ -39,9 +39,10 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 - SLOWEST CORRIDOR (MTC, MON 09:45) — Worst stretch and bunching of the week. No edition published yet.
 - [TENDER WATCH](https://ungalsoththu.github.io/series/tender-watch/) (CUMTA · MTC · CMRL · CMDA, 18:45 DAILY) — New tenders from the four Chennai transport agencies. [தமிழ்](https://ungalsoththu.github.io/series/tender-watch/ta/) Latest edition 2026-12-31: [EN](https://ungalsoththu.github.io/series/tender-watch/2026-12-31/) · [TA](https://ungalsoththu.github.io/series/tender-watch/2026-12-31/ta/). Published editions: 2026-12-31 (TENDER WATCH), 2026-12-30 (TENDER WATCH), 2026-12-29 (TENDER WATCH).
 - TIMETABLE TRUTH (MTC, MON 20:00) — How many MTC buses actually ran on time — GPS vs the timetable. No edition published yet.
-- [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/) (CHENNAI TRANSIT, 09:00 DAILY) — The last 24 hours of Chennai / Tamil Nadu transit news — one sourced round-up, summarised on a poster. [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/ta/) Latest edition 2026-12-31: [EN](https://ungalsoththu.github.io/series/daily-brief/2026-12-31/) · [TA](https://ungalsoththu.github.io/series/daily-brief/2026-12-31/ta/). Published editions: 2026-12-31 (DAILY TRANSIT BRIEF), 2026-12-30 (DAILY TRANSIT BRIEF).
+- [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/) (CHENNAI TRANSIT, 09:00 DAILY) — The last 24 hours of Chennai / Tamil Nadu transit news — one sourced round-up, summarised on a poster. [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/ta/) Latest edition 2027-01-01: [EN](https://ungalsoththu.github.io/series/daily-brief/2027-01-01/) · [TA](https://ungalsoththu.github.io/series/daily-brief/2027-01-01/ta/). Published editions: 2027-01-01 (DAILY TRANSIT BRIEF), 2026-12-31 (DAILY TRANSIT BRIEF), 2026-12-30 (DAILY TRANSIT BRIEF).
 
 ## Latest daily transit briefs
+- [2027-01-01 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2027-01-01-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2027-01-01-daily-transit-brief.html)
 - [2026-12-31 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-31-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-31-daily-transit-brief.html)
 - [2026-12-30 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-30-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-30-daily-transit-brief.html)
 - [2026-12-29 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-29-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-29-daily-transit-brief.html)
@@ -55,7 +56,6 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 - [2026-12-11 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-11-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-11-daily-transit-brief.html)
 - [2026-12-10 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-10-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-10-daily-transit-brief.html)
 - [2026-12-09 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-09-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-09-daily-transit-brief.html)
-- [2026-12-08 brief — markdown](https://ungalsoththu.github.io/daily-briefs/2026-12-08-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-08-daily-transit-brief.html)
 
 ## Weekly grievance-redress audits
 - [🚌 Weekly India Transit Grievance Redressal Audit — markdown](https://ungalsoththu.github.io/grm-weekly/2026-12-05-transit-grm-weekly-india.md) · [HTML](https://ungalsoththu.github.io/grm-weekly/2026-12-05-transit-grm-weekly-india.html)
@@ -68,6 +68,7 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 
 ## Optional
 ### All daily briefs (markdown + HTML)
+- [2027-01-01](https://ungalsoththu.github.io/daily-briefs/2027-01-01-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2027-01-01-daily-transit-brief.html)
 - [2026-12-31](https://ungalsoththu.github.io/daily-briefs/2026-12-31-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-31-daily-transit-brief.html)
 - [2026-12-30](https://ungalsoththu.github.io/daily-briefs/2026-12-30-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-30-daily-transit-brief.html)
 - [2026-12-29](https://ungalsoththu.github.io/daily-briefs/2026-12-29-daily-transit-brief.md) · [HTML](https://ungalsoththu.github.io/daily-briefs/2026-12-29-daily-transit-brief.html)
@@ -172,6 +173,7 @@ Canonical site: https://ungalsoththu.github.io/ · Tamil hub: https://ungalsotht
 
 ### All series editions
 - BUNCHING CAPITAL 2026-12-30: [BUNCHING CAPITAL](https://ungalsoththu.github.io/series/bunching-capital/2026-12-30/) · [தமிழ்](https://ungalsoththu.github.io/series/bunching-capital/2026-12-30/ta/)
+- DAILY TRANSIT BRIEF 2027-01-01: [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/2027-01-01/) · [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/2027-01-01/ta/)
 - DAILY TRANSIT BRIEF 2026-12-31: [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/2026-12-31/) · [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/2026-12-31/ta/)
 - DAILY TRANSIT BRIEF 2026-12-30: [DAILY TRANSIT BRIEF](https://ungalsoththu.github.io/series/daily-brief/2026-12-30/) · [தமிழ்](https://ungalsoththu.github.io/series/daily-brief/2026-12-30/ta/)
 - DEPOT LEDGER 2026-12-31: [DEPOT LEDGER](https://ungalsoththu.github.io/series/depot-ledger/2026-12-31/) · [தமிழ்](https://ungalsoththu.github.io/series/depot-ledger/2026-12-31/ta/)

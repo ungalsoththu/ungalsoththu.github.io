@@ -1,0 +1,99 @@
+{
+  "series": "daily-brief",
+  "agency": "CHENNAI TRANSIT",
+  "title": "DAILY TRANSIT BRIEF",
+  "edition_no": 3,
+  "date_iso": "2027-01-01",
+  "date_label": "FRI 01 JAN 2027",
+  "time_label": "09:00 IST",
+  "cadence": "09:00 DAILY",
+  "series_name": "CHENNAI TRANSIT DAILY",
+  "hashtags": "#ChennaiTransit",
+  "hero": {
+    "value": "13",
+    "unit": "trains",
+    "label": "Chennai suburban services get revised timings from Jan 1"
+  },
+  "facts": [
+    "CMRL links Phase 2 corridors 4 and 5 across a 3.6-km double-decker viaduct.",
+    "MTC bus crash on Radial Road kills 2; 108 buses held back for safety checks."
+  ],
+  "stats": [
+    {
+      "value": "7",
+      "unit": "min",
+      "label": "Peak Blue/Green Line metro headway on Jan 1",
+      "sub": "[CMRL] LiveChennai, 31 Dec",
+      "field": "https://www.livechennai.com/detailnews.asp?catid=&newsid=86084"
+    },
+    {
+      "value": "5.2",
+      "unit": "km",
+      "label": "TIDCO Aero-Link DPR to Terminal 5",
+      "sub": "[CMDA] DT Next, 31 Dec",
+      "field": "https://www.dtnext.in/news/tamilnadu/tidco-seeks-dpr-for-six-lane-airport-link-along-adyar-as-t5-expansion-gathers-pace"
+    },
+    {
+      "value": "7",
+      "unit": "days",
+      "label": "Medavakkam bus diversion through Jan 7",
+      "sub": "[MTC] Zee News Tamil, 1 Jan",
+      "field": "https://zeenewstamil.com/chennai/article-chennai-traffic-diversion-on-medavakkam-kk-nagar-areas-till-january-7th-check-the-changes-routes-27085"
+    }
+  ],
+  "lede": "Southern Railway's Chennai Division revised timings for 13 suburban trains from January 1 across the Arakkonam, Sullurupeta and Chengalpattu corridors, the latest disruption for commuters whose rail network remains chronically underinvested. CMRL completed a service connection between Phase 2 Corridors 4 and 5 on its 3.6-km double-decker viaduct and will run a Sunday timetable on New Year's Day, with trains every 7 minutes at peak on Blue and Green Lines. On the road, an MTC bus crash on Radial Road killed two and prompted 108 bus safety checks, while a gantry removal diverts Medavakkam-area buses through January 7. TIDCO invited DPR bids for a 5.2-km elevated Aero-Link to the proposed Terminal 5, including a study of metro connectivity between terminals.",
+  "context": [
+    "[SR] 13 suburban train timings revised from 1 Jan 2027 on Central–Arakkonam (6), Central–Sullurupeta (6) and Beach–Chengalpattu–Tirumalpur (1) after mail/express timetable change; e.g. 66000 Avadi–MMC shifted 4:30 AM to 3:50 AM. — LiveChennai, 1 Jan 2027 https://www.livechennai.com/detailnews.asp?catid=&newsid=86093",
+    "[CMRL] Service connection completed between Phase 2 Corridors 4 and 5 on the double-decker viaduct: four turnouts at Corridor 4 level, 3.8% ramp, two scissor crossovers on upper deck; Corridor 5 upper deck runs 3.6 km over 4 stations; Corridor 4 passenger service Poonamallee Bypass–Vadapalani ~15 km. — The Hindu, 31 Dec 2026 https://www.thehindu.com/news/cities/chennai/cmrl-completes-double-decker-viaduct-link-between-metro-rail-corridors-4-and-5/article71876604.ece",
+    "[MTC] Bus ADK 394 on route 91-B (Thiruvanmiyur–Pallikaranai) hit 2 pedestrians on Radial Road near Pallikaranai at ~7 am on 31 Dec after driver suffered a seizure; 2 dead, 3 injured, 13 vehicles damaged; MTC says 108 buses were checked for fitness on 31 Dec; 2025 had 4,108 bus accidents with 495 fatalities, 2026 to date 3,960 accidents and 536 fatalities. — Zee News Tamil, 1 Jan 2027 https://zeenewstamil.com/chennai/article-chennai-pallikarani-mtc-bus-accident-2-dies-several-injured-after-driver-suffers-sudden-seizure-27086",
+    "[CMRL] Sunday timetable on 1 Jan 2027 across all three corridors: Blue/Green 5 am–11 pm, trains every 10 min (5 am–12 pm), 7 min (12 pm–8 pm), 10 min (8 pm–10 pm), 15 min (10 pm–11 pm); Yellow Line (Poonamallee Bypass–Vadapalani) 7 am–9 pm every 15 min. — LiveChennai, 31 Dec 2026 https://www.livechennai.com/detailnews.asp?catid=&newsid=86084",
+    "[CMDA] TIDCO invited consultant bids for TEFS/DPR for six-lane elevated 5.2-km Aero-Link along Adyar linking Chennai–Tambaram Bypass to proposed Terminal 5; study will examine ORR extension and metro connectivity between T5 and T1–T4; airport handles ~470 aircraft movements/day and 84 parking stands, half north of primary runway; T5 planned for 2 crore passengers/year. — DT Next, 31 Dec 2026 https://www.dtnext.in/news/tamilnadu/tidco-seeks-dpr-for-six-lane-airport-link-along-adyar-as-t5-expansion-gathers-pace",
+    "[MTC] Gantry removal between pillar 555 and 503 on Medavakkam Main Road (L&T metro work) forces bus diversions 1–7 Jan 2027 for KK Nagar, Medavakkam and Vanuvampet routes; light vehicles restricted between pillars 503 and 520; MRTS 100-ft road approaches closed. — Zee News Tamil, 1 Jan 2027 https://zeenewstamil.com/chennai/article-chennai-traffic-diversion-on-medavakkam-kk-nagar-areas-till-january-7th-check-the-changes-routes-27085",
+    "[MTC] Dinamalar reports 2 dead, 3 injured after a city bus burst a tyre and collided with 3 cars and 15 two-wheelers on the Pallikaranai–Thiruvanmiyur stretch; 35-year-old driver S. Arun Kumar died; 17 vehicles damaged. — Dinamalar, 31 Dec 2026 https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/two-killed-3-injured-as-city-bus-bursts-tyre-collides-head-on-3-cars-15-bikes-electric-pole-damaged/4418833"
+  ],
+  "method": "Compiled from published news reports for the 24 hours to 1 Jan 2027; every item carries publication + date + link. Reported claims are attributed to the publisher. No rider personal data. UngalSoththu monitors, does not endorse.",
+  "data_url": "https://ungalsoththu.github.io/daily-briefs/",
+  "data_label": "daily transit brief archive — every item sourced",
+  "tweet_url": "https://x.com/ungalsoththu/status/2138842328043229468",
+  "edition_url": "https://ungalsoththu.github.io/series/daily-brief/2027-01-01/",
+  "ta": {
+    "title": "தினசரி போக்குவரத்து",
+    "date_label": "வெள்ளி 01 ஜனவரி 2027",
+    "cadence": "தினம் 09:00",
+    "series_name": "சென்னை போக்குவரத்து தினசரி",
+    "hero": {
+      "label": "ஜனவரி 1 முதல் 13 புறநகர் ரயில்களின் நேரம் மாற்றம்"
+    },
+    "facts": [
+      "CMRL கட்டம் II காரிடார்கள் 4, 5-ஐ 3.6 கி.மீ. இரட்டை அடுக்கு பாலத்தில் இணைத்தது.",
+      "ரேடியல் சாலை MTC விபத்தில் 2 பேர் உயிரிழப்பு; 108 பேருந்துகள் சோதிக்கப்பட்டன."
+    ],
+    "stats": [
+      {
+        "label": "ஜன. 1 நீல/பச்சை வரி உச்ச இடைவெளி",
+        "sub": "[CMRL] LiveChennai, 31 Dec"
+      },
+      {
+        "label": "T5-க்கு TIDCO 5.2 கி.மீ. ஏரோ-லிங்க் DPR",
+        "sub": "[CMDA] DT Next, 31 Dec"
+      },
+      {
+        "label": "மேடவாக்கம் பேருந்து திருப்பம் ஜன. 7 வரை",
+        "sub": "[MTC] Zee News Tamil, 1 Jan"
+      }
+    ],
+    "lede": "தெற்கு ரயில்வே சென்னை பிரிவு ஜனவரி 1 முதல் 13 புறநகர் ரயில்களின் நேரத்தை மாற்றியுள்ளது; அரக்கோணம், சுள்ளுருப்பேட்டை, செங்கல்பட்டு வழித்தடங்கள் இதில் அடங்கும். CMRL கட்டம் II காரிடார்கள் 4 மற்றும் 5-ஐ இரட்டை அடுக்கு பாலத்தில் இணைத்து, புத்தாண்டில் ஞாயிறு அட்டவணையை இயக்குகிறது. ரேடியல் சாலை MTC விபத்தில் இருவர் உயிரிழந்ததைத் தொடர்ந்து 108 பேருந்துகள் பரிசோதிக்கப்பட்டன; மேடவாக்கம் பேருந்து திருப்பம் ஜனவரி 7 வரை நீள்கிறது. TIDCO புதிய T5 முனையத்திற்கு 5.2 கி.மீ. ஏரோ-லிங்க் DPR அழைப்பை வெளியிட்டுள்ளது.",
+    "context": [
+      "[SR] ஜன. 1, 2027 முதல் 13 புறநகர் ரயில் நேரங்கள் மாற்றம்: சென்ட்ரல்–அரக்கோணம் (6), சென்ட்ரல்–சுள்ளுருப்பேட்டை (6), கடற்கரை–செங்கல்பட்டு–திருமல்புரம் (1); 66000 அவடி–MMC காலை 4:30→3:50. — LiveChennai, 1 Jan 2027 https://www.livechennai.com/detailnews.asp?catid=&newsid=86093",
+      "[CMRL] கட்டம் II காரிடார்கள் 4, 5 இடையே சேவை இணைப்பு நிறைவு: 4 டர்ன்அவுட், 3.8% சாய்வு, மேல் அடுக்கில் 2 ஸ்கிசர் கிராஸ்ஓவர்; காரிடார் 5 மேல் அடுக்கு 3.6 கி.மீ., 4 நிலையங்கள்; காரிடார் 4 பயணிகள் சேவை பூனமல்லி பைபாஸ்–வடபழனி ~15 கி.மீ. — The Hindu, 31 Dec 2026 https://www.thehindu.com/news/cities/chennai/cmrl-completes-double-decker-viaduct-link-between-metro-rail-corridors-4-and-5/article71876604.ece",
+      "[MTC] ADK 394 (91-B திருவான்மியூர்–பள்ளிக்கரணை) டிச. 31 காலை ~7 மணிக்கு ரேடியல் சாலையில் 2 பேரை மோதி 2 உயிரிழப்பு, 3 காயம், 13 வாகனங்கள் சேதம்; ஓட்டுநருக்கு வலிப்பு ஏற்பட்டதாக MTC; 108 பேருந்துகள் தகுதி சோதனை; 2025-ல் 4,108 விபத்துகள், 495 உயிரிழப்புகள்; 2026-ல் 3,960 விபத்துகள், 536 உயிரிழப்புகள். — Zee News Tamil, 1 Jan 2027 https://zeenewstamil.com/chennai/article-chennai-pallikarani-mtc-bus-accident-2-dies-several-injured-after-driver-suffers-sudden-seizure-27086",
+      "[CMRL] ஜன. 1 அனைத்து 3 காரிடார்களிலும் ஞாயிறு அட்டவணை: நீல/பச்சை காலை 5–இரவு 11, 10 நிமிடம் (5–12), 7 நிமிடம் (12–8), 10 நிமிடம் (8–10), 15 நிமிடம் (10–11); மஞ்சள் வரி (பூனமல்லி பைபாஸ்–வடபழனி) காலை 7–இரவு 9, 15 நிமிடம். — LiveChennai, 31 Dec 2026 https://www.livechennai.com/detailnews.asp?catid=&newsid=86084",
+      "[CMDA] TIDCO ஆதார் ஆற்று பகுதியில் 6 வழி 5.2 கி.மீ. உயர்த்தப்பட்ட ஏரோ-லிங்க் TEFS/DPR ஆலோசகர் டெண்டர்; ORR நீட்டிப்பு மற்றும் T5–T1 முதல் T4 வரை மெட்ரோ இணைப்பு ஆய்வு; விமான நிலையத்தில் தினம் ~470 விமான இயக்கம், 84 நிறுத்த இடங்களில் பாதி வடக்கில்; T5 திட்டம் ஆண்டுக்கு 2 கோடி பயணிகள். — DT Next, 31 Dec 2026 https://www.dtnext.in/news/tamilnadu/tidco-seeks-dpr-for-six-lane-airport-link-along-adyar-as-t5-expansion-gathers-pace",
+      "[MTC] மேடவாக்கம் மெயின் ரோட்டில் தூண் 555–503 இடையே L&T மெட்ரோ கேன்ட்ரி நீக்கம் காரணமாக ஜன. 1–7 வரை KK நகர், மேடவாக்கம், வானுவம்பேட்டை பேருந்து திருப்பங்கள்; தூண் 503–520 இடையே லைட் வாகனங்கள் கட்டுப்பாடு; MRTS 100 அடி சாலை அணுகல் மூடல். — Zee News Tamil, 1 Jan 2027 https://zeenewstamil.com/chennai/article-chennai-traffic-diversion-on-medavakkam-kk-nagar-areas-till-january-7th-check-the-changes-routes-27085",
+      "[MTC] பள்ளிக்கரணை–திருவான்மியூர் சாலையில் பேருந்து டயர் வெடித்து 3 கார்கள், 15 இருசக்கர வாகனங்களுடன் மோதி 2 உயிரிழப்பு, 3 காயம்; 35 வயது ஓட்டுநர் எஸ். அருண்குமார் உயிரிழந்தார்; 17 வாகனங்கள் சேதம். — Dinamalar, 31 Dec 2026 https://www.dinamalar.com/news/tamil-nadu-district-news-chennai/two-killed-3-injured-as-city-bus-bursts-tyre-collides-head-on-3-cars-15-bikes-electric-pole-damaged/4418833"
+    ],
+    "method": "1 ஜனவரி 2027 வரையிலான 24 மணி நேரத்தில் வெளியான செய்திகளிலிருந்து தொகுக்கப்பட்டது; ஒவ்வொரு செய்தியும் பத்திரிகை + தேதி + இணைப்புடன். செய்திகளின் கூற்றுகள் அந்தப் பத்திரிகையின் பெயரிலேயே கொடுக்கப்பட்டுள்ளன. பயணிகளின் தனிப்பட்ட தரவு இல்லை. UngalSoththu கண்காணிக்கிறது, ஆதரிக்கவில்லை.",
+    "data_label": "தினசரி போக்குவரத்துச் செய்திக் காப்பகம் — ஒவ்வொரு செய்தியும் மூலத்துடன்",
+    "edition_url": "https://ungalsoththu.github.io/series/daily-brief/2027-01-01/ta/"
+  }
+}
