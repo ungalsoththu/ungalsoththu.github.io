@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "updated": "2026-12-05",
+  "version": "1.5",
+  "updated": "2027-01-02",
   "purpose": "Single source of truth for the weekly India transit grievance-redressal audit. The scheduled agent reads this file to build its X searches and classification rules. Any change must bump the version and add a CHANGELOG.md entry.",
   "window_days": 7,
   "agencies": [
@@ -76,6 +76,11 @@
           "handle": "TamilanParthib1",
           "until": "2026-12-05",
           "reason": "Minister for Transport Parthiban tags — TNSTC complaints often tag only the minister, not @tnstc_setc; surface candidates, attribute only when TNSTC is named"
+        },
+        {
+          "handle": "arasubus",
+          "until": "2027-01-02",
+          "reason": "candidate search — the TN government-bus brand account; riders increasingly tag @arasubus (Trichy conductor case, Arakkonam 46A case) instead of or alongside @tnstc_setc; search it weekly and attribute only when TNSTC/SETC is named"
         }
       ]
     },
@@ -191,7 +196,7 @@
     "{search_term} since:{window_start} until:{window_end}",
     "from:{handle} since:{window_start} until:{window_end}"
   ],
-  "search_notes": "Run one broad-name search for every search_terms_by_agency entry in addition to current and history-handle patterns; results must still pass the include/exclude rules. Search every handle_history handle because riders keep tagging old names after a rename. X date filters are approximate; verify post dates manually before counting. The @tnstc_setc profile self-describes both TNSTC and SETC; its official status is not independently linked from a government site in this audit, so monitor it as a shared candidate handle and flag the uncertainty. Run the plain from:{handle} reply sweep for every agency every week, not only on zero weeks: the 2026-11-07 audit found the complaint-side searches read zero for Chennai Suburban while the reply-side sweep proved five live complaint threads. Disambiguate Karnataka vs Kerala KSRTC — Karnataka brands and venues (Airavat, V Kaveri, Ambaari, Tumakuru) must never be attributed to @keralasrtc. Candidate to verify next week: @srdmekur1, an account replying to KSRTC complaints in official tone; do not add it as a watch handle without profile evidence. 2026-12-05: the CUMTA watch read zero for two consecutive weeks only because complaints land on the Chennai One service account (@Chennai_One replies to them) and @CumtaOfficial never does; search Chennai_One replies under 'cumta' each week. Candidates rejected: @srdmekur1 (no bio evidence, unrelated Railways role) and @KSRTC_Journeys (Karnataka official). Posts with no specific incident (e.g. 'KSRTC kerala- K stands for Killers', 'KSRTC bus drivers are criminals') are not grievances under the include list — note the sentiment, do not count.",
+  "search_notes": "Run one broad-name search for every search_terms_by_agency entry in addition to current and history-handle patterns; results must still pass the include/exclude rules. Search every handle_history handle because riders keep tagging old names after a rename. X date filters are approximate; verify post dates manually before counting. The @tnstc_setc profile self-describes both TNSTC and SETC; its official status is not independently linked from a government site in this audit, so monitor it as a shared candidate handle and flag the uncertainty. Run the plain from:{handle} reply sweep for every agency every week, not only on zero weeks: the 2026-11-07 audit found the complaint-side searches read zero for Chennai Suburban while the reply-side sweep proved five live complaint threads. Disambiguate Karnataka vs Kerala KSRTC — Karnataka brands and venues (Airavat, V Kaveri, Ambaari, Tumakuru) must never be attributed to @keralasrtc. Candidate to verify next week: @srdmekur1, an account replying to KSRTC complaints in official tone; do not add it as a watch handle without profile evidence. 2026-12-05: the CUMTA watch read zero for two consecutive weeks only because complaints land on the Chennai One service account (@Chennai_One replies to them) and @CumtaOfficial never does; search Chennai_One replies under 'cumta' each week. Candidates rejected: @srdmekur1 (no bio evidence, unrelated Railways role) and @KSRTC_Journeys (Karnataka official). Posts with no specific incident (e.g. 'KSRTC kerala- K stands for Killers', 'KSRTC bus drivers are criminals') are not grievances under the include list — note the sentiment, do not count. 2027-01-02: CMRL searches polluted by @CHN_Metro_Water (Chennai water board — 'Metro Water', not metro rail) and Indian Railways coach grievances (blankets, Tatkal, TC conduct) that never name CMRL/metro — exclude both from the cmrl watch. TNSTC complaints now also land on @arasubus (candidate handle above). KSRTC posts with no state and no handle (e.g. a rider locked in a bus from 22:30 to 04:00) stay unassigned rather than guessed to Kerala.",
   "cross_agency_dedupe_rule": "When agencies share a handle, search it once. Attribute an incident only when the service/operator is identified; if attribution remains unclear, report it once as a shared/unassigned case and never double-count it across agencies.",
   "include": [
     "passenger grievances about a specific service failure: delay, crowding, route/frequency gaps, fare or ticketing problems, staff conduct, safety/accessibility, cleanliness, breakdowns",

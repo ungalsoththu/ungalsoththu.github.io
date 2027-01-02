@@ -3,6 +3,32 @@
 Every change to `grm-detection.json` lands here first: what changed, the lesson that
 triggered it, and the eval-set outcome after the change.
 
+## v1.5 — 2027-01-02 · @arasubus candidate + CMRL noise exclusion
+
+**Lesson.** The 2027-01-02 audit found TNSTC riders tagging the TN government-bus brand
+account @arasubus (Trichy conductor-misconduct case, Arakkonam 46A non-operation) instead
+of or alongside @tnstc_setc — a third channel (after the minister tag) where TNSTC
+grievances land without touching the watched handle. CMRL searches meanwhile returned
+systematic false positives: @CHN_Metro_Water water-board posts ('Metro Water') and Indian
+Railways coach grievances (blankets, Tatkal, TC conduct) that never name the metro. One
+KSRTC grievance (rider locked in a bus from 22:30 to 04:00) named neither a state nor a
+handle and could not be attributed without guessing.
+
+**Change.** tnstc: added @arasubus to handle_history as a weekly candidate search
+(attribute only when TNSTC/SETC is named). search_notes: exclude @CHN_Metro_Water and
+rail-coach posts from the cmrl watch; unattributed KSRTC grievances stay unassigned.
+No handle repoint, category, include/exclude or reply-rule change.
+
+**Eval.** All 13 labeled complaint cases still classify with the same agency and category
+under v1.5 (additive candidate search + exclusion note only); all 7 known-miss drills
+still reproduce.
+
+**Evidence.** [@arasubus-tagged conductor complaint](https://x.com/__shrisabari___/status/2138963744575324284)
+· [46A case tagging @arasubus](https://x.com/Dai_Bodysoda/status/2138458792736260399)
+· [water-board noise sample](https://x.com/CHN_Metro_Water/status/2138222557207962081)
+· [rail-coach noise sample](https://x.com/RandomHuman789/status/2138685046781362556)
+· [unattributed KSRTC grievance](https://x.com/SasiGopina78462/status/2136885608236953926).
+
 ## v1.2 — 2026-10-10 · Chennai handle recovery, broad-name coverage, shared TNSTC/SETC watch
 
 **Lesson.** Zero-result checks found two bad Chennai watch entries: `@drmsrchennai` no longer resolves, while `@DrmChennai` is the active Chennai Division account; `@CumtaChennai` had no profile/activity evidence, while `@CumtaOfficial` identifies as CUMTA and is referenced by Chennai One. The same checks surfaced an untagged Gummidipoondi–Chennai Central delay grievance and a Route 105 MTC live-tracking grievance missed by handle-only searches. A broad TNSTC search also found a passenger report of a slow TNSTC trip. The account `@tnstc_setc` describes itself as TNSTC & SETC, but its official status is not independently linked from a government site; the headlight complaint tagged there does not identify the operator.
